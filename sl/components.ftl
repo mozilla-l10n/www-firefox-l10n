@@ -14,3 +14,15 @@ block-step-card-step = Korak { $number }
 # Download Firefox button
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Nastavite si { -brand-name-firefox(sklon: "tozilnik") } kot privzeti brskalnik.
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = Kopiraj
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = Kopirano
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = Poziv
+# Label above a sample that shows the text an AI model returned.
+block-code-output = Rezultat
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Koda
