@@ -159,3 +159,4 @@ firefox-desktop-download-interrupted = Prenašanje se je prekinilo. Toda vse ni 
 # Variables:
 #   $url (url) - link to https://www.firefox.com/download/all/
 firefox-desktop-download-your-system-may-not = Vaš sistem morda ne izpolnjuje zahtev za { -brand-name-firefox }, lahko pa preizkusite eno izmed <a href="{ $url }">naslednjih različic</a>.
+download-chromebook-x86-based-chromebook = *Chromebook s procesorjem x86 in sistemom Chrome OS 80 ali novejšim

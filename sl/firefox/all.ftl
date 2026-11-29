@@ -66,6 +66,7 @@ firefox-all-the-standard-firefox = Standardni brskalnik { -brand-name-firefox } 
 firefox-all-get-a-sneak-peek-at = Pokukajte med novosti najnovejšega { -brand-name-firefox }a, še preden jih izdamo.
 firefox-all-test-your-sites-against = Preizkusite svoje spletne strani z novimi možnostmi brskalnika { -brand-name-firefox }, ki bodo kmalu izdane, z zmogljivimi in prilagodljivimi razvojnimi orodji, ki so privzeto vklopljene.
 firefox-all-count-on-stability-and = Pričakujte stabilnost in enostavnost uporabe z brskalnikom { -brand-name-firefox }, ki je ustvarjen za podjetja.
+firefox-all-the-familiar-firefox-browser = Dobro znani brskalnik { -brand-name-firefox } z dodatnimi varnostnimi kontrolami in skrbniško konzolo, ki organizacijam pomaga izpolnjevati stroge zahteve glede varnosti, upravljanja in skladnosti.
 firefox-all-windows-installers-for = Namestitveni programi za sistem Windows, ki v podjetniških okoljih poenostavljajo namestitev in upravljanje { -brand-name-firefox-browser(sklon: "rodilnik") }.
 firefox-all-arm64-installers = Namestitveni programi ARM64/AArch64
 firefox-all-arm64-installers-optimized-v2 = Namestitveni programi ARM64/AArch64, optimizirani za računalnike Windows in Linux.
