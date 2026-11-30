@@ -84,6 +84,7 @@ firefox-desktop-download-facebook-container = { -brand-name-facebook-container }
 # Variables:
 #   $attrs (attrs) - link to https://addons.mozilla.org/firefox/addon/facebook-container/
 firefox-desktop-download-download-this-browser = { -brand-name-facebook } (සහ { -brand-name-instagram }) වියමන පුරා ඔබව ලුහුබැඳීම නැවැත්වීමට <a { $attrs } >මෙම අතිරික්සු දිගුව බාගන්න</a>.
+firefox-desktop-download-sync-your-devices = උපාංග සමමුහුර්තය
 firefox-desktop-download-screenshots = තිර සේයා
 # Enhanced Tracking Protection is a feature name and so is capitalized in English
 firefox-desktop-download-enhanced-tracking-protection = දියුණු කළ ලුහුබැඳීමේ රැකවරණය (ETP)
