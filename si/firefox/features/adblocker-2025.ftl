@@ -7,5 +7,7 @@
 
 # Breadcrumb navigation
 features-adblocker-ad-blocking = දැන්වීම් අවහිරය
+# Page Title
+features-adblocker-meta-title-v2 = දැන්වීම් අවහිරක ගැන
 # Obsolete string (expires 16-09-2025)
 features-adblocker-meta-title = දැන්වීම් අවහිරකය ගැන - { -brand-name-firefox }

@@ -11,6 +11,13 @@ firefox-enterprise-linux = { -brand-name-linux }
 firefox-enterprise-select-your-download = බාගැනීම තෝරන්න
 # Standard release, updated with the latest features roughly every four weeks.
 firefox-enterprise-firefox-latest = { -brand-name-firefox } (නවතම)
+firefox-enterprise-firefox-latest-msi = { -brand-name-firefox } (නවතම) — MSI
+firefox-enterprise-firefox-latest-pkg = { -brand-name-firefox } (නවතම) — PKG
+firefox-enterprise-firefox-latest-64-bit = { -brand-name-firefox } (නවතම) — බිටු-64
+firefox-enterprise-firefox-latest-arm64 = { -brand-name-firefox } (නවතම) — ARM64
 # Extended Support Release. Spelled out on the first ESR entry in each platform's
 # list, abbreviated on the rest.
 firefox-enterprise-firefox-extended-support-release = { -brand-name-firefox-extended-support-release } ({ -brand-name-esr })
+firefox-enterprise-firefox-esr-msi = { -brand-name-firefox-esr } — MSI
+firefox-enterprise-firefox-esr-pkg = { -brand-name-firefox-esr } — PKG
+firefox-enterprise-firefox-esr-arm64 = { -brand-name-firefox-esr } — ARM64

@@ -5,4 +5,5 @@
 
 ### URL: https://www-dev.springfield.moz.works/features/block-fingerprinting/
 
+features-fingerprinting-fingerprint-blocking = ඇඟිලි සටහන් අවහිරය
 features-fingerprinting-what-is-fingerprinting-body = ඇඟිලි සටහන් යනු කුමක්ද?
