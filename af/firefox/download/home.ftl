@@ -69,3 +69,5 @@ firefox-home-shield-and-hand = Skild en hand wat 'n blaaieroortjie beskerm.
 firefox-home-a-human-brain = 'n Menslike brein wat aan die wêreld gekoppel is.
 firefox-home-desktop-laptop-and-phone = Rekenaar, skootrekenaar en selfoon.
 firefox-home-browser-window-with-lock = Blaaiervenster met slot- en skildikone.
+firefox-home-firefox-in-dark = { -brand-name-firefox } in donkermodus.
+firefox-home-firefox-on-a-desktop = { -brand-name-firefox } op 'n rekenaar.
