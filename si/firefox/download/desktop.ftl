@@ -16,6 +16,7 @@ firefox-desktop-download-og-title = මෙතෙක් වේගවත්ම { -
 firefox-desktop-download-og-desc = වේගයෙන් පිටු පූරණය වන, අඩු මතක භාවිතයක් සහිත විශේෂාංග වලින් පිරී තිබෙන, නව { -brand-name-firefox } මෙහි තිබේ.
 firefox-desktop-download-firefox = { -brand-name-firefox-browser }
 firefox-desktop-download-get-the-browser = වැදගත් දේ ආරක්‍ෂා කරන අතිරික්සුව ගන්න
+firefox-desktop-download-fast-reliable-private = වේගවත්, විශ්වාස සහ පෞද්ගලික — නිදහස් මනසකින් අන්තර්ජාලයට.
 firefox-desktop-download-download-options = බාගැනීමේ විකල්ප සහ වෙනත් භාෂා
 firefox-desktop-download-browser-support = { -brand-name-firefox-browser } සහාය
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
