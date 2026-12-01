@@ -21,3 +21,6 @@ block-code-copy = Copiar
 block-code-copied = Copiado
 # Label above a sample that shows the exact text (the prompt) given to an AI model.
 block-code-prompt = Instrucción
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Código
