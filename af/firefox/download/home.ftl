@@ -46,3 +46,26 @@ firefox-home-learn-data-protection = Leer hoe { -brand-name-firefox } jou data b
 # asterisks provide playful emphasis, omit or use symbols appropriate in your language
 firefox-home-really-make-it = Maak dit *regtig* joune
 firefox-home-work-smarter = Werk slimmer, speel harder
+# Variables
+#   $extensions_attrs - link to https://addons.mozilla.org/firefox/extensions/
+firefox-home-explore-the-possibilities = Verken die moontlikhede vir navorsing, inkopies en nog baie meer met <a { $extensions_attrs }>byvoegings</a>.
+firefox-home-bye-boring = Totsiens, vervelige blaaier
+# Variables
+#   $theme_attrs - link to https://addons.mozilla.org/firefox/themes/
+firefox-home-the-internet-can = Die internet kan 'n rooskleurige plek wees met die regte <a { $theme_attrs }>tema-byvoeging</a>.
+
+## Final call-out
+
+firefox-home-billionaire-free = Miljardêrvry vir meer as 20 jaar.
+firefox-home-firefox-was-created = { -brand-name-firefox } is in 2004 deur { -brand-name-mozilla } geskep as 'n vinniger, meer privaat en aanpasbare alternatief vir blaaiers soos Internet Explorer. Vandag is ons steeds 'n organisasie sonder winsoogmerk, steeds nie in die besit van enige miljardêrs nie en werk ons steeds daaraan om die internet – en die tyd wat jy daarop deurbring – beter te maak.
+
+## Used as accessible alternative text for images.
+
+firefox-home-firefox-on-desktop = { -brand-name-firefox } op rekenaar en selfoon.
+firefox-home-happy-toggle = Vrolike skakelaar.
+firefox-home-multiple-cursors = Verskeie wysers.
+firefox-home-lots-of-open = Baie oop oortjies.
+firefox-home-shield-and-hand = Skild en hand wat 'n blaaieroortjie beskerm.
+firefox-home-a-human-brain = 'n Menslike brein wat aan die wêreld gekoppel is.
+firefox-home-desktop-laptop-and-phone = Rekenaar, skootrekenaar en selfoon.
+firefox-home-browser-window-with-lock = Blaaiervenster met slot- en skildikone.
