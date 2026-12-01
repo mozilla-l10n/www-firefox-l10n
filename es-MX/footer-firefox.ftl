@@ -28,6 +28,7 @@ footer-nightly = { -brand-name-nightly }
 footer-business = { -brand-name-firefox } para empresas
 # Obsolete string (expires: 2026-12-19)
 footer-enterprise = { -brand-name-enterprise }
+footer-firefox-enterprise = { -brand-name-firefox-enterprise }
 
 ## Links to community groups.
 
@@ -49,6 +50,8 @@ footer-learn = Aprender
 footer-support = Soporte
 footer-addons = Complementos
 footer-blog = Blog
+# Link to Mozilla's merch store. Link points to https://shop.mozilla.com/
+footer-merch-store = Tienda de productos
 
 ## Links to social media
 
@@ -70,6 +73,7 @@ footer-logo-trademark-licensing = Licenciamiento de logotipo de marca registrada
 
 footer-language = Idioma
 footer-go = Ir
+footer-ask-question = ¡Pregúntanos!
 footer-firefox = { -brand-name-firefox }
 
 ## Mozilla branding
