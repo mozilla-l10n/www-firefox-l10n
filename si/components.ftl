@@ -11,3 +11,13 @@
 # Variables:
 #   $number (number) - the number of the step
 block-step-card-step = පියවර { $number }
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = පිටපතක්
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = පිටපත් විය
+# Label above a sample that shows the text an AI model returned.
+block-code-output = ප්‍රතිදානය
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = කේතය
