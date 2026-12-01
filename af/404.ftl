@@ -6,3 +6,4 @@
 ### URL: https://www-dev.springfield.moz.works/404/
 
 not-found-page-not-found-page-page-not-found = 404: Bladsy nie gevind nie
+not-found-page-sorry-we-cant-find-that-page = Jammer, ons kan nie die bladsy vind nie
