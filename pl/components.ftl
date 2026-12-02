@@ -14,3 +14,8 @@ block-step-card-step = Krok { $number }
 # Download Firefox button
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Ustaw { -brand-name-firefox(case: "acc") } jako domyślną przeglądarkę.
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = Kopiuj
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = Skopiowano
