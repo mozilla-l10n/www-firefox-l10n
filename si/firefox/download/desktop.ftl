@@ -108,6 +108,9 @@ firefox-desktop-download-firefox-was-created = { -brand-name-ie }, { -brand-name
 #   $attrs (attrs) - link to https://www.mozilla.org/privacy/
 firefox-desktop-download-as-the-internet = අන්තර්ජාලය වර්ධනය වන විට සහ වෙනස් වන විට, ඔබගේ පෞද්ගලිකත්‍වය සඳහා ඇති අයිතිය කෙරෙහි { -brand-name-firefox } දිගටම අවධානය යොමු කරයි — අපි එය හඳුන්වන්නේ <a { $attrs }>පෞද්ගලික දත්ත පොරොන්දුව</a>: අඩුවෙන් ගෙන. ආරක්‍ෂිතව තබා ගන්න. රහස් නැත. ලෙසයි. ඔබගේ දත්ත, ඔබගේ වියමන ක්‍රියාකාරකම් හා මාර්ගගත විට ඔබගේ ජීවිතය { -brand-name-firefox } මගින් සුරක්‍ෂිතයි.
 # Variables:
+#   $attrs (attrs) - link to https://accounts.firefox.com/signin
+firefox-desktop-download-firefox-is-available-v2 = { -brand-name-firefox } සියලුම උපාංග සඳහා තිබේ. <a { $attrs }>{ -brand-name-mozilla-account }</a> මගින් පටිති, ඉතිහාසය සහ පොත්යොමු පහසුවෙන් ඔබ සමඟ රැගෙන යන්න. තවද, ඔබට සමමුහුර්තය සහ වෙනත් { -brand-name-mozilla } නිෂ්පාදන වෙත ප්‍රවේශය ලැබෙනු ඇත.
+# Variables:
 #   $attrs (attrs) - link to https://support.mozilla.org/kb/firefox-screenshots
 firefox-desktop-download-grab-a-high = අපගේ තිළෑලි අතිරික්සු <a { $attrs }>තිරසේයා</a> මෙවලම සමඟ මාර්ගගත ඕනෑම දෙයක අධි-විභේදන රූපයක් ගන්න
 # Variables:
