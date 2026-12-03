@@ -19,3 +19,10 @@ block-set-as-default = Ustaw { -brand-name-firefox(case: "acc") } jako domyśln�
 block-code-copy = Kopiuj
 # Replaces block-code-copy for a moment after the sample has been copied.
 block-code-copied = Skopiowano
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = Polecenie
+# Label above a sample that shows the text an AI model returned.
+block-code-output = Odpowiedź
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Kod

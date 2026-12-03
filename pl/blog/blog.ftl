@@ -6,6 +6,9 @@
 blog-all-topics = Wszystkie tematy
 # Button leading to the page that lists every topic.
 blog-view-all-topics = Wyświetl wszystkie tematy
+# Link at the top of blog topic and article pages leading back to
+# the blog home page.
+blog-home = Strona startowa bloga
 # The heading of the page that lists all articles
 blog-all-articles-heading = Wszystkie artykuły
 # Link text on an article preview card, leading to the full article.
