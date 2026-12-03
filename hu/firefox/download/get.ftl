@@ -23,3 +23,5 @@ partner-download-continue = Tovább a firefox.com webhelyre
 partner-download-link-visit = { $partner } felkeresése
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = További tudnivalók
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = Átirányítja az alkalmazásboltba…

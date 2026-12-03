@@ -23,3 +23,5 @@ partner-download-continue = Pokračovat na firefox.com
 partner-download-link-visit = Navštívit { $partner }
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = Zjistit více
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = Přesměrování vás do obchodu s aplikacemi…

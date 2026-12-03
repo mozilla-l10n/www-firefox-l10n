@@ -23,3 +23,5 @@ partner-download-continue = 前往 firefox.com
 partner-download-link-visit = 造訪 { $partner }
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = 更多資訊
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = 帶您前往 App Store…
