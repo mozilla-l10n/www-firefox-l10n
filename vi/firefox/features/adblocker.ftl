@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Một người trung bình nhìn th
 features-adblocker-an-ad-blocker-is-a-piece = Trình chặn quảng cáo là một phần mềm có thể được sử dụng để chặn quảng cáo và chúng hoạt động theo hai cách. Cách đầu tiên là khi trình chặn quảng cáo chặn tín hiệu từ máy chủ của nhà quảng cáo, vì vậy quảng cáo không bao giờ xuất hiện trên trang của bạn. Một cách khác để chặn quảng cáo hoạt động là bằng cách chặn các phần của trang web có thể là quảng cáo.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Những quảng cáo này có thể là quảng cáo video lớn, quảng cáo theo bạn trên web, trình theo dõi, cookie của bên thứ ba và hơn thế nữa. Để sử dụng trình chặn quảng cáo, bạn có thể tìm kiếm các tiện ích mở rộng của trình chặn quảng cáo có sẵn trong trình duyệt của bạn. Chẳng hạn,<a href="{ $firefox }">{ -brand-name-firefox }</a> có <a href="{ $addons }">danh sách các tiện ích mở rộng trình chặn quảng cáo được phê duyệt này</a>. Nhấp vào danh sách này (hoặc trình chặn quảng cáo được phê duyệt cho trình duyệt của bạn) và xem cái nào phù hợp với nhu cầu của bạn.
 features-adblocker-find-the-right-ad-blocker = Tìm trình chặn quảng cáo phù hợp với bạn
 features-adblocker-there-are-scores-of-content = Hiện có rất nhiều trình chặn nội dung nhưng dưới đây là một số tùy chọn tuyệt vời được chọn bởi { -brand-name-mozilla }…

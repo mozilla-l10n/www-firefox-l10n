@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = A mai digitális világban a web fo
 features-adblocker-ad-blockers-work = A reklámblokkolók két kulcsfontosságú módon működnek: megakadályozzák a tartalmak, például a hirdetések, betöltését, és blokkolják a webhelyek azon részeit, amelyek ezeket az elemeket tartalmazzák. Ez tartalmazhat videóhirdetéseket, személyre szabott hirdetéseket, amelyek követik az interneten, és akár harmadik féltől származó követőket is.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Egy reklámblokkoló használata egyszerű. Számos megbízható lehetőség érhető el böngészőkiegészítőként, így könnyű olyan megoldást találni, amely megfelel az igényeinek. Például, a <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">számos jóváhagyott kiegészítőt</a> kínál, melyek célja, hogy jobbá tegyék a böngészési élményét, miközben tiszteletben tartják a magánszféráját.
 features-adblocker-finding-the-right = Találja meg a megfelelő reklámblokkolót
 features-adblocker-there-are-many = Számos reklámblokkoló eszközt fedezhet fel, mindegyik más-más ízlésnek megfelelő funkciókat kínál. A megfelelő megtalálása az igényeitől és a böngészési szokásaitól függ. Íme néhány megfontolandó tipp:

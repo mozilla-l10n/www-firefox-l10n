@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = В современном цифр�
 features-adblocker-ad-blockers-work = Блокировщики рекламы работают двумя основными способами: блокируя загрузку содержимого, такого как реклама, и блокируя разделы веб-сайтов, на которых размещены эти элементы. Это может включать в себя видеорекламу, персонализированную рекламу, которая отслеживает вас в Интернете, и даже сторонние трекеры.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Использовать блокировщик рекламы очень просто. Многие надёжные решения доступны в виде дополнений для браузеров, что позволяет легко найти решение, которое соответствует вашим потребностям. Например, <a href="{ $firefox }">{ -brand-name-firefox }</a> предлагает <a href="{ $addons }">список одобренных расширений</a>, предназначенных для улучшения вашего веб-сёрфинга, уважая при этом вашу приватность.
 features-adblocker-finding-the-right = Поиск лучшего блокировщика рекламы
 features-adblocker-there-are-many = Существует множество инструментов блокировки рекламы, каждый из которых предлагает функции на свой вкус. Поиск подходящего для вас зависит от ваших желаний и привычек веб-сёрфинга. Вот несколько советов, которые следует принять во внимание:

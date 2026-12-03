@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = In de digitale wereld van vandaag k
 features-adblocker-ad-blockers-work = Adblockers werken op twee belangrijke manieren: door te voorkomen dat inhoud, zoals advertenties, wordt geladen, en door secties van websites die die elementen hosten te blokkeren. Dit kunnen videoadvertenties, gepersonaliseerde advertenties die u op internet volgen en zelfs trackers van derden zijn.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Het gebruik van een adblocker is eenvoudig. Veel vertrouwde opties zijn beschikbaar als browseradd-ons, waardoor het eenvoudig is om een oplossing te vinden die aan uw behoeften voldoet. <a href="{ $firefox }">{ -brand-name-firefox }</a> biedt bijvoorbeeld <a href="{ $addons }">een lijst met goedgekeurde extensies</a> die zijn ontworpen om uw surfervaring te verbeteren met respect voor uw privacy.
 features-adblocker-finding-the-right = De juiste adblocker voor u vinden
 features-adblocker-there-are-many = Er zijn veel hulpmiddelen voor het blokkeren van advertenties te verkennen, die elk functies bieden voor verschillende voorkeuren. Welke voor u de beste is, hangt af van uw wensen en surfgedrag. Hier zijn enkele tips om te overwegen:

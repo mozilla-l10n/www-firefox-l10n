@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Priemerný človek vidí za deň 4 
 features-adblocker-an-ad-blocker-is-a-piece = Blokovač reklám je softvér, ktorý sa dá použiť na blokovanie reklám a funguje dvoma spôsobmi. Prvý spôsob je blokovanie signálu zo serveru inzerenta, takže reklama sa na stránke nikdy nezobrazí. Druhým spôsobom je blokovanie častí webovej stránky, v ktorých môžu byť reklamy.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Týmito reklamami môžu byť hlasné videoreklamy, reklamy, ktoré vás sledujú na webe, sledovače, súbory cookie tretích strán a ďalšie. Ak chcete použiť blokovač reklám, môžete vyhľadať doplnky pre blokovanie reklám, ktoré sú dostupné vo vašom prehliadači. <a href="{ $firefox }">{ -brand-name-firefox }</a> má napríklad <a href="{ $addons }">tento zoznam schválených doplnkov na blokovanie reklám</a>. Kliknite na tento zoznam (alebo blokovače reklám, ktoré sú schválené pre váš prehliadač) a zistite, ktorý vyhovuje vašim potrebám.
 features-adblocker-find-the-right-ad-blocker = Nájdite si pre seba ten správny blokovač
 features-adblocker-there-are-scores-of-content = Existuje množstvo blokovačov obsahu, ale tu je niekoľko fantastických možností, ktoré sú spravované { -brand-name-mozilla(case: "ins") }…

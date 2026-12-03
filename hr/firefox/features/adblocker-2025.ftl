@@ -16,7 +16,7 @@ features-adblocker-in-todays-digital-world = U današnjem digitalnom svijetu web
 features-adblocker-ad-blockers-work = Blokatori oglasa djeluju na dva ključna načina: sprečavaju učitavanje sadržaja, poput oglasa, i blokiraju dijelove web stranica koje sadrže te elemente. To mogu biti video oglasi, personalizirani oglasi koji te prate na webu, pa čak i programi za praćenje trećih strana.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Korištenje blokatora oglasa je jednostavno. Mnoge pouzdane opcije dostupne su kao dodaci za preglednik, što olakšava pronalaženje rješenja koje odgovara tvojim potrebama. Na primjer, <a href="{ $firefox }">{ -brand-name-firefox }</a> nudi <a href="{ $addons }">popis odobrenih proširenja</a> osmišljenih za poboljšanje tvog pregledavanja uz poštivanje tvoje privatnosti.
 features-adblocker-finding-the-right = Pronađi blokator oglasa koji tebi odgovara
 features-adblocker-there-are-many = Postoji mnogo alata za blokiranje oglasa koje možeš istražiti, a svaki nudi funkcije koje odgovaraju različitim preferencijama. Pronalaženje pravog blokera za tebe ovisi o tvojim željama i navikama pregledavanja. Evo nekoliko savjeta koje možeš uzeti u obzir:

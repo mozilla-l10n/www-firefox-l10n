@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Ina persuna vesa en media 4'000 rec
 features-adblocker-an-ad-blocker-is-a-piece = In bloccader da reclamas è ina software che po bloccar reclamas e funcziunescha en duas modas. L'emprima: Il bloccader blochescha il signal dad in server da reclama uschia che la reclama na cumpara mai sin tia pagina. La segunda: I vegnan bloccadas secziuns da la website che pudessan esser reclamas.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Questas reclamas pon esser videos cun tun dad aut, reclamas che ta persequiteschan en l'internet, fastizaders, cookies da terzas partidas e dapli. Per utilisar in bloccader, tschertgar supplements ad blocker disponibels en tes navigatur. <a href="{ $firefox }">{ -brand-name-firefox }</a> ha per exempel <a href="{ $addons }">questa glista da supplements da bloccaders approvads</a>. Tscherna da questa glista (u da bloccaders ch'èn approvads per tes navigatur) quel che ta correspunda il pli fitg.
 features-adblocker-find-the-right-ad-blocker = Chatta il bloccader da reclamas che va a prà cun tai
 features-adblocker-there-are-scores-of-content = I dat numerus instruments per bloccar cuntegn, ma qua in pèr opziuns fantasticas preschentadas da { -brand-name-mozilla }…

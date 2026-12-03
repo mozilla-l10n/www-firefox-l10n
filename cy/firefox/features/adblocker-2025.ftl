@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Yn y byd digidol sydd ohoni, gall y
 features-adblocker-ad-blockers-work = Mae rhwystrwyr hysbysebion yn gweithio mewn dwy ffordd allweddol: trwy atal cynnwys, fel hysbysebion, rhag llwytho a thrwy rwystro adrannau o wefannau sy'n cynnal yr elfennau hynny. Gall hyn gynnwys hysbysebion fideo, hysbysebion personol sy'n eich dilyn ar draws y we, a hyd yn oed tracwyr trydydd parti.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Mae defnyddio rhwystrwyr hysbysebion yn hawdd. Mae llawer o opsiynau dibynadwy ar gael fel ychwanegion porwr, gan ei gwneud hi'n hawdd dod o hyd i ateb sy'n gweithio i'ch anghenion chi. Er enghraifft, mae <a href="{ $firefox }">{ -brand-name-firefox }</a> yn cynnig <a href="{ $addons }">rhestr o estyniadau cymeradwy</a> a gynlluniwyd i wella eich profiad pori tra'n parchu eich preifatrwydd.
 features-adblocker-finding-the-right = Dod o Hyd i'r Rhwystrydd Hysbysebion Cywir i Chi
 features-adblocker-there-are-many = Mae yna lawer o offer rhwystro hysbysebion i'w harchwilio, pob un yn cynnig nodweddion sy'n gweddu i wahanol ddewisiadau. Mae dod o hyd i'r un iawn i chi yn dibynnu ar eich dymuniadau a'ch arferion pori. Dyma ychydig o awgrymiadau i'w hystyried:

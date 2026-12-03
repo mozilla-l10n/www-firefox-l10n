@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Personi mesatar sheh mesatarisht 4 
 features-adblocker-an-ad-blocker-is-a-piece = Një bllokues reklamash është një copë software-i që mund të përdoret për të bllokuar reklama dhe punon në dy rrugë. Rruga e parë është kur një bllokues reklamash bllokon sinjalin prej një shërbyesi të reklamuesit, kështu që reklama nuk shfaqet kurrë në faqen tuaj. Një rrugë tjetër në të cilën funksionojnë bllokuesit e reklamave është përmes bllokimi pjesësh të një sajti të cilat mund të jenë reklama.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Këto reklama mund të jenë reklama video të zhurmshme, reklama që ju ndjekin nëpër internet, gjurmues, <em>cookies</em> palësh të treta, etj. Që të përdorni një bllokues reklamash, mund të kërkoni për shtesa bllokuesi reklamash të gatshme për shfletuesin tuaj. <a href="{ $firefox }">{ -brand-name-firefox }-i</a>, për shembull, ka <a href="{ $addons }">këtë listë shtesash të miratuara bllokuesish reklamash</a>. Klikoni në këtë listë (ose mbi bllokues reklamash që janë të miratuar për shfletuesin tuaj) dhe shihni se cili plotëson nevojat tuaja.
 features-adblocker-find-the-right-ad-blocker = Gjeni bllokuesin e duhur të reklamave për ju
 features-adblocker-there-are-scores-of-content = Ka bllokues të shumtë lënde, por ja pak mundësi fantastike të zgjedhura nga { -brand-name-mozilla }…

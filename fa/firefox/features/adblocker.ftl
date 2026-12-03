@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = هر فرد به‌طور میان�
 features-adblocker-an-ad-blocker-is-a-piece = مسدودکنندهٔ تبلیغات نرم‌افزاری است که برای مسدود کردن تبلیغات به کار می‌رود و به دو روش کار می‌کند. روش اول این است که سیگنال سرور تبلیغ‌دهنده را مسدود می‌کند تا تبلیغ هرگز روی صفحهٔ شما ظاهر نشود. روش دیگر، مسدود کردن بخش‌هایی از وب‌سایت است که ممکن است تبلیغ باشند.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = این تبلیغ‌ها ممکن است ویدیوهای پرسروصدا، تبلیغ‌هایی که در سراسر وب دنبالتان می‌کنند، ردیاب‌ها، کوکی‌های شخص ثالث و موارد دیگر باشند. برای استفاده از مسدودکنندهٔ تبلیغات، می‌توانید در میان افزونه‌های مرورگرتان دنبال مسدودکننده‌های تبلیغات بگردید. برای مثال، <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">این فهرست از افزونه‌های تأییدشدهٔ مسدودکنندهٔ تبلیغات</a> را دارد. این فهرست (یا مسدودکننده‌های تأییدشده برای مرورگر خودتان) را باز کنید و ببینید کدام با نیازتان جور است.
 features-adblocker-find-the-right-ad-blocker = مسدودکنندهٔ تبلیغات مناسب خودتان را پیدا کنید
 features-adblocker-there-are-scores-of-content = ده‌ها مسدودکنندهٔ محتوا وجود دارد، اما این‌ها چند گزینهٔ عالی هستند که { -brand-name-mozilla } برگزیده است…

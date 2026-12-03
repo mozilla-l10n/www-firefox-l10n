@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = V dnešnom digitálnom svete môže
 features-adblocker-ad-blockers-work = Blokovače reklám fungujú dvoma kľúčovými spôsobmi: bránia načítaniu obsahu, ako sú reklamy, a blokovaním častí webových stránok, ktoré tieto prvky hosťujú. Môže to zahŕňať videoreklamy, prispôsobené reklamy, ktoré vás sledujú na webe, a dokonca aj sledovacie prvky tretích strán.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Používanie blokovačov reklám je jednoduché. Mnohé dôveryhodné možnosti sú k dispozícii ako doplnky prehliadača, vďaka čomu je ľahké nájsť riešenie, ktoré vyhovuje vašim potrebám. Napríklad <a href="{ $firefox }">{ -brand-name-firefox }</a> ponúka <a href="{ $addons }">zoznam schválených rozšírení</a> navrhnutých tak, aby zlepšili vaše prehliadanie a zároveň rešpektovali vaše súkromie.
 features-adblocker-finding-the-right = Nájdite pre vás ten správny blokovač reklám
 features-adblocker-there-are-many = Existuje mnoho nástrojov na blokovanie reklám, z ktorých každý ponúka funkcie, ktoré vyhovujú iným preferenciám. Nájdenie toho pravého pre vás závisí od vašich túžob a zvykov prehliadania. Tu je niekoľko tipov, ktoré treba zvážiť:

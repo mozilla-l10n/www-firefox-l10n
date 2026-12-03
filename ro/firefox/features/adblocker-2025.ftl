@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = În lumea digitală de astăzi, int
 features-adblocker-ad-blockers-work = Instrumentele de blocare a reclamelor funcționează în două moduri-cheie: prin împiedicarea încărcării conținutului, cum ar fi reclame, și prin blocarea secțiunilor site-urilor web care găzduiesc aceste elemente. Pot include reclame video, reclame personalizate care te urmăresc pe web și chiar elemente de urmărire de la terți.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Utilizarea unui instrument de blocare a reclamelor este simplă. Multe opțiuni de încredere sunt disponibile ca extensii de browser, ceea ce facilitează găsirea unei soluții care să corespundă nevoilor tale. De exemplu, <a href="{ $firefox }">{ -brand-name-firefox }</a> oferă <a href="{ $addons }">o listă de extensii aprobate</a> concepute pentru a-ți îmbunătăți experiența de navigare, respectându-ți în același timp confidențialitatea.
 features-adblocker-finding-the-right = Găsirea instrumentului potrivit pentru tine de blocare a reclamelor
 features-adblocker-there-are-many = Sunt multe instrumente de blocare a reclamelor pe care le poți explora, fiecare oferind funcționalități pentru diferite preferințe. Găsirea celui potrivit depinde de ce vrei și de obiceiurile tale de navigare. Iată câteva sfaturi de luat în considerare:

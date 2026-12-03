@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = 一般人平均一天會看到 4,00
 features-adblocker-an-ad-blocker-is-a-piece = 廣告封鎖器就是一套用來封鎖廣告用的軟體，可以用兩種方式運作。第一種是直接封鎖來自廣告商伺服器的流量，這樣流量就不會在您開啟的頁面中出現。另一種方式是封鎖網頁中，可能是廣告的內容。
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = 這些廣告可能是吵雜的影片廣告，並且會以追蹤器、第三方 Cookie 等型態會在網路上的各個角落追蹤你。若要使用廣告封鎖器，可以直接搜尋您的瀏覽器所適用的附加元件。舉例來說，<a href="{ $firefox }">{ -brand-name-firefox }</a> 就有<a href="{ $addons }">這些經過審核的廣告封鎖附加元件</a>。可以看看此清單中有哪套符合您的需求。
 features-adblocker-find-the-right-ad-blocker = 尋找最合適您的廣告封鎖器
 features-adblocker-there-are-scores-of-content = 市面上有許多內容封鎖器，以下是一些 { -brand-name-mozilla } 的精選項目…

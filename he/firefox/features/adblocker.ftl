@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = האדם הממוצע רואה במ
 features-adblocker-an-ad-blocker-is-a-piece = חוסם פרסומות הוא תוכנה שניתן להשתמש בה כדי לחסום פרסומות, והם פועלים בשתי דרכים. הדרך הראשונה היא כאשר חוסם פרסומות חוסם את האות משרת של מפרסם, כך שהפרסומת לעולם לא תופיע בדף שלכם. דרך נוספת שבה חוסמי פרסומות פועלים היא על ידי חסימת חלקים באתר שיכולים להיות פרסומות.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = פרסומות אלו עשויות להיות פרסומות וידאו רועשות, מודעות שעוקבות אחריכם ברחבי האינטרנט, רכיבי מעקב, עוגיות מצד שלישי ועוד. כדי להשתמש בחוסם פרסומות, ניתן לחפש אחר תוספות חוסמי פרסומות הזמינות בדפדפן שלכם. <a href="{ $firefox }">ל־{ -brand-name-firefox }</a>, למשל, יש <a href="{ $addons }">רשימה זו של תוספות חוסמי פרסומות מאושרות</a>. לחצו על רשימה זו (או חוסמי פרסומות שמאושרים לשימוש עבור הדפדפן שלכם) כדי לראות איזה מהם מתאים לצרכים שלכם.
 features-adblocker-find-the-right-ad-blocker = מצאו את חוסם הפרסומות המתאים לכם
 features-adblocker-there-are-scores-of-content = ישנם עשרות חוסמי תוכן בשוק, אבל הנה כמה אפשרויות נהדרות שנבחרו על־ידי { -brand-name-mozilla }…

@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = ຄົນທົ່ວໄປເຫ�
 features-adblocker-an-ad-blocker-is-a-piece = ຕົວບລັອກໂຄສະນາເປັນຊິ້ນສ່ວນຂອງຊອບແວທີ່ສາມາດຖືກນໍາໃຊ້ເພື່ອສະກັດການໂຄສະນາ, ແລະພວກເຂົາເຮັດວຽກໃນສອງທາງ. ວິທີທໍາອິດແມ່ນເມື່ອຕົວສະກັດການໂຄສະນາຂັດຂວາງສັນຍານຈາກເຄື່ອງແມ່ຂ່າຍຂອງຜູ້ໂຄສະນາ, ດັ່ງນັ້ນໂຄສະນາບໍ່ເຄີຍສະແດງຢູ່ໃນຫນ້າຂອງທ່ານ. ອີກວິທີຫນຶ່ງທີ່ຕົວບລັອກໂຄສະນາເຮັດວຽກແມ່ນໂດຍການຂັດຂວາງພາກສ່ວນຂອງເວັບໄຊທ໌ທີ່ອາດຈະເປັນໂຄສະນາ.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = ໂຄສະນາເຫຼົ່ານີ້ອາດຈະເປັນໂຄສະນາວິດີໂອດັງໆ, ໂຄສະນາທີ່ຕິດຕາມເຈົ້າຢູ່ທົ່ວເວັບ, ຕົວຕິດຕາມ, ຄຸກກີ້ພາກສ່ວນທີສາມ ແລະອື່ນໆອີກ. ເພື່ອໃຊ້ຕົວບລັອກໂຄສະນາ, ທ່ານສາມາດຊອກຫາສ່ວນເສີມຕົວບລັອກໂຄສະນາທີ່ມີຢູ່ໃນຕົວທ່ອງເວັບຂອງທ່ານ. ຕົວຢ່າງ <a href="{ $firefox }">{ -brand-name-firefox }</a>, ມີ <a href="{ $addons }">ລາຍຊື່ຂອງ add-ons ຕົວບລັອກໂຄສະນາທີ່ໄດ້ຮັບການອະນຸມັດນີ້</a> a>. ໃຫ້ຄລິກໃສ່ບັນຊີລາຍຊື່ນີ້ (ຫຼືຕົວສະກັດການໂຄສະນາທີ່ໄດ້ຮັບການອະນຸມັດສໍາລັບຕົວທ່ອງເວັບຂອງທ່ານ) ແລະເບິ່ງທີ່ເຫມາະກັບຄວາມຕ້ອງການຂອງທ່ານ.
 features-adblocker-find-the-right-ad-blocker = ຊອກຫາຕົວສະກັດການໂຄສະນາທີ່ເຫມາະສົມສໍາລັບທ່ານ
 features-adblocker-there-are-scores-of-content = ມີຫຼາຍຕົວບລັອກເນື້ອຫາຢູ່ບ່ອນນັ້ນ, ແຕ່ນີ້ແມ່ນບາງທາງເລືອກທີ່ດີເລີດທີ່ຈັດໂດຍ { -brand-name-mozilla }…

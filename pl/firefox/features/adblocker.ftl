@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Przeciętny człowiek widzi średni
 features-adblocker-an-ad-blocker-is-a-piece = Bloker reklam to oprogramowanie, którego można używać do blokowania reklam, działające na dwa sposoby. Pierwszy polega na tym, że bloker blokuje sygnał z serwera reklamodawcy, więc reklama nigdy nie pojawia się na stronie. Drugi sposób blokuje części stron, które mogą być reklamami.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Mogą to być głośne reklamy wideo, reklamy śledzące Cię w Internecie, elementy śledzące, ciasteczka zewnętrznych witryn i wiele więcej. Aby używać blokera reklam, możesz wyszukać dodatki blokujące reklamy dostępne w używanej przeglądarce. <a href="{ $firefox }">{ -brand-name-firefox }</a>, na przykład, ma <a href="{ $addons }">listę zatwierdzonych dodatków blokujących reklamy</a>. Kliknij tę listę (lub blokery reklam zatwierdzone dla Twojej przeglądarki) i sprawdź, który pasuje do Twoich potrzeb.
 features-adblocker-find-the-right-ad-blocker = Znajdź odpowiedni bloker reklam dla siebie
 # Variables:

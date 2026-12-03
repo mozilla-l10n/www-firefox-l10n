@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = En el mundo digital de hoy, la Web 
 features-adblocker-ad-blockers-work = Los bloqueadores de publicidad funcionan de dos maneras fundamentales: evitando que se cargue contenido como las publicidades y bloqueando las secciones de los sitios web que alojan esos elementos. Esto puede incluir anuncios de video, anuncios personalizados que te siguen por toda la web e incluso rastreadores de terceros.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Usar un bloqueador de publicidad es sencillo. Hay muchas opciones confiables disponibles como complementos del navegador, lo que facilita la búsqueda de una solución que se adapte a tus necesidades. Por ejemplo, <a href="{ $firefox }">{ -brand-name-firefox }</a> ofrece <a href="{ $addons }">una lista de extensiones aprobadas</a> diseñadas para mejorar tu experiencia de navegación respetando tu privacidad.
 features-adblocker-finding-the-right = Encontrá el bloqueador de publicidad adecuado para vos
 features-adblocker-there-are-many = Hay muchas herramientas de bloqueo de publicidad para explorar, cada una con funciones que se adaptan a diferentes preferencias. Encontrar el más adecuado para vos depende de tus deseos y hábitos de navegación. Acá hay algunos consejos a considerar:

@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = در دنیای دیجیتال ام
 features-adblocker-ad-blockers-work = مسدودکننده‌های تبلیغات به دو روش اصلی کار می‌کنند: جلوی بار شدن محتوایی مثل تبلیغات را می‌گیرند و بخش‌هایی از وب‌سایت‌ها را که میزبان این عناصرند مسدود می‌کنند. این شامل تبلیغات ویدیویی، تبلیغات شخصی‌سازی‌شده‌ای که در سراسر وب دنبالتان می‌کنند و حتی ردیاب‌های شخص ثالث می‌شود.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = استفاده از مسدودکنندهٔ تبلیغات ساده است. گزینه‌های معتبر فراوانی به شکل افزونهٔ مرورگر وجود دارند و پیدا کردن راه‌حلی که با نیازتان جور باشد آسان است. برای مثال، <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">فهرستی از افزونه‌های تأییدشده</a> ارائه می‌دهد که برای بهتر کردن تجربهٔ مرور و در عین حال احترام به حریم خصوصی شما طراحی شده‌اند.
 features-adblocker-finding-the-right = پیدا کردن مسدودکنندهٔ تبلیغات مناسب شما
 features-adblocker-there-are-many = ابزارهای مسدودسازی تبلیغات فراوانی برای امتحان کردن هست و هر کدام قابلیت‌هایی متناسب با سلیقه‌های مختلف دارند. انتخاب ابزار مناسب به خواسته‌ها و عادت‌های مرور شما بستگی دارد. چند نکته که بهتر است در نظر بگیرید:

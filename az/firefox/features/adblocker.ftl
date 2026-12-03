@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Orta statistik insan gündə orta h
 features-adblocker-an-ad-blocker-is-a-piece = Reklam əngəlləyicisi reklamları əngəlləmək üçün istifadə edilə bilən proqram təminatıdır və iki şəkildə işləyir. Birinci yol, reklam əngəlləyicinin reklamverənin serverindən gələn siqnalı əngəlləməsidir ki, beləliklə reklam heç vaxt səhifənizdə görünmür. Reklam əngəlləyicilərin işləməsinin başqa bir yolu isə veb-saytın reklam ola biləcək hissələrini əngəlləməkdir.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Bu reklamlar səs-küylü video reklamlar, internetdə sizi izləyən reklamlar, izləyicilər, üçüncü tərəf çərəzləri və s. ola bilər. Reklam əngəlləyicidən istifadə etmək üçün səyyahınızda mövcud olan reklam əngəlləyici əlavələri axtara bilərsiniz. Məsələn, <a href="{ $firefox }">{ -brand-name-firefox }</a> səyyahında <a href="{ $addons }">təsdiqlənmiş reklam əngəlləyici əlavələrin bu siyahısı</a> var. Bu siyahıya (və ya səyyahınız üçün təsdiqlənmiş reklam əngəlləyicilərə) klikləyin və hansının ehtiyaclarınıza uyğun olduğunu görün.
 features-adblocker-find-the-right-ad-blocker = Sizin üçün doğru reklam əngəlləyicisini tapın
 features-adblocker-there-are-scores-of-content = Mövcud xeyli məzmun əngəlləyicilər var, lakin burada { -brand-name-mozilla } tərəfindən seçilmiş bir neçə fantastik seçim təqdim olunur…

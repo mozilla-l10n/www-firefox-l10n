@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Այսօրվա թվային աշխ�
 features-adblocker-ad-blockers-work = Գովազդի արգելափակիչները գործում են երկու հիմնական եղանակով՝ կանխելով բովանդակության, օրինակ՝ գովազդների, բեռնումը և արգելափակելով կայքերի այն հատվածները, որոնք պարունակում են այդ տարրերը: Սա կարող է ներառել տեսագովազդներ, անհատականացված գովազդներ, որոնք հետևում են ձեզ ամբողջ համացանցում, և նույնիսկ երրորդ կողմի հետագծիչներ:
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Գովազդի արգելափակիչ օգտագործելը շատ պարզ է: Բազմաթիվ վստահելի տարբերակներ հասանելի են որպես դիտարկիչի հավելումներ, ինչը հեշտացնում է ձեր կարիքներին համապատասխանող լուծում գտնելը: Օրինակ՝ <a href="{ $firefox }">{ -brand-name-firefox }</a>-ը առաջարկում է <a href="{ $addons }">հաստատված ընդլայնումների ցանկ</a>, որը նախատեսված է ձեր դիտարկման փորձը բարելավելու համար՝ հարգելով ձեր գաղտնիությունը:
 features-adblocker-finding-the-right = Գտեք ձեզ համար ճիշտ գովազդի արգելափակիչը
 features-adblocker-there-are-many = Կան բազմաթիվ գովազդի արգելափակման գործիքներ, որոնք կարելի է ուսումնասիրել, որոնցից յուրաքանչյուրն առաջարկում է տարբեր նախասիրություններին համապատասխանող գործառույթներ: Ձեզ համար ճիշտը գտնելը կախված է ձեր ցանկություններից և դիտարկիչ սովորություններից: Ահա մի քանի խորհուրդ, որոնք պետք է հաշվի առնել.

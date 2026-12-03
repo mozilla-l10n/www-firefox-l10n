@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Људи виде око 4000 ре�
 features-adblocker-an-ad-blocker-is-a-piece = Блокатор реклама је софтвер који блокира рекламе и ради на два начина. Први је да се директно блокира сигнал са сервера оглашивача, како се рекламе више не би појављивале на вашим страницама. Други начин је да се блокира садржај странице који може да буде реклама.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Ове рекламе могу бити гласне видео рекламе, рекламе које вас прате на интернету, колачићи трећих страна и још много тога. Да бисте користили блокатор реклама, можете претраживати додатке који су доступни за ваш прегледач. <a href="{ $firefox }">{ -brand-name-firefox }</a>, на пример, има <a href="{ $addons }">ову листу одобрених додатака за блокирање реклама</a>. Кликните на ову листу и погледајте који од њих задовољава ваше потребе.
 features-adblocker-find-the-right-ad-blocker = Пронађите блокатор реклама који вам одговара
 features-adblocker-there-are-scores-of-content = Постоји велики број блокатора садржаја, али ово је неколико фантастичних опција које је одабрала { -brand-name-mozilla }…

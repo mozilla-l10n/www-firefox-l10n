@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Povprečna oseba na dan vidi v povp
 features-adblocker-an-ad-blocker-is-a-piece = Orodje za zavračanje oglasov je del programske opreme, s katero se lahko zavrnejo oglasi, in delujejo na dva načina. Prvi način je, ko orodje za zavračanje oglasov zavrne signal s strežnika oglaševalca, tako da se oglas na strani nikoli ne prikaže. Drugi način delovanja orodij za zavračanje oglasov je z zavračanjem delov spletnih strani, na katerih bi lahko bili oglasi.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Ti oglasi so lahko glasni video oglasi, oglasi, ki vas spremljajo po spletu, sledilci, piškotki tretjih strani in drugo. Če želite uporabiti orodje za zavračanje oglasov, lahko poiščete dodatke, ki so na voljo v vašem brskalniku. <a href="{ $firefox }">{ -brand-name-firefox }</a> ponuja <a href="{ $addons }">ta seznam odobrenih dodatkov za zavračanje oglasov</a>. Kliknite ta seznam (ali orodja za zavračanje oglasov, ki so odobrena za vaš brskalnik) in najdite sebi primernega.
 features-adblocker-find-the-right-ad-blocker = Poiščite pravo orodje za zavračanje oglasov
 features-adblocker-there-are-scores-of-content = Obstajajo brezštevilna orodja za blokiranje vsebine, tu pa je nekaj res odličnih po izboru { -brand-name-mozilla(sklon: "rodilnik") } …

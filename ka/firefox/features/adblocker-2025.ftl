@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = დღევანდელ ცი�
 features-adblocker-ad-blockers-work = რეკლამის შემზღუდავები ორი გზით მუშაობს: ირიდებს მასალების, მათ შორის რეკლამების, ჩატვირთვას და ზღუდავს ვებსაიტის გარკვეულ ნაწილების. ეს შეიძლება მოიცავდეს ვიდეორეკლამებს, პირად მონაცემებზე დაფუძნებულ რეკლამებს, რომლებიც ყველგან თან დაგყვებათ და გარეშე მხარის მეთვალყურეებსაც კი.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = რეკლამის შემზღუდავის გამოყენება ადვილია. ბევრი სანდო საშუალებაა ასარჩევად ხელმისაწვდომი ბრაუზერის დამატებების სახით, რომ სასურველი და თქვენს საჭიროებებზე მორგებულის მონახვა შეძლოთ. მაგალითად, <a href="{ $firefox }">{ -brand-name-firefox }</a> აქვე გთავაზობთ სიას <a href="{ $addons }">დამოწმებული გაფართოებებისას</a>, რომლებიც განკუთვნილია გვერდების მონახულების გასაუმჯობესებლად თქვენი პირადი მონაცემების ხელშეუხებლად.
 features-adblocker-finding-the-right = იპოვეთ რეკლამების თქვენთვის შესაფერისი შემზღუდავი
 features-adblocker-there-are-many = რეკლამის შეზღუდვის მრავალი საშუალებაა, რომელთა მოსინჯვაც შეიძლება და რომელთაგან თითოეული გთავაზობთ შესაძლებლობებს სხვადასხვა საჭიროებისათვის. შესაფერისის პოვნა დამოკიდებულია თქვენს სურვილებსა და გვერდების მონახულების ჩვეულებებზე. აქვეა რამდენიმე გასათვალისწინებელი რჩევა:

@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = In le mundo digital hodierne, le we
 features-adblocker-ad-blockers-work = Le blocatores de annuncios publicitari functiona in duo manieras clave: impediente contento, tal como annuncios publicitari, de cargar e blocante sectiones de sitos web que hospita ille elementos. Isto pote includer annuncios publicitari video, annuncios publicitari personalisate que te seque a transverso le web, e mesmo traciatores de tertie-parte.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Usar un blocator de annuncios publicitari es immediate. Multe optiones digne de fide es disponibile como additivos de navigator, rendente facile trovar un solution que functiona pro tu besonios. Per exemplo, <a href="{ $firefox }">{ -brand-name-firefox }</a> offere <a href="{ $addons }">un lista de extensiones approbate</a> designate pro meliorar tu experientia de navigation respectante tu confidentialitate.
 features-adblocker-finding-the-right = Trovar le juste blocator de annuncios publicitari pro te
 features-adblocker-there-are-many = Il ha multe applicationes de blocada publicitari pro navigatores, cata un offere functiones apte a differente preferentias. Trovar illo juste pro te depende de tu desiros e habitudes de navigation. Ecce alcun consilios a considerar:

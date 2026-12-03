@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Bugünkü rəqəmsal dünyada inter
 features-adblocker-ad-blockers-work = Reklam əngəlləyiciləri iki əsas yolla işləyir: reklamlar kimi məzmunun yüklənməsinin qarşısını almaqla və həmin elementləri saxlayan veb-saytların hissələrini əngəlləməklə. Bura video reklamlar, internetdə sizi izləyən fərdiləşdirilmiş reklamlar və hətta üçüncü tərəf izləyiciləri daxil ola bilər.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Reklam əngəlləyicidən istifadə etmək sadədir. Bir çox etibarlı seçim səyyah əlavələri kimi mövcuddur və bu da ehtiyaclarınıza uyğun həlli tapmağı asanlaşdırır. Məsələn, <a href="{ $firefox }">{ -brand-name-firefox }</a> məxfiliyinizə hörmət edərkən səyahət təcrübənizi yaxşılaşdırmaq üçün hazırlanmış <a href="{ $addons }">təsdiqlənmiş uzantıların siyahısını</a> təqdim edir.
 features-adblocker-finding-the-right = Sizin Üçün Doğru Reklam Əngəlləyicisinin Tapılması
 features-adblocker-there-are-many = Kəşf ediləcək çoxlu reklam əngəlləmə alətləri var və hər biri müxtəlif seçimlərə uyğun özəlliklər təklif edir. Sizin üçün doğru olanı tapmaq istəklərinizdən və səyahət vərdişlərinizdən asılıdır. Nəzərə almalı olduğunuz bir neçə məsləhət:

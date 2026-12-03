@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Mae'r person cyffredin yn gweld 4,0
 features-adblocker-an-ad-blocker-is-a-piece = Mae rhwystrydd hysbysebion yn ddarn o feddalwedd y mae modd ei ddefnyddio i atal hysbysebion, ac maen nhw'n gweithio mewn dwy ffordd. Y ffordd gyntaf yw pan fydd rhwystrydd hysbysebion yn rhwystro'r signal gan weinyddwr yr hysbysebwr, felly nid yw'r hysbyseb byth yn ymddangos ar eich tudalen. Ffordd arall mae'r rhwystrydd hysbysebion yn gweithio yw drwy rwystro rhannau o wefan a allai fod yn hysbysebion.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Gall yr hysbysebion hyn fod yn hysbysebion fideo swnllyd, hysbysebion sy'n eich dilyn o gwmpas y we, tracwyr, cwcis trydydd parti, a mwy. I ddefnyddio rhwystrydd hysbysebion, gallwch chwilio am rwystrydd hysbysebion sydd ar gael yn eich porwr. Mae gan <a href="{ $firefox }">{ -brand-name-firefox }</a>, er enghraifft, <a href="{ $addons }">y rhestr hon o ychwanegion rheolyddion hysbysebion cymeradwy</a>. Cliciwch ar y rhestr hon (neu reolyddion hysbysebion cymeradwy ar gyfer eich porwr) a gweld pa un sy'n gweddu i'ch anghenion.
 features-adblocker-find-the-right-ad-blocker = Dod o hyd i'r rheolydd hysbysebion cywir i chi
 features-adblocker-there-are-scores-of-content = Mae yna ugeiniau o rwystrwyr cynnwys ar gael, ond dyma rai dewisiadau gwych wedi'u crynhoi gan { -brand-name-mozilla }…

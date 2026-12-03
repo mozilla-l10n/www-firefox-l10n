@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Den gennemsnitlige person ser i gen
 features-adblocker-an-ad-blocker-is-a-piece = Adblockere er små programmer, der bruges til at blokere reklamer. De virker på to måder: 1. Adblockeren blokerer data fra annoncørens server, så reklamen aldrig når frem til siden, du besøger, 2. Adblockeren blokerer de sektioner på siden, der ofte anvendes til reklamer.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Disse annoncer kan være larmende video-annoncer, bannere, der følger dig rundt på nettet, tredjeparts-cookies og mere. Hvis du vil bruge en adblocker, så kan du søge efter adblocker-tilføjelser til din browser. <a href="{ $firefox }">{ -brand-name-firefox }</a> har fx <a href="{ $addons }">en liste med godkendte adblocker-tilføjelser</a>. Undersøg adblockerne på listen (eller adblockere, der er godkendt til din browser), og se, hvilken der passer bedst til dine behov.
 features-adblocker-find-the-right-ad-blocker = Find den rigtige adblocker
 features-adblocker-there-are-scores-of-content = Der findes masser af software til blokering af indhold, men her er et par rigtigt gode alternativer udvalgt af { -brand-name-mozilla }…

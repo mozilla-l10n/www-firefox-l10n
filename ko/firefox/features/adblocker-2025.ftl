@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = 오늘날의 디지털 세계에서
 features-adblocker-ad-blockers-work = 광고 차단은 두 가지 주요 방법으로 작동합니다: 광고와 같은 콘텐츠가 로딩되지 않도록 하는 것과 이러한 요소를 호스팅하는 웹사이트의 일부를 차단하는 것입니다. 여기에는 동영상 광고, 웹에서 사용자를 따라다니는 맞춤형 광고, 심지어 제 3자 추적기가 포함될 수 있습니다.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = 광고 차단기를 사용하는 것은 간단합니다. 신뢰할 수 있는 많은 옵션이 브라우저 부가 기능으로 제공되므로 요구 사항에 맞는 솔루션을 쉽게 찾을 수 있습니다. 예를 들어, <a href="{ $firefox }">{ -brand-name-firefox }</a>는 <a href="{ $addons }">승인된 확장 기능 목록</a>을 통해 개인 정보를 존중하면서 브라우징 경험을 제공합니다.
 features-adblocker-finding-the-right = 맞춤형 광고 차단기 찾기
 features-adblocker-there-are-many = 많은 맞춤형 광고 차단 도구가 있으며, 각 도구는 서로 다른 선호도에 맞는 기능을 제공합니다. 사용자의 취향과 탐색 습관에 따라 적합한 브라우저를 찾을 수 있습니다. 다음은 고려해야 할 몇 가지 사항입니다.

@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Trong thế giới kỹ thuật s�
 features-adblocker-ad-blockers-work = Trình chặn quảng cáo hoạt động theo hai cách chính: bằng cách ngăn chặn nội dung, chẳng hạn như quảng cáo, tải và chặn các phần của các trang web lưu trữ các yếu tố đó. Điều này có thể bao gồm quảng cáo video, quảng cáo được cá nhân hóa theo dõi bạn trên web và thậm chí cả trình theo dõi của bên thứ ba.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Sử dụng trình chặn quảng cáo để đơn giản hoá. Nhiều tùy chọn đáng tin cậy có sẵn dưới dạng các tiện ích mở rộng trình duyệt, giúp bạn dễ dàng tìm thấy một giải pháp phù hợp với nhu cầu của bạn. Ví dụ, <a href="{ $firefox }">{ -brand-name-firefox }</a> cung cấp <a href="{ $addons }">một danh sách các tiện ích mở rộng được phê duyệt</a> được thiết kế để cải thiện trải nghiệm duyệt của bạn trong khi tôn trọng quyền riêng tư của bạn.
 features-adblocker-finding-the-right = Tìm trình chặn quảng cáo phù hợp cho bạn
 features-adblocker-there-are-many = Có nhiều công cụ chặn quảng cáo để khám phá, mỗi tính năng cung cấp phù hợp với các sở thích khác nhau. Tìm đúng một trình chặn cho bạn phụ thuộc vào mong muốn và thói quen duyệt web của bạn. Dưới đây là một vài mẹo để xem xét:

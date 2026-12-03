@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Le persona medie vide circa 4000 an
 features-adblocker-an-ad-blocker-is-a-piece = Un blocator de publicitate es un pecia de software que pote esser usate pro blocar annuncios e que labora in duo manieras. Le prime maniera es blocar le signal de un servitor de publicitate, de maniera que le annuncios non apparera jammais sur tu pagina. Un altere maniera es blocar le sectiones de un sito web que poterea esser annuncios.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Iste annuncios pote esser videos aggressive, annuncios que te seque per tote le web, traciatores, cookies de tertios, etc. Pro obtener un blocator de publicitate, tu pote cercar additivos disponibile pro tu navigator. <a href="{ $firefox }">{ -brand-name-firefox }</a>, per exemplo, ha <a href="{ $addons }">iste lista de additivos blocator approbate</a>. Consulta iste lista (o, si tu usa un altere navigator, su lista de blocatores approbate) e vide qual corresponde a tu requisitos.
 features-adblocker-find-the-right-ad-blocker = Trova le blocator de publicitate juste pro te
 features-adblocker-there-are-scores-of-content = Il ha decenas de blocatores de contento circa, ma ecce alcun phantastic optiones curate per { -brand-name-mozilla }…

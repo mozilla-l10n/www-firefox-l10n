@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = I genomsnitt ser en person 4 000 an
 features-adblocker-an-ad-blocker-is-a-piece = En annonsblockerare är en mjukvara som kan användas för att blockera annonser och de fungerar på två sätt. Det första sättet är när en annonsblockerare blockerar signalen från en annonsörs server, så annonsen aldrig visas på din dator/mobil. Ett annat sätt att annonsblockerare fungerar är att blockera delar av en webbplats som kan vara annonser.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Dessa annonser kan vara höga videoannonser, annonser som följer dig på nätet, spårare, kakor från tredje part och mer. Om du vill använda en annonsblockerare kan du söka efter tillägg för annonsblockerare som är tillgängliga i din webbläsare. <a href="{ $firefox }">{ -brand-name-firefox }</a> har till exempel <a href="{ $addons }">den här listan över godkända tillägg för annonsblockering</a>. Klicka på den här listan (eller annonsblockerare som är godkända för din webbläsare) och se vilka som passar dina behov.
 features-adblocker-find-the-right-ad-blocker = Hitta rätt annonsblockerare för dig
 features-adblocker-there-are-scores-of-content = Det finns mängder av innehållsblockerare där ute, men här är några fantastiska alternativ utvalda av { -brand-name-mozilla }…

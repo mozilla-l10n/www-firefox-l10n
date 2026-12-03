@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = L’utente medio visualizza circa 4
 features-adblocker-an-ad-blocker-is-a-piece = Un’applicazione di blocco pubblicità è un software usato per impedire la comparsa di annunci pubblicitari e funziona in due modi. Il primo è bloccare il segnale dal server dell’inserzionista, impedendogli di mostrare annunci sulla tua pagina. Un’altra via di azione è bloccare le singole sezioni della pagina web che potrebbero contenere annunci.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Questi annunci potrebbero essere video ad alto volume, pubblicità che ti seguono per tutto il Web, elementi traccianti, cookie di terze parti e altro ancora. Se vuoi adottare un’applicazione di blocco pubblicità, cerca fra i componenti aggiuntivi disponibili per il tuo browser. <a href="{ $firefox }">{ -brand-name-firefox }</a>, ad esempio, offre <a href="{ $addons }">questa lista di componenti aggiuntivi blocca pubblicità approvati</a>. Scegli da quest’elenco (oppure da un elenco di componenti aggiuntivi approvati per il tuo browser) quello che si adatta meglio alle tue esigenze.
 features-adblocker-find-the-right-ad-blocker = Scopri il blocca pubblicità adatto alle tue esigenze
 features-adblocker-there-are-scores-of-content = Esistono moltissimi strumenti per il blocco dei contenuti, ma ecco alcune fantastiche opzioni a cura di { -brand-name-mozilla }…

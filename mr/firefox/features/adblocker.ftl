@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = एक साधारण माण
 features-adblocker-an-ad-blocker-is-a-piece = जाहिरातविरोधक हे एक छोटं सॉफ्टवेअर आहे जे जाहिराती अडविण्यासाठी वापरलं जातं, आणि ते दोन प्रकारे आपलं कार्य करतं. प्रथम मार्गाने ते जाहिरात देणाऱ्याच्या सर्वरच्या सिग्नलला अडवतं जेणेकरून जाहिरात आपल्या वेबपृष्ठावर कधी दिसतंच नाही. दुसऱ्या मार्गे जाहिरातविरोधक पृष्ठाच्या अशा भागांना अडवते जे जाहिराती असू शकतात.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = या जाहिराती मोठ्या आवाजातील व्हिडिओ जाहिराती, आपल्या वेबवरुन येणार्‍या जाहिराती, ट्रॅकर्स, तृतीय-पक्षाच्या कुकीज आणि बरेच काही असू शकतात. जाहिरात ब्लॉकर वापरण्यासाठी, आपण आपल्या ब्राउझरमध्ये उपलब्ध असलेल्या ब्लॉगर अ‍ॅड-ऑन शोधू शकता. उदाहरणार्थ, <a href="{ $firefox }">{ -brand-name-firefox }</a> कडे जाहिरात विरोधक अ‍ॅड-ऑनची <a href="{ $addons }">ही मंजूर सूची आहे</a>. या सूचीवर (किंवा आपल्या ब्राउझरसाठी मंजूर झालेल्या जाहिरात विरोधकावर) क्लिक करा आणि आपल्या गरजेनुसार निवडा.
 features-adblocker-find-the-right-ad-blocker = आपल्यासाठी योग्य जाहिरात ब्लॉकर शोधा
 features-adblocker-create-a-tracker-free = मजकूर अवरोधनासह ट्रॅकर-मुक्त क्षेत्र तयार करा

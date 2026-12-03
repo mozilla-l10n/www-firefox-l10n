@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Среднестатистичес�
 features-adblocker-an-ad-blocker-is-a-piece = Блокировщик рекламы — это программа, которая используется для блокировки рекламы, и она может работать двумя способами. Первый — блокировка сигнала с сервера рекламодателя, вследствие чего реклама не отображается на посещаемой странице. Второй — блокирование разделов веб-сайта, которые могут содержать рекламу.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Объявления могут быть громкой видеорекламой, рекламой, отслеживающей вас в Интернете, трекерами, сторонними куками и многим другим. Чтобы воспользоваться блокировщиком рекламы, вы можете поискать его среди дополнений, доступных для вашего браузера. Например, для <a href="{ $firefox }">{ -brand-name-firefox }</a> существует <a href="{ $addons }">список одобренных дополнений для блокировки рекламы</a>. Откройте этот список (или список таких дополнений для вашего браузера) и выберите то, которое подходит вам больше всего.
 features-adblocker-find-the-right-ad-blocker = Найдите лучший для себя блокировщик рекламы
 features-adblocker-there-are-scores-of-content = Существует множество блокировщиков содержимого, но вот несколько фантастических вариантов от { -brand-name-mozilla }…

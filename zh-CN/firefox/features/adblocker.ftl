@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = 人们平均一天会看到 4,000 �
 features-adblocker-an-ad-blocker-is-a-piece = 广告拦截器是一种可用于屏蔽广告的软件，其以两种方式工作。第一种是直接拦截来自广告商服务器的流量，因此广告就不会显示在您的网页上。另一种方式是屏蔽网页中可能是广告的内容。
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = 这些广告可能是嘈杂的视频广告，并会以跟踪器、第三方Cookie 等型态在网络上的各个角落跟踪你。若要使用广告拦截器，可直接搜索您的浏览器所适用的附加组件。例如，<a href="{ $firefox }">{ -brand-name-firefox }</a>就有<a href="{ $addons }">这些经过审核的广告拦截附加组件</a>。看看有哪个符合您的需求。
 features-adblocker-find-the-right-ad-blocker = 寻找合适的广告拦截器
 features-adblocker-there-are-scores-of-content = 市面上的内容拦截器琳琅满目，{ -brand-name-mozilla } 从中推荐出数款精妙之选……

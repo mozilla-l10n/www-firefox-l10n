@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Қазіргі цифрлық әл�
 features-adblocker-ad-blockers-work = Жарнама бұғаттаушылар екі негізгі жолмен жұмыс істейді: жарнама сияқты мазмұнның жүктелуіне жол бермейді және сол элементтер орналасқан веб-сайттардың бөлімдерін бұғаттау арқылы. Бұған видео жарнамалар, интернетте сізді бақылайтын жекелендірілген жарнамалар және тіпті үшінші тарап трекерлері кіруі мүмкін.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Жарнама бұғаттаушыны пайдалану оңай. Көптеген сенімді нұсқалар браузер қосымшалары түрінде қолжетімді, бұл сіздің қажеттіліктеріңізге сәйкес келетін шешімді табуды жеңілдетеді. Мысалы, <a href="{ $firefox }">{ -brand-name-firefox }</a> жекелігіңізді құрметтей отырып, шолу тәжірибеңізді жақсартуға арналған <a href="{ $addons }">мақұлданған кеңейтулер тізімін</a> ұсынады.
 features-adblocker-finding-the-right = Өзіңізге сәйкес келетін жарнама бұғаттаушыны табу
 features-adblocker-there-are-many = Зерттеуге болатын жарнаманы бұғаттау құралдары өте көп, олардың әрқайсысы әртүрлі талғамға сай мүмкіндіктерді ұсынады. Өзіңізге дұрыс келетінін табу сіздің қалауларыңыз бен шолу дағдыларыңызға байланысты. Міне, ескеретін бірнеше кеңестер:

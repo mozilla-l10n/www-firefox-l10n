@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Tapicha ohecha 4,000 ñemurã pete�
 features-adblocker-an-ad-blocker-is-a-piece = Peteĩ maranduñemurã jokoha ha’e tembiaporape ojeporukuaáva ani hag̃ua ojehecha maranduñemurã, ha omba’apo mokõi hendáicha. Peteĩhápe maranduñemurã jokoha omboyke jehecha apopyvusúgui, péicha pe ñemurã nosẽi nde kuatiaroguépe. Ambue hendáicha umi maranduñemurã jokoha ndohechaukái ñanduti renda vore ikatúva ha’e ñemurã.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Ko’ã ñemurã ikatu ha’e ta’ãngamýi ryapu maranduñemurãva, ñemurã nderapykuehóva ñandutípe, tapykuehoha, kookie mbohapyháva ha hetave. Eiporu hag̃ua maranduñemurã jokoha, ikatu eheka maranduñemurã rembiporu’i jokoha eiporukuaáva ne kundahápe. <a href="{ $firefox }">{ -brand-name-firefox }</a>, techapyrã, oguereko <a href="{ $addons }">ko tembiporu’i rysýi ñemurã jokoha moneĩmbyre</a>. Eikutu ko tysýi ( térã maranduñemurã jokoha moneĩmbyre ne kundahápe g̃uarã) ha ehecha mba’etépa pe eikotevẽva.
 features-adblocker-find-the-right-ad-blocker = Eheka ñemurã jokoha ndéve g̃uarãite
 features-adblocker-there-are-scores-of-content = Oĩ hetaiterei tetepy jokoha, hákatu koãva ha’e hetamba’e { -brand-name-mozilla } oiporavopyréva…

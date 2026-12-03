@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = عام بندہ ہک ݙین٘ہ و�
 features-adblocker-an-ad-blocker-is-a-piece = ایڈ بلاکر سافٹ ویئر دا ہک ٹکڑا ہے جیڑھا اشتہاراں کوں روکݨ کیتے استعمال کیتا ونڄ سڳدا ہے، تے او ݙو طریقیاں نال کم کریندے ہن۔ پہلا طریقہ ایہ ہے جو جݙاں کوئی اشتہار بلاک کرݨ والا کہیں مشتہر دے سرور کنوں سگنل کوں روکیندا ہے، تاں اشتہار کݙاہیں وی تہاݙے ورقہ تے ظاہر نہیں تھیندا۔ اشتہار بلاک کرݨ والیاں دے کم کرݨ دا ٻیا طریقہ ایہ ہے جو کہیں ویب سائٹ دے انہاں حصیاں کوں بلاک کر ݙتا ویسے جیڑھے اشتہاراں تھی سڳدے ہن۔
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = ایہ اشتہارات اُچی آواز وِچ ویڈیو اشہتارات، اینجھے اشتہارات جیڑھے ویب تے تہاݙا پیچھا کریندے ہن، ٹریکرز، تریاکل کوکیاں وغیرہ تھی سڳدے ہن جیڑھے تہاݙے براؤزر وِچ دستیاب ہن۔ <a href="{ $firefox }">{ -brand-name-firefox }</a>، مثال دے طور تے <a href="{ $addons }"> منظور شدہ ایڈ بلاکر ایڈ آنز دی ایہ تندیر ہے </a> ایں تندیر ( یا تہاݙے براؤزر کیتے منظور شدہ ایڈ بلاکرز) تے کلک کرو تے ݙیکھو جو کیڑھا تہاݙیاں لوڑاں دے مطابق ہے۔
 features-adblocker-find-the-right-ad-blocker = آپݨے کیتے ٹھیک مشہوری بلاکر لبھو
 features-adblocker-there-are-scores-of-content = اُتھاں مواد بلاک کرݨ آلے بہوں سارے ہن، پر اتھاں { -brand-name-mozilla } دے چݨے ہوئے کجھ بہترین آپشن ہن۔

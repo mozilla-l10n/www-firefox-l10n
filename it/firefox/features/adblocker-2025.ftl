@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Nel mondo digitale di oggi, il Web 
 features-adblocker-ad-blockers-work = Gli strumenti per il blocco delle pubblicità funzionano principalmente in due modi: impedendo il caricamento di contenuti, come gli annunci pubblicitari, e bloccando le sezioni dei siti web che contengono tali elementi. Questi includono video pubblicitari, annunci personalizzati che ti seguono sul Web e anche elementi traccianti di terze parti.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Utilizzare uno strumento per il blocco delle pubblicità è semplice. Molte opzioni affidabili sono disponibili come componenti aggiuntivi per il browser, rendendo ancora più facile trovare una soluzione adatta alle tue esigenze. Per esempio, <a href="{ $firefox }">{ -brand-name-firefox }</a> offre <a href="{ $addons }">un elenco di estensioni approvate</a> progettate per migliorare la tua esperienza di navigazione nel rispetto della tua privacy.
 features-adblocker-finding-the-right = Scopri lo strumento per il blocco delle pubblicità più adatto alle tue esigenze
 features-adblocker-there-are-many = Ci sono molti strumenti da esplorare per il blocco delle pubblicità, ognuno dei quali offre funzionalità specifiche per soddisfare diverse preferenze. Lo strumento più adatto a te dipende da ciò che desideri e dalle tue abitudini di navigazione. Ecco alcuni suggerimenti da prendere in considerazione:

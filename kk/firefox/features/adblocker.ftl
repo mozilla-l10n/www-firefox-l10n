@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Орташа есеппен ада�
 features-adblocker-an-ad-blocker-is-a-piece = Жарнама бұғаттаушы — жарнаманы бұғаттау үшін қолдануға болатын бағдарламалық жасақтама және ол екі жолмен жұмыс істейді. Бірінші жолы — жарнама бұғаттаушы жарнама берушінің серверінен келетін сигналды бұғаттайды, сондықтан жарнама сіздің бетіңізде ешқашан көрсетілмейді. Жарнама бұғаттаушылардың тағы бір жұмыс істеу жолы — веб-сайттың жарнама болуы мүмкін бөлімдерін бұғаттау.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Бұл жарнамалар шулы видео жарнамалар, желіде соңыңыздан қалмайтын жарнамалар, трекерлер, үшінші тарап кукилері және т.б. болуы мүмкін. Жарнама бұғаттаушыны пайдалану үшін браузеріңізде қолжетімді жарнама бұғаттаушы қосымшаларды іздей аласыз. Мысалы, <a href="{ $firefox }">{ -brand-name-firefox }</a> браузерінде <a href="{ $addons }">мақұлданған жарнама бұғаттаушы қосымшалардың мына тізімі</a> бар. Осы тізімді (немесе браузеріңіз үшін мақұлданған жарнама бұғаттаушыларды) шертіп, қажеттіліктеріңізге қайсысы сәйкес келетінін көріңіз.
 features-adblocker-find-the-right-ad-blocker = Өзіңізге сәйкес келетін жарнама бұғаттаушыны табыңыз
 features-adblocker-there-are-scores-of-content = Көптеген контент бұғаттаушылар бар, бірақ мұнда { -brand-name-mozilla } іріктеп алған бірнеше тамаша нұсқалар берілген…

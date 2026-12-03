@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = De gemiddelde persoon ziet gemiddel
 features-adblocker-an-ad-blocker-is-a-piece = Een adblocker is een stukje software dat kan worden gebruikt om advertenties te blokkeren en ze werken op twee manieren. De eerste manier is wanneer een adblocker een signaal van de server van de adverteerder blokkeert, zodat de advertentie nooit op uw pagina verschijnt. Een andere manier waarop adblockers werken, is door secties van een website die advertenties zouden kunnen zijn te blokkeren.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Deze advertenties kunnen lawaaierige video-advertenties, advertenties die u op het web volgen, trackers, cookies van derden en nog meer zijn. Om een adblocker te gebruiken, kunt u naar adblocker-add-ons die in uw browser beschikbaar zijn zoeken. <a href="{ $firefox }">{ -brand-name-firefox }</a> heeft bijvoorbeeld <a href="{ $addons }">deze lijst met goedgekeurde adblocker-add-ons</a>. Klik op deze lijst (of adblockers die voor uw browser zijn goedgekeurd) en bekijk welke aansluit bij uw wensen.
 features-adblocker-find-the-right-ad-blocker = Vind de juiste adblocker voor u
 features-adblocker-there-are-scores-of-content = Er zijn tientallen inhoudsblokkeerders, maar hier zijn een paar fantastische opties, samengesteld door { -brand-name-mozilla }…

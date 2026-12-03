@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = ပျမ်းမျှအား�
 features-adblocker-an-ad-blocker-is-a-piece = ကြော်ငြာပိတ်ဆို့ခြင်းသည် ကြော်ငြာများကို မမြင်အောင်သုံးစွဲသော ဆော့ဝဲလ်အသေးစားသာဖြစ်ပြီး နည်းလမ်းနှစ်မျိုးဖြင့် အလုပ်လုပ်သည်။ ပထမနည်းလမ်းမှာ ကြော်ငြာဆာဗာမှ လာသောအညွှန်းများကို ပိတ်ခြင်းဖြင့် သင့်စာမျက်နှာပေါ်တွင် ဖျောက်ခြင်းဖြစ်ပြီး ဒုတိယနည်းလမ်းမှာ ကြော်ငြာဖြစ်လာနိုင်သော ဝဘ်ဆိုက်အပိုင်းများကို ပိတ်ဆို့ခြင်းဖြစ်သည်။
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = ဤကြော်ငြာများသည် အသံကျယ်ဗီဒီယိုပါရှိနိုင်သည့်အပြင် သင့်အားဝဘ်ပေါ်တွင် ခြေရာခံမှုများများ၊ကွတ်ကီးများနှင့်အခြားအရာများပါနိုင်သည်။ ကြော်ငြာဖျောက်ဖျက်မှုအားသုံးလိုလျှင် ဘရောက်ဇာတွင်ရနိုင်သောအက်အွန်များကိုရှာဖွေ၍သုံးပါ။ <a href="{ $firefox }">{ -brand-name-firefox }</a>ဥပမာအားဖြင့်<a href="{ $addons }">ကြော်ငြာဖျောက်ဖျက်မှုစာရင်းများ</a> ဤစာရင်းများကို သင့်လိုအပ်သလိုရွေးချယ်၍နှိပ်ပါ။
 features-adblocker-find-the-right-ad-blocker = သင့်အတွက် သင့်လျော်သောကြော်ငြာဖျောက်ဖျက်မှုကို ရှာဖွေပါ။
 features-adblocker-create-a-tracker-free = အကြောင်းအရာပိတ်ဆို့ခြင်းနှင့် ခြေရာခံမှု ပိတ်ခြင်းကို ဖန်တီးရန်

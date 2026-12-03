@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = โดยเฉลี่ยแล�
 features-adblocker-an-ad-blocker-is-a-piece = ตัวปิดกั้นโฆษณาเป็นซอฟต์แวร์ตัวหนึ่งที่สามารถใช้ปิดกั้นโฆษณาต่าง ๆ ได้ โดยมีการทำงานสองวิธีด้วยกัน วิธีแรกคือตัวปิดกั้นโฆษณาจะปิดกั้นสัญญาณจากเซิร์ฟเวอร์ของผู้โฆษณา เพื่อไม่ให้โฆษณาปรากฏบนหน้าของคุณ อีกวิธีหนึ่งก็คือจะปิดกั้นส่วนต่าง ๆ ของเว็บไซต์ที่พบว่าอาจเป็นโฆษณา
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = โฆษณาเหล่านี้อาจเป็นโฆษณาวิดีโอที่มีเสียงดัง โฆษณาที่ติดตามคุณไปตลอดในขณะที่ท่องเว็บ ตัวติดตาม คุกกี้จากบุคคลที่สาม และอื่น ๆ อีกมากมาย หากต้องการใช้ตัวปิดกั้นโฆษณา คุณสามารถค้นหาส่วนเสริมตัวปิดกั้นโฆษณาที่พร้อมใช้งานในเบราว์เซอร์ของคุณได้ เช่น <a href="{ $firefox }">{ -brand-name-firefox }</a> มี<a href="{ $addons }">รายชื่อส่วนเสริมตัวปิดกั้นโฆษณาที่ผ่านการอนุมัติแล้ว</a> คลิกที่รายชื่อนี้ (หรือตัวปิดกั้นโฆษณาที่ผ่านการอนุมัติสำหรับเบราว์เซอร์ของคุณแล้ว) แล้วดูว่าส่วนเสริมใดเหมาะกับความต้องการของคุณ
 features-adblocker-find-the-right-ad-blocker = ค้นหาตัวปิดกั้นโฆษณาที่เหมาะสำหรับคุณ
 features-adblocker-there-are-scores-of-content = ตัวปิดกั้นเนื้อหานั้นมีให้เลือกใช้มากมาย แต่มีตัวเลือกดีๆ บางส่วนที่คัดสรรโดย { -brand-name-mozilla }…

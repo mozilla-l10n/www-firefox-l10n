@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Në botën dixhitale të sotme, web
 features-adblocker-ad-blockers-work = Bllokuesit e reklamave funksionojnë në dy rrugë bazë të ndryshme: duke penguar ngarkim lënde, fjala vjen, reklama dhe duke bllokuar pjesë sajtesh që strehojnë këto elemente. Këtu mund të përfshihen reklama video, reklama të personalizuara që ju ndjekin nëpër web dhe madje gjurmues prej palësh të treta.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Përdorimi i një bllokuese reklamash është i thjeshtë. Shumë mundësi të besuara mund të kihen në trajtën e shtesave të shfletuesit, duke e bërë të lehtë gjetjen e një zgjidhje që bën punë për nevojat tuaja. Për shembull, <a href="{ $firefox }">{ -brand-name-firefox }</a> ofron <a href="{ $addons }">një listë zgjerimesh të miratuara</a>, të konceptuara të përmirësojnë funksionimin e shfletimit për ju, teksa respektohet privatësia juaj.
 features-adblocker-finding-the-right = Gjetja e Bllokuesit të Duhur të Reklamave për Ju
 features-adblocker-there-are-many = Ka për eksplorim mjaft mjete bllokimi reklamash, secili ofron veçori që u përshtaten nevojave të ndryshme. Gjetja e asaj të duhurës për ju varet nga dëshirat tuaja dhe zakonet tuaja të shfletimit. Ja disa ndihmëza për t’u pasur parasysh:

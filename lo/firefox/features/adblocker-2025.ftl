@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = ໃນ​ໂລກ​ດິ​ຈ�
 features-adblocker-ad-blockers-work = ຕົວບລັອກໂຄສະນາເຮັດວຽກໃນສອງວິທີທີ່ສໍາຄັນ: ໂດຍການປ້ອງກັນເນື້ອຫາ, ເຊັ່ນ: ໂຄສະນາ, ຈາກການໂຫຼດ ແລະ ໂດຍການບລັອກພາກສ່ວນຂອງເວັບໄຊທ໌ທີ່ເປັນເຈົ້າພາບອົງປະກອບເຫຼົ່ານັ້ນ. ນີ້ສາມາດປະກອບມີໂຄສະນາວິດີໂອ, ໂຄສະນາສ່ວນບຸກຄົນທີ່ຕິດຕາມທ່ານທົ່ວເວັບ, ແລະ ແມ້ກະທັ້ງຕົວຕິດຕາມພາກສ່ວນທີສາມ.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = ການນໍາໃຊ້ຕົວສະກັດການໂຄສະນາແມ່ນກົງໄປກົງມາ. ທາງເລືອກທີ່ເຊື່ອຖືໄດ້ຫຼາຍແມ່ນມີຢູ່ໃນສ່ວນເສີມຂອງຕົວທ່ອງເວັບ, ເຮັດໃຫ້ມັນງ່າຍຕໍ່ການຊອກຫາວິທີແກ້ໄຂທີ່ເຫມາະສົມສໍາລັບຄວາມຕ້ອງການຂອງທ່ານ. ຕົວຢ່າງເຊັ່ນ, <a href="{ $firefox }">{ -brand-name-firefox } </a> ສະເໜີ <a href="{ $addons }">ລາຍຊື່ສ່ວນຂະຫຍາຍທີ່ໄດ້ຮັບອະນຸມັດ</a> ທີ່ອອກແບບມາເພື່ອປັບປຸງປະສົບການທ່ອງເວັບຂອງທ່ານ ໃນຂະນະທີ່ເຄົາລົບຄວາມເປັນສ່ວນຕົວຂອງທ່ານ.
 features-adblocker-finding-the-right = ຊອກຫາຕົວສະກັດການໂຄສະນາທີ່ເຫມາະສົມສໍາລັບທ່ານ
 features-adblocker-there-are-many = ມີເຄື່ອງມືສະກັດການໂຄສະນາຫຼາຍຢ່າງເພື່ອຄົ້ນຫາ, ແຕ່ລະລັກສະນະທີ່ສະເຫນີໃຫ້ເຫມາະສົມກັບຄວາມມັກທີ່ແຕກຕ່າງກັນ. ຄົ້ນຫາທີ່ເຫມາະສົມສໍາລັບທ່ານແມ່ນຂຶ້ນກັບຄວາມຕ້ອງການ ແລະ ນິໄສການຄົ້ນຫາຂອງທ່ານ. ນີ້ແມ່ນບາງຄໍາແນະນໍາທີ່ຈະພິຈາລະນາ:

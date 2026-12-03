@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Vidēji cilvēks dienā redz vidēj
 features-adblocker-an-ad-blocker-is-a-piece = Reklāmu bloķētājs ir programmatūra, ko var izmantot reklāmu bloķēšanai, un tie darbojas divos veidos. Pirmais veids ir tāds, ka reklāmu bloķētājs bloķē signālu no reklāmdevēja servera, lai reklāma nekad netiktu rādīta jūsu lapā. Vēl viens veids, kā reklāmu bloķētāji darbojas, ir bloķējot vietnes sadaļas, kurās varētu būt reklāmas.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Šīs reklāmas var būt skaļas videoreklāmas, reklāmas, kas seko jums tīmeklī, izsekotāji, trešo pušu sīkdatned un citas. Lai izmantotu reklāmu bloķētāju, varat meklēt reklāmu bloķētāja pievienojumprogrammas, kas ir pieejamas jūsu pārlūkā. Piemēram, <a href="{ $firefox }">{ -brand-name-firefox } </a> ir <a href="{ $addons }">šis apstiprināto reklāmu bloķētāja pievienojumprogrammu saraksts</a>. Noklikšķiniet uz šī saraksta (vai reklāmu bloķētājiem, kas ir apstiprināti jūsu pārlūkam) un skatiet, kas atbilst jūsu vajadzībām.
 features-adblocker-find-the-right-ad-blocker = Atrodiet sev piemērotāko reklāmu bloķētāju
 features-adblocker-there-are-scores-of-content = Ir pieejami daudzi satura bloķētāji, taču šeit ir dažas fantastiskas iespējas, ko atlasījis { -brand-name-mozilla }…

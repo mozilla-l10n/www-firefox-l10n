@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = اڄ دے ڈیجیٹل دنیا و�
 features-adblocker-ad-blockers-work = اشتہار بلاک کرݨ آلے دو اہم طریقے نال کم کریندے ہن: ہک تے مواد، جیویں اشتہار، کوں لوڈ تھیوݨ توں روک تے تے ݙوجھے انہاں ویب سائٹاں دے حصیاں کوں بلاک کر تے جو انہاں عناصراں کوں رکھدے ہن۔ ایندے وچ ویڈیو اشتہار، ذاتی نوعیت دے اشتہار جو ویب تے تہاݙا پچھا کریندے ہن، تے تریجھی فریق دے ٹریکر وی شامل ہن۔
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = اشتہار بلاک کرݨ آلا ورتݨ سوکھا ہے۔ براؤزر ایڈ آنز دے طور تے بھروسے دے کئی آپشن دستیاب ہن، جیہڑے تساں کوں تہاݙیاں ضرورتیاں دے مطابق حل ڳولݨ وچ سوکھا کریندے ہن۔ مثال دے طور تے، <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">منظور شدہ ایکسٹینشناں دی ہک فہرست</a> پیش کریندا ہے جیہڑی تہاݙی رازداری دا احترام کریندی ہوئی تہاݙے براؤزنگ تجربے کوں بہتر بݨاوݨ کیتے بݨائی ڳئی ہے۔
 features-adblocker-finding-the-right = تہاݙے کیتے ٹھیک اشتہار بلاک کرݨ آلا ڳولو
 features-adblocker-there-are-many = اشتہار بلاک کرݨ آلے کئی اوزار ڳولݨ کیتے ہن، ہر ہک مختلف ترجیحاں دے مطابق خصوصیات پیش کریندا ہے۔ تہاݙے کیتے ٹھیک ڳولݨ تہاݙیاں خواہشاں تے براؤزنگ عادتاں تے منحصر ہے۔ غور کرݨ کیتے کجھ ٹپس ایہہ ہن:

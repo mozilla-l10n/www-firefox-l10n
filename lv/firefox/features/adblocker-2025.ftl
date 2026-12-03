@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = Mūsdienu ciparu pasaulē tīmeklis
 features-adblocker-ad-blockers-work = Reklāmu bloķētāji darbojas divos galvenajos veidos: neļaujot ielādēt saturu, piemēram, reklāmas, un bloķējot vietņu sadaļas, kurās tiek mitināti šie elementi. Tas var ietvert videoreklāmas, personalizētas reklāmas, kas seko jums visā tīmeklī, un pat trešo pušu izsekotājus.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Reklāmu bloķētāja lietošana ir vienkārša. Daudzas uzticamas opcijas ir pieejamas kā pārlūka pievienojumprogrammas, kas atvieglo jūsu vajadzībām atbilstoša risinājuma atrašanu. Piemēram, <a href="{ $firefox }">{ -brand-name-firefox } </a> piedāvā <a href="{ $addons }">apstiprinātu paplašinājumu sarakstu</a>, kas izstrādāti, lai uzlabotu jūsu pārlūkošanas pieredzi, vienlaikus ievērojot jūsu privātumu.
 features-adblocker-finding-the-right = Jums piemērotākā reklāmu bloķētāja atrašana
 features-adblocker-there-are-many = Ir pieejami daudzi reklāmu bloķēšanas rīki, un katrs no tiem piedāvā funkcijas, kas atbilst dažādām vēlmēm. Piemērotākā rīka atrašana ir atkarīga no jūsu vēlmēm un pārlūkošanas paradumiem. Šeit ir daži padomi, kas jāņem vērā:

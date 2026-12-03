@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Az átlagember naponta átlagosan 4
 features-adblocker-an-ad-blocker-is-a-piece = A reklámblokkoló egy olyan szoftver, amellyel blokkolhatóak a hirdetések. Ezek kétféle módon működnek. Az első megoldás, hogy blokkolják a hirdetők kiszolgálóiról érkező üzeneteket, így a reklám sosem jelenik meg az oldalon. A másik módszer, hogy a reklámblokkoló eltávolítja a weboldal azon részeit, melyek reklámok lehetnek.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Ezek a hirdetések lehetnek hangos videóreklámok, hirdetések, melyek követik Önt a weben, követők, harmadik féltől származó sütik és így tovább. Egy reklámblokkoló kiegészítő használatához kereshet egyet a böngészőjéhez. Például a <a href="{ $firefox }">{ -brand-name-firefox }hoz</a> elérhető egy lista, amely a <a href="{ $addons }">jóváhagyott reklámblokkoló kiegészítőket</a> tartalmazza. Kattintson a listára (vagy a böngészőjéhez jóváhagyott reklámblokkolóra) és nézze meg, hogy melyik felel meg az Ön igényeinek.
 features-adblocker-find-the-right-ad-blocker = Találja meg a megfelelő reklámblokkolót
 features-adblocker-there-are-scores-of-content = Rengeteg tartalomblokkoló létezik, de itt van néhány fantasztikus lehetőség a { -brand-name-mozilla } válogatásában…

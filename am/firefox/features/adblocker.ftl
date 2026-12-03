@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = አማካይ ሰው በቀን በ�
 features-adblocker-an-ad-blocker-is-a-piece = የማስታወቂያ ማገጃ ማስታወቂያዎችን ለማገድ ሊያገለግል የሚችል የሶፍትዌሩ አካል ሲሆን በሁለት መንገዶች ይሰራሉ ፡፡ የመጀመሪያው መንገድ የማስታወቂያ ማገጃ ምልክቱን ከአስተዋዋቂው አገልጋይ ሲያግድ ስለሆነ ማስታወቂያው በጭራሽ በገጽዎ ላይ አይታይም ፡፡ የማስታወቂያ አጋጆች የሚሰሩበት ሌላኛው መንገድ ማስታወቂያ ሊሆን የሚችል የድር ጣቢያ ክፍሎችን በመዝጋት ነው ፡፡
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = እነዚህ ማስታወቂያዎች ከፍተኛ ድምጽ ያላቸው የቪዲዮ ማስታወቂያዎች፣ እርስዎን በድር ላይ የሚከተሉ ማስታወቂያዎች፣ መከታተያዎች፣ የሶስተኛ ወገን ኩኪዎች እና ሌሎችም ሊሆኑ ይችላሉ። የማስታወቂያ ማገጃን ለመጠቀም በአሳሽዎ ውስጥ የሚገኙትን የማስታወቂያ ማገጃ ማከያዎች መፈለግ ይችላሉ። <a href="{ $firefox }">{ -brand-name-firefox }</a>፣ ለምሳሌ፣ <a href="{ $addons }">ይህ የጸደቁ የማስታወቂያ ማገጃ ተጨማሪዎች ዝርዝር አለው</a>። በዚህ ዝርዝር ላይ ጠቅ ያድርጉ (ወይም ለአሳሽዎ የተፈቀደላቸው የማስታወቂያ ማገጃዎች) እና ከፍላጎትዎ ጋር የሚስማማውን ይመልከቱ።
 features-adblocker-find-the-right-ad-blocker = ለእርስዎ ትክክለኛውን የማስታወቂያ ማገጃ ያግኙ
 features-adblocker-create-a-tracker-free = በይዘት ማገድ ጋር በመሆን ከመከታተያ-ነፃ ዞን ይፍጠሩ

@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = 現今的數位世界網路可能�
 features-adblocker-ad-blockers-work = 廣告封鎖器主要有兩種方式: 一是防止廣告等內容被載入二是封鎖網站中的某些版塊。這可能包含在網路上追踪您的視訊廣告、個人化廣告甚至是第三方追踪器。
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = 使用廣告封鎖器很簡單。許多受信任的選項提供瀏覽器附加元件讓您很簡單就能找到符合您需求的解決方案。舉例來說<a href="{ $firefox }">{ -brand-name-firefox }</a> 提供了<a href="{ $addons }">通過審核的擴充套件</a>來改善尊重您的隱私的同時改善您的上網體驗。
 features-adblocker-finding-the-right = 尋找最合適您的廣告封鎖器
 features-adblocker-there-are-many = 有許多廣告封鎖工具等您探索。每種工具都有能滿足不同偏好的功能。究竟哪套適合您，取決於您的需求與上網習慣。以下是一些您需要考慮的小秘訣：

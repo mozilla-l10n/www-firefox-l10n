@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = W dzisiejszym cyfrowym świecie sie
 features-adblocker-ad-blockers-work = Blokery reklam mają dwa kluczowe zastosowania: zapobiegają ładowaniu treści, takich jak reklamy, oraz blokują sekcje stron internetowych, które zawierają te elementy. Może to obejmować reklamy wideo, spersonalizowane reklamy, które monitorują ruch użytkownika w sieci, a także elementy śledzące innych firm.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Korzystanie z blokera reklam jest proste. Wiele zaufanych opcji jest dostępnych jako dodatki do przeglądarki, dzięki czemu łatwo jest znaleźć rozwiązanie, które odpowiada Twoim potrzebom. Na przykład <a href="{ $firefox }">{ -brand-name-firefox }</a> oferuje <a href="{ $addons }">listę sprawdzonych rozszerzeń</a>, zaprojektowanych w celu poprawy komfortu przeglądania przy jednoczesnym poszanowaniu prywatności.
 features-adblocker-finding-the-right = Znalezienie odpowiedniego dla siebie blokera reklam
 features-adblocker-there-are-many = Istnieje wiele narzędzi blokujących reklamy, z których każde oferuje funkcje dostosowane do różnych preferencji. Znalezienie odpowiedniego dla siebie zależy od Twoich oczekiwań i nawyków przeglądania. Oto kilka wskazówek, które warto rozważyć:

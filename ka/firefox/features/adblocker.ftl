@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = საშუალოდ ადა�
 features-adblocker-an-ad-blocker-is-a-piece = რეკლამების შემზღუდავი მცირე ზომის პროგრამაა, რომლითაც ხერხდება რეკლამების აკრძალვა ორი გზით. ერთ შემთხვევაში იზღუდება მომავალი სიგნალი სარეკლამო სერვერიდან, შესაბამისად, რეკლამა ვეღარ ჩამოიტვირთება გვერდზე გამოსაჩენად. მეორე შემთხვევაში კი მოცილდება ის არეები, სადაც რეკლამები უნდა გამოჩენილიყო.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = ეს რეკლამები შეიძლება იყოს ხმამაღალი ვიდეოები ან სარეკლამო საშუალებები, რომლებიც თან დაგყვებათ მთელ ინტერნეტში, თვალის მდევნელი, გარეშე საიტების ფუნთუშები და ა. შ. რეკლამების შემზღუდავის გამოსაყენებლად შეგიძლიათ მოიძიოთ შესაბამისი დამატება თქვენი ბრაუზერისთვის. მაგალითად <a href="{ $firefox }">{ -brand-name-firefox }-ს</a> აქვს <a href="{ $addons }">რეკლამების შემზღუდავი დამოწმებული დამატებების სია</a>. დაწკაპეთ ამ სიაზე (ან თქვენი ბრაუზერისთვის განკუთვნილ რეკლამების შემზღუდავებზე) და შეარჩიეთ ის, რაც ყველაზე უკეთ მოერგება თქვენს საჭიროებებს.
 features-adblocker-find-the-right-ad-blocker = მონახეთ რეკლამების თქვენთვის შესაფერისი შემზღუდავი
 features-adblocker-there-are-scores-of-content = უამრავი შიგთავსის შემზღუდავი არსებობს, მაგრამ გვსურს შემოგთავაზოთ რამდენიმე გასაოცარი საშუალება, რომელსაც ზედამხედველობს { -brand-name-mozilla }…

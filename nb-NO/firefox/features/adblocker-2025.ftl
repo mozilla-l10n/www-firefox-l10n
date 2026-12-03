@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = I dagens digitale verden kan nettet
 features-adblocker-ad-blockers-work = Annonseblokkering fungerer på to viktige måter: ved å forhindre at innhold, for eksempel annonser, lastes inn, og ved å blokkere deler av nettsteder som er vert for disse elementene. Dette kan inkludere videoannonser, personlige annonser som følger deg rundt på nettet, og til og med tredjepartssporere.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Det er enkelt å bruke en annonseblokkerer. Mange pålitelige alternativer er tilgjengelige som nettlesertillegg, noe som gjør det enkelt å finne en løsning som fungerer for dine behov. For eksempel tilbyr <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">en liste over godkjente utvidelser</a> som er utformet for å forbedre nettleseropplevelsen din samtidig som personvernet ditt respekteres.
 features-adblocker-finding-the-right = Finn den rette annonseblokkeren for deg
 features-adblocker-there-are-many = Det finnes mange annonseblokkeringsverktøy å utforske, og hvert tilbyr funksjoner som passer ulike preferanser. Å finne det rette for deg avhenger av dine ønsker og nettleservaner. Her er noen tips du bør vurdere:

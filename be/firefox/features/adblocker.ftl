@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Звычайны чалавек б�
 features-adblocker-an-ad-blocker-is-a-piece = Блакавальнік рэкламы – гэта праграмнае забеспячэнне, якое можна выкарыстоўваць для блакавання рэкламы, і яно працуе двума спосабамі. Першы спосаб заключаецца ў тым, што блакавальнік рэкламы блакуе сігнал з сервера рэкламадаўцы, і аб'ява ніколі не з'яўляцца на вашай старонцы. Іншы спосаб – блакаванне раздзелаў сайта, якія могуць быць рэкламнымі.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Гэтыя аб'явы могуць быць гучнымі відэаролікамі, аб'явамі, якія сочаць за вамі ў інтэрнэце, трэкерамі, трэцебаковымі кукамі і шмат чым іншым. Каб выкарыстоўваць блакавальнік рэкламы, вы можаце пашукаць дадаткі для блакавання рэкламы, даступныя для вашага браўзера. <a href="{ $firefox }">{ -brand-name-firefox }</a>, напрыклад, мае <a href="{ $addons }">гэты спіс зацверджаных дадаткаў для блакавання рэкламны</a>. Націсніце на гэты спіс (альбо спіс блакавальнікаў рэкламы, зацверджаных для вашага браўзера) і паглядзіце, які адпавядае вашым патрэбам.
 features-adblocker-find-the-right-ad-blocker = Знайдзіце лепшы для сябе блакавальнік рэкламы
 features-adblocker-create-a-tracker-free = Стварыце зону без трэкераў з дапамогай блакавання змесціва

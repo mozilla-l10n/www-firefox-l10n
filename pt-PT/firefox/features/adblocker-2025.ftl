@@ -18,7 +18,7 @@ features-adblocker-in-todays-digital-world = No mundo digital de hoje, a web pod
 features-adblocker-ad-blockers-work = Os bloqueadores de anúncios funcionam de duas formas chave: impedindo o carregamento de conteúdos, tais como anúncios, e bloqueando secções de websites que alojam esses elementos. Isto pode incluir anúncios em vídeo, anúncios personalizados que o seguem na web e até mesmo rastreadores de terceiros.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Utilizar um bloqueador de anúncios é simples. Estão disponíveis muitas opções confiáveis como complementos do navegador, facilitando a procura de uma solução que funcione para as suas necessidades. Por exemplo, o <a href="{ $firefox }">{ -brand-name-firefox }</a> oferece <a href="{ $addons }">uma lista de extensões aprovadas</a> criadas para melhorar a sua experiência de navegação enquanto respeita a sua privacidade.
 features-adblocker-finding-the-right = Encontrar o bloqueador de anúncios certo para si
 features-adblocker-there-are-many = Existem muitas ferramentas de bloqueio de anúncios para explorar, cada uma com caraterísticas que se adequam a diferentes preferências. Encontrar a ferramenta certa para si depende dos seus desejos e hábitos de navegação. Eis algumas sugestões a considerar:

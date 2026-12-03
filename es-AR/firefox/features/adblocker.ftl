@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = La persona promedio ve un promedio 
 features-adblocker-an-ad-blocker-is-a-piece = Un bloqueador de publicidad es un programa que se puede usar para no mostrar la publicidad, y funciona de dos maneras. La primera es cuando un bloqueador de publicidad impide la señal del servidor de un anunciante, por lo que el anuncio nunca aparece en tu página. Otra forma en que funcionan los bloqueadores de publicidad es al no mostrar secciones de un sitio web que podrían ser anuncios.
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Estos anuncios pueden ser publicidad de video ruidosos, anuncios que te siguen en la web, rastreadores, cookies de terceros y más. Para usar un bloqueador de publicidad, podés buscar complementos de bloqueadores de publicidad que estén disponibles en tu navegador. <a href="{ $firefox }"> { -brand-name-firefox } </a>, por ejemplo, tiene <a href="{ $addons }"> esta lista de complementos de bloqueadores de anuncios aprobados </a>. Hacé clic en esta lista (o en los bloqueadores de publicidad aprobados para tu navegador) y fijate cuál se ajusta a tus necesidades.
 features-adblocker-find-the-right-ad-blocker = Encontrá el bloqueador de publicidad adecuado para vos
 features-adblocker-there-are-scores-of-content = Hay montones de bloqueadores de contenido, pero estas son algunas opciones fantásticas seleccionadas por { -brand-name-mozilla }…

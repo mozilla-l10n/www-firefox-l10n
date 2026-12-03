@@ -12,7 +12,7 @@ features-adblocker-the-average-person-sees = Միջին մարդը օրական 
 features-adblocker-an-ad-blocker-is-a-piece = Գովազդի արգելափակիչը ծրագրային ապահովում է, որը կարող է օգտագործվել գովազդը արգելափակելու համար, և այն աշխատում է երկու եղանակով: Առաջին եղանակը, երբ գովազդի արգելափակիչը արգելափակում է գովազդատուի սերվերի ազդանշանը, ուստի գովազդը երբեք չի երևում ձեր էջում: Գովազդի արգելափակիչների աշխատանքի մեկ այլ եղանակ է կայքի այն հատվածները արգելափակելը, որոնք կարող են գովազդ լինել:
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Այս գովազդները կարող են լինել բարձր տեսագովազդներ, գովազդներ, որոնք հետևում են ձեզ համացանցում, հետագծիչներ, երրորդ կողմի թխուկներ և այլն: Գովազդի արգելափակիչ օգտագործելու համար կարող եք որոնել ձեր դիտարկիչում հասանելի գովազդի արգելափակիչ հավելումներ: Օրինակ՝ <a href="{ $firefox }">{ -brand-name-firefox }</a>-ը ունի <a href="{ $addons }">հաստատված գովազդի արգելափակիչ հավելումների այս ցանկը</a>: Սեղմեք այս ցանկի վրա (կամ ձեր դիտարկիչի համար հաստատված գովազդի արգելափակիչների վրա) և տեսեք, թե որն է համապատասխանում ձեր կարիքներին:
 features-adblocker-find-the-right-ad-blocker = Գտեք ձեզ համար ճիշտ գովազդի արգելափակիչը
 features-adblocker-there-are-scores-of-content = Կան բազմաթիվ բովանդակության արգելափակիչներ, բայց ահա մի քանի հիանալի տարբերակներ, որոնք մշակվել են { -brand-name-mozilla }-ի կողմից…
