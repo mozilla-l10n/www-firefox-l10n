@@ -23,3 +23,5 @@ partner-download-continue = firefox.com сайтына жалғастыру
 partner-download-link-visit = { $partner } сайтын шолу
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = Көбірек білу
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = Сізді қолданбалар дүкеніне апару…
