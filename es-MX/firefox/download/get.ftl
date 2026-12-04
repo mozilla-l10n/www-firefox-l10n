@@ -9,3 +9,5 @@
 #   $partner (string) - a company name, e.g. Acme
 # $partner is a company name and stays in its original form. If your language changes a name’s ending after ‘from’, rephrase the sentence so the name can stay unchanged.
 partner-download-link-visit = Visita { $partner }
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = Redirigiéndote a la tienda de aplicaciones…

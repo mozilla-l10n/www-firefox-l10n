@@ -11,6 +11,8 @@
 contact-form-error-required = Se requiere este campo.
 contact-form-error-sending = Hubo un error al enviar tu mensaje. Por favor, inténtalo de nuevo.
 contact-form-error-empty = Por favor, llena el formulario.
+contact-form-error-email = Por favor, ingresa una dirección de correo electrónico válida.
+contact-form-error-choice = Por favor, selecciona una opción válida.
 contact-form-submit = Enviar
 contact-form-select-option = Selecciona una opción
 contact-form-correct-errors = Por favor, corrige los errores a continuación.
