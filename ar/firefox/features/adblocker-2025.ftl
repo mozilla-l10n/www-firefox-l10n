@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = يَعمل حاجب الإعلانات ب�
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = ليس هناك أسهل من استخدام حاجب الإعلانات. تتوفّر العديد من الخيارات الموثوقة كإضافات للمتصفح، مما يَجعل من السهل العثور على حل يناسب احتياجاتك. على سبيل المثال، يقدم <a href="{ $firefox }">{ -brand-name-firefox }</a> <a href="{ $addons }">قائمة بالإضافات المعتمدة</a> المُصمّمة لتحسين تجربة التصفح الخاصة بك مع احترام خصوصيتك.
 features-adblocker-finding-the-right = البحث عن حاجب الإعلانات المناسب لك
 features-adblocker-there-are-many = هناك العديد من أدوات حجب الإعلانات التي يُمكنك استكشافها، والتي تُوفر كلٌ منها ميزات تناسب تفضيلات مختلفة. كما أن البحث عن الأداة المناسبة لك يَعتمد على رغباتك وعادات تصفحك. إليك بعض النصائح التي يَجب أخذها بعين الاعتبار:

@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = ऐड ब्लॉकर वह �
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = हो सकता है कि इन विज्ञापनों में तेज़ आवाज़ वाले विज्ञापन, इंटरनेट पर आपकी गतिविधि का पीछा करने वाले विज्ञापन, ट्रैकर, थर्ड-पार्टी कुकीज़ व अन्य चीज़ें हों। ऐड ब्लॉकर इस्तेमाल करने के लिए, आप अपने ब्राउज़र के लिए उपलब्ध ऐड-ब्लॉकर ऐड-ऑन ढूँढ़ सकते हैं। जैसे कि <a href="{ $firefox }">{ -brand-name-firefox }</a> में स्वीकृत किए गए <a href="{ $addons }">ऐड-ब्लॉकर वाले ऐड-ऑन की सूची</a> मौजूद है। इस सूची पर क्लिक करें (या ऐसे ऐड-ब्लॉकर जिन्हें आपके ब्राउज़र के लिए स्वीकृत किया गया है) और देखें कि आपकी ज़रूरत के हिसाब से क्या सही है।
 
 features-adblocker-find-the-right-ad-blocker = अपने लिए सही ऐड ब्लॉकर पाएँ

@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = Un bloqueur de publicité est un l
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Ces publicités peuvent être des vidéos agressives, des publicités qui vous suivent sur le Web, des traqueurs, des cookies tiers, etc. Pour utiliser un bloqueur de publicité, vous pouvez rechercher des modules complémentaires disponibles dans votre navigateur. <a href="{ $firefox }">{ -brand-name-firefox }</a>, par exemple, possède <a href="{ $addons }">cette liste des modules approuvés pour le blocage des publicités</a>. Cliquez sur cette liste (ou sur les bloqueurs de publicité approuvés pour votre navigateur) et voyez lequel correspond à vos besoins.
 
 features-adblocker-find-the-right-ad-blocker = Trouvez le bloqueur de publicité qui vous convient

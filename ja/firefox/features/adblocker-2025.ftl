@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = 広告ブロッカーには、主に 2 通
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = 広告ブロッカーの使い方は簡単です。多くの信頼できるツールがブラウザーのアドオンとして提供されているため、ニーズに合ったソリューションを簡単に見つけることができます。例えば、<a href="{ $firefox }">{ -brand-name-firefox }</a> なら、プライバシーを尊重しながらブラウズ体験を向上させるために設計されている、<a href="{ $addons }">承認された拡張機能のリスト</a>を公開しています。
 features-adblocker-finding-the-right = あなたにぴったりの広告ブロッカーを見つける
 features-adblocker-there-are-many = 世の中には多くの広告ブロックツールがあり、それぞれ異なる好みに合わせた機能を提供しています。ご自分に合ったものを見つけるには、ご自身の希望とブラウズ習慣を考えてください。いくつかのアドバイスをご紹介します。

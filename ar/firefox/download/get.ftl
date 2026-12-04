@@ -27,3 +27,4 @@ partner-download-link-visit = تفضّل بزيارة { $partner }
 
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = اطّلع على المزيد
+

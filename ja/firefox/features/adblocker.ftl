@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = 広告ブロッカーとは、広�
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = 広告の種類には、大きな音の出る動画広告、ウェブ上でつきまとう広告、トラッカー、サードパーティ Cookie などがあります。広告ブロッカーを利用するには、ブラウザーで利用可能な広告ブロッカーアドオンを検索してください。例えば、<a href="{ $firefox }">{ -brand-name-firefox }</a> は<a href="{ $addons }">承認した広告ブロッカーアドオンのリスト</a>を公開しています。このリスト (またはブラウザーでの利用が承認された広告ブロッカー) をクリックし、お好みに合ったものを探します。
 
 features-adblocker-find-the-right-ad-blocker = あなたに合った広告ブロッカーを見つける

@@ -27,3 +27,4 @@ partner-download-link-visit = Consulter { $partner }
 
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = En savoir plus
+

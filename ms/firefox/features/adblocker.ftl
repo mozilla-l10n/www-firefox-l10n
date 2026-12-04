@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = Penyekat iklan ialah sejenis peris
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Iklan-iklan ini mungkin iklan video yang kuat, iklan yang mengekori anda di seluruh web, penjejak, kuki pihak ketiga dan lain-lain lagi. Untuk menggunakan penyekat iklan, anda boleh cari tambahan penyekat iklan yang tersedia di pelayar anda. <a href="{ $firefox }">{ -brand-name-firefox }</a>, misalnya, ada <a href="{ $addons }">senarai tambahan penyekat iklan yang sah ini</a>. Klik senarai ini (atau penyekat iklan yang diluluskan untuk pelayar anda) dan cari yang sesuai dengan keperluan anda.
 
 features-adblocker-find-the-right-ad-blocker = Dapatkan penyekat iklan yang sesuai untuk anda
