@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = Pemblokir iklan berfungsi dengan dua cara 
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Menggunakan pemblokir iklan itu mudah. Ada banyak opsi tepercaya yang tersedia sebagai pengaya browser, sehingga Anda dapat dengan mudah menemukan solusi yang sesuai dengan kebutuhan. Misalnya, <a href="{ $firefox }">{ -brand-name-firefox }</a> menyediakan <a href="{ $addons }">daftar ekstensi terverifikasi</a> yang dirancang untuk meningkatkan pengalaman menjelajah Anda tanpa mengorbankan privasi.
 features-adblocker-finding-the-right = Menemukan Pemblokir Iklan yang Tepat untuk Anda
 features-adblocker-there-are-many = Tersedia berbagai alat pemblokiran iklan, masing-masing dengan fitur yang dapat disesuaikan dengan preferensi Anda. Memilih alat yang tepat bergantung pada kebutuhan dan kebiasaan menjelajah Anda. Berikut beberapa tip yang perlu dipertimbangkan:

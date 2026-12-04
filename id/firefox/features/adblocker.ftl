@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = Pemblokir iklan adalah perangkat l
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Iklan ini mungkin berupa iklan video bersuara kencang, iklan yang mengikuti Anda di web, pelacak, kuki pihak ketiga, dan lainnya. Untuk menggunakan pemblokir iklan, Anda dapat mencari pengaya pemblokir iklan yang tersedia di peramban Anda. <a href="{ $firefox }">{ -brand-name-firefox }</a>, misalnya, memiliki <a href="{ $addons }">daftar pengaya pemblokir iklan yang disetujui</a>. Klik pada daftar ini (atau pemblokir iklan yang disetujui untuk peramban Anda) dan lihat mana yang sesuai dengan kebutuhan Anda.
 
 features-adblocker-find-the-right-ad-blocker = Temukan pemblokir iklan yang tepat untuk Anda
