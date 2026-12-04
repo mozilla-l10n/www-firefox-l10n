@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = Les bloqueurs de publicités ont deux fonc
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Les bloqueurs de publicités sont simples à utiliser. De nombreuses options éprouvées sont disponibles en tant que modules complémentaires pour navigateurs et vous permettent de trouver la solution qui correspond à vos besoins. Par exemple, <a href="{ $firefox }">{ -brand-name-firefox }</a> propose <a href="{ $addons }">une liste d’extensions approuvées</a>, conçues pour améliorer votre expérience de navigation tout en respectant votre vie privée.
 features-adblocker-finding-the-right = Trouver le bloqueur de publicité qui vous convient
 features-adblocker-there-are-many = Il existe de nombreux outils de blocage de publicités qui offrent chacun des fonctionnalités adaptées à différentes préférences. Le bon outil dépend de vos besoins et de vos habitudes de navigation. Voici quelques conseils :
