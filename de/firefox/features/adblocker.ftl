@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = Ein Werbeblocker ist eine Software
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = Diese Anzeigen können laute Videoanzeigen, Anzeigen, die dich im Internet verfolgen, Tracker, Cookies von Drittanbietern und mehr sein. Um einen Werbeblocker zu verwenden, kannst du nach Werbeblocker-Add-ons suchen, die in deinem Browser verfügbar sind. <a href="{ $firefox }">{ -brand-name-firefox }</a> hat beispielsweise <a href="{ $addons }">diese Liste freigeschalteter Werbeblocker-Add-ons</a>. Klick auf diese Liste (oder auf Werbeblocker, die für deinen Browser zugelassen sind) und sieh, welche für deine Anforderungen geeignet sind.
 
 features-adblocker-find-the-right-ad-blocker = Finden den richtigen Werbeblocker für dich

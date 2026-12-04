@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = Sie haben zwei wichtige Funktionen: Zum ei
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Die Nutzung von Werbeblockern ist einfach. Viele bewährte Optionen sind als Browser-Add-ons verfügbar. So ist es einfach, eine für dich passende Lösung zu finden. <a href="{ $firefox }">{ -brand-name-firefox }</a> beispielsweise bietet <a href="{ $addons }">eine Reihe zulässiger Erweiterungen</a> an, die deine Browsing-Experience verbessern und gleichzeitig deine Daten schützen.
 features-adblocker-finding-the-right = So findest du den passenden Werbeblocker
 features-adblocker-there-are-many = Es stehen viele Werbeblocker zur Auswahl, deren Funktionen verschiedene Präferenzen bedienen. Welcher zu dir passt, hängt also von deinen Wünschen und deinen Browsing-Gewohnheiten ab. Darauf kommt es an:
