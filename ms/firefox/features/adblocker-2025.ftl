@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = Penyekat iklan berfungsi dalam dua cara: m
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = Menggunakan penyekat iklan adalah mudah. Banyak pilihan yang boleh dipercayai sebagai add-on pelayar, menjadikannya mudah untuk mencari penyelesaian yang sesuai dengan anda. Contohnya, <a href="{ $firefox }">{ -brand-name-firefox }</a> menawarkan <a href="{ $addons }">senarai add-on yang diluluskan</a> yang direka khas untuk meningkatkan pengalaman pelayaran namun menghormati privasi anda.
 features-adblocker-finding-the-right = Mencari Penyekat Iklan yang Sesuai Untuk Anda
 features-adblocker-there-are-many = Terdapat banyak aplikasi penyekat iklan yang boleh diterokai, setiap satunya menawarkan ciri yang sesuai dengan kehendak yang berlainan. Mencari penyekat iklan yang sesuai untuk anda bergantung kepada kemahuan dan tabiat pelayaran anda. Di sini terdapat beberapa tip yang boleh dipertimbangkan:
