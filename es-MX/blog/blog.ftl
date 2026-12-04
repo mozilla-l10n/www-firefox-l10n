@@ -13,6 +13,8 @@ blog-home = Inicio del blog
 blog-all-articles-heading = Todos los artículos
 # Link text on an article preview card, leading to the full article.
 blog-read-more = Leer más
+# Heading of the article page section that lists related articles
+blog-related-articles = Artículos relacionados
 # Accessibility label for the page navigation controls (previous/next
 # page, page numbers) at the bottom of the article listing. Only shown
 # when there is more than one page. Read by screen readers; not shown
@@ -21,3 +23,20 @@ blog-pagination-label = Paginación
 # Button text that removes the currently selected topic filter and
 # shows all articles again.
 blog-clear-topic-filter = Quitar filtro de tema
+# Variables:
+#   $date (Date) - the date the article was last modified. Formatted
+#   automatically for the locale.
+blog-last-updated = Última actualización: { $date }
+# Variables:
+#   $authors (String) - one or more author names, already joined into
+#   a localized list (for example "Ada Lovelace, Grace Hopper, and
+#   Alan Turing"). Can be a single name.
+blog-byline = Por { $authors }
+# Title of the blog's RSS feed, shown in feed readers.
+blog-feed-title = Blog de { -brand-name-firefox }
+# Title of the RSS feed for one blog topic, shown in feed readers.
+# Variables:
+#   $topic (String) - the topic name, for example "Privacy & Security".
+blog-feed-topic-title = { $topic } – Blog de { -brand-name-firefox }
+# Description of the blog's RSS feeds, shown in feed readers.
+blog-feed-description = Noticias y actualizaciones de { -brand-name-firefox }

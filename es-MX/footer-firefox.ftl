@@ -26,6 +26,8 @@ footer-nightly = { -brand-name-nightly }
 
 # Obsolete string (expires: 2026-12-19)
 footer-business = { -brand-name-firefox } para empresas
+# Section title
+footer-for-business = Para empresas
 # Obsolete string (expires: 2026-12-19)
 footer-enterprise = { -brand-name-enterprise }
 footer-firefox-enterprise = { -brand-name-firefox-enterprise }
@@ -58,7 +60,9 @@ footer-merch-store = Tienda de productos
 # Section title
 footer-follow-us = Síguenos
 footer-instagram = Instagram
+footer-facebook = Facebook
 footer-youtube = YouTube
+footer-x = X
 footer-tiktok = TikTok
 
 ## Legal links
