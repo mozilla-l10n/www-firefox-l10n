@@ -21,7 +21,7 @@ features-adblocker-ad-blockers-work = ऐड ब्लॉकर दो प्र
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-using-an-adblocker = ऐड ब्लॉकर इस्तेमाल करना बहुत आसान है। ब्राउज़र ऐड-ऑन के रूप में कई विश्वसनीय विकल्प उपलब्ध हैं, जिससे आपकी आवश्यकताओं के अनुरूप समाधान ढूंढना आसान हो जाता है। उदाहरण के लिए, <a href="{ $firefox }">{ -brand-name-firefox }</a> ने ऐसे <a href="{ $addons }">स्वीकृत एक्सटेंशनों की एक सूची</a> प्रदान की है जो आपकी निजता का पूरा ध्यान रखते हुए आपके ब्राउज़िंग अनुभव को बेहतर बनाने के लिए तैयार किए गए हैं।
 features-adblocker-finding-the-right = खुद के लिए उपयुक्त ऐड ब्लॉकर का चयन
 features-adblocker-there-are-many = ऐसे कई ऐड ब्लॉकर टूल्स हैं जिन्हें आप आजमा सकते हैं, इनमें से हर कोई अलग-अलग प्राथमिकताओं के अनुरूप सुविधाएं प्रदान करता है। आपके लिए कौन-सा सही रहेगा यह चुनना, आपकी इच्छा और ब्राउज़िंग आदतों पर निर्भर करता है। यहां कुछ सुझाव दिए गए हैं जिन पर विचार किया जा सकता है:
