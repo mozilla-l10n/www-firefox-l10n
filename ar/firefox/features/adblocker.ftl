@@ -12,7 +12,7 @@ features-adblocker-an-ad-blocker-is-a-piece = وحاجب الإعلانات هو
 
 # Variables:
 #   $firefox (url) - link to https://www.firefox.com/
-#   $addons (url) - link to https://blog.mozilla.org/firefox/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
+#   $addons (url) - link to https://www.firefox.com/en-US/blog/ad-blocker-roundup-5-adblockers-that-improve-your-internet-experience/
 features-adblocker-these-ads-might-be-loud = وقد تكون هذه الإعلانات عبارة عن فيديوهات إعلانية صاخبة وإعلانات تتعقبك على الإنترنت ومُتعقِّبات وملفات تعريف ارتباط خاصة بأطراف ثالثة وغير ذلك المزيد. ولاستخدام حاجبات الإعلانات، يُمكنك البحث عن وظائف حاجبات الإعلانات الإضافية المتاحة في متصفحك. ومتصفح <a href="{ $firefox }">{ -brand-name-firefox }</a>، على سبيل المثال، لديه <a href="{ $addons }">قائمة بوظائف حاجبات الإعلانات الإضافية المُعتمدة</a>. انقر فوق هذه القائمة (أو حاجبات الإعلانات المعتمدة لمتصفحك) واختر ما يناسب احتياجاتك.
 
 features-adblocker-find-the-right-ad-blocker = ابحث عن حاجب الإعلانات المناسب لك
