@@ -14,3 +14,15 @@ block-step-card-step = Pasul { $number }
 # Download Firefox button
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Setează { -brand-name-firefox } ca browser implicit.
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = Copiază
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = Copiat
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = Prompt
+# Label above a sample that shows the text an AI model returned.
+block-code-output = Rezultat
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Cod
