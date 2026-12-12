@@ -8,7 +8,7 @@
 # page title
 pinned-tabs-pinned-browser-tabs = Piespraustas pārlūka cilnes
 # HTML page description
-pinned-tabs-keep-your-favorite-pages-open = Turi savas iecienītākās lapas atvērtas un tikai klikšķa attālumā! Izmanto piespraustās cilnes, lai sekotu līdzi savām epasta vai ziņojumapmaiņas lietotnēm!
+pinned-tabs-keep-your-favorite-pages-open = Turi savas iecienītākās lapas atvērtas un tikai klikšķa attālumā! Izmanto piespraustās cilnes, lai sekotu līdzi savām e-pasta vai ziņojumapmaiņas lietotnēm!
 pinned-tabs-pinning-a-tab-in-firefox-allows = Cilnes piespraušana { -brand-name-firefox } ļauj turēt savas iecienītākās vietnes vienmēr atvērtas un viena klikšķa attālumā. Tās tiks atvērtas automātiski, pēc { -brand-name-firefox } palaišanas. Esam atzinuši tās par īpaši noderīgām tādu lietu kā e-pasta un kalendāra tīmekļvietnes vienmēr būtu pa rokai.
 pinned-tabs-theyre-small-and-you-cant-close = Tie ir mazi, un tos nevar nejauši aizvērt, jo tiem nav aizvēršanas pogas. Tā vietā tie ir jāatsprauž.
 pinned-tabs-you-can-see-when-your-pinned-tabs = Vari redzēt, kad tiek atjauninātas piespraustās cilnes, piemēram, kad saņem jaunu e-pasta vai tiešo ziņojumu.

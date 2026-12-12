@@ -2,9 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-newsletter-form-please-enter-a-valid = Lūdzu, ievadiet derīgu epasta adresi
+newsletter-form-please-enter-a-valid = Lūgums ievadīt derīgu e-pasta adresi
 newsletter-form-you-must-agree-to = Jums jāpiekrīt Privātuma paziņojumam
-newsletter-form-your-email-address = Tava epasta adrese
+newsletter-form-your-email-address = Tava e-pasta adrese
 newsletter-form-we-are-sorry-but-there = Atvainojiet, bet radās problēma ar mūsu sistēmu. Lūdzu, mēģiniet vēlreiz vēlāk!
 newsletter-form-please-select-country = Lūdzu, atlasiet valsti vai reģionu
 newsletter-form-please-select-language = Lūdzu, izvēlieties valodu
@@ -20,7 +20,7 @@ newsletter-form-get-firefox-news = Saņemiet { -brand-name-firefox } ziņas
 newsletter-form-im-okay-with-mozilla = Esmu ar mieru lai { -brand-name-mozilla } apietos ar manam datnēm kā noteiks šajā <a href="{ $url }">Privātuma Politikā</a>
 newsletter-form-we-will-only-send-v2 = Mēs jums sūtīsim tikai ar { -brand-name-mozilla } saistītu informāciju. Jūs varat jebkurā laikā atteikties no abonēšanas.
 newsletter-form-we-will-only-send-firefox-v2 = Mēs jums sūtīsim tikai ar { -brand-name-firefox } saistītu informāciju. Jūs varat jebkurā laikā atteikties no abonēšanas.
-newsletter-form-if-you-havent-previously = Ja iepriekš neesat apstiprinājis abonementu { -brand-name-mozilla } saistītam informatīvajam izdevumam, iespējams, tas būs jādara. Lūdzu, pārbaudiet savu iesūtni vai surogātpasta filtru, lai atrastu no mums epastu.
+newsletter-form-if-you-havent-previously = Ja iepriekš neapstiprināji abonementu ar { -brand-name-mozilla } saistītam biļetenam, to varētu būt nepieciešams izdarīt. Lūgums pārbaudīt savu iesūtni vai mēstuļu atsijātāju, vai ir no mums saņemts e-pasta ziņojums.
 newsletter-form-firefox-and-you = <span>{ -brand-name-firefox }</span> + Jūs
 newsletter-form-get-firefox-tips = Iegūstiet { -brand-name-firefox } ieteikumus, triki, jaunumi un vairāk
 newsletter-form-available-languages = Pieejamās valodas
