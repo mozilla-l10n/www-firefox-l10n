@@ -28,7 +28,7 @@ mobile-ios-own-your-home = Pārvaldi savu sākuma ekrānu
 mobile-ios-get-to-the-parts = Ātrāk sasniedziet sev svarīgās interneta daļas. Izvēlieties skatīt visas atvērtās cilnes, nesen veiktās meklēšanas, grāmatzīmes un iecienītākās vietnes vienuviet.
 mobile-ios-find-it-all = Atrodi visu ātrāk
 mobile-ios-get-search-suggestions = Saņemiet meklēšanas ieteikumus meklēšanas joslā un ātri piekļūstiet visbiežāk apmeklētajām vietnēm. Ievadiet meklēšanas jautājumu un saņemiet ieteiktos un iepriekš meklētos rezultātus savās iecienītākajos meklētājos.
-mobile-ios-discover-more-of = Atklājiet vairāk no tā, kas jums patīk
+mobile-ios-discover-more-of = Atklāj vairāk no tā, kas Tev patīk
 # Obsolete string (expires 26-10-2025)
 mobile-ios-open-a-new = Atveriet jaunu cilni pārlūkā { -brand-name-firefox }, lai skatītu visbiežāk apmeklētās vietnes, jaunākās grāmatzīmes un populāros rakstus pārlūkā { -brand-name-pocket }. { -brand-name-firefox } nodrošina ātru piekļuvi nesen izmantotajām vietnēm, lai palīdzētu jums ātrāk nokļūt galamērķī.
 mobile-ios-open-a-new-v2 = Atveriet jaunu cilni { -brand-name-firefox }, lai skatītu visbiežāk apmeklētās vietnes un nesen izmantotās grāmatzīmes. { -brand-name-firefox } nodrošina ātru piekļuvi nesen izmantotajām vietnēm, lai palīdzētu jums ātrāk nokļūt galamērķī.
