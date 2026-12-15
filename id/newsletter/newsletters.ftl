@@ -25,7 +25,5 @@ newsletter-enterprise-form-consent-v3 = Dengan mengirimkan formulir ini, Anda me
 
 newsletter-enterprise-form-consent-details-v3 = Email ini dapat berisi informasi tentang { -brand-name-firefox-enterprise }, { -brand-name-firefox-professional-support }, webinar, acara, serta pembaruan produk dan fitur yang berkaitan dengan IT, keamanan, dan kepatuhan. Saya dapat membatalkan persetujuan ini kapan saja, dan perubahan tersebut hanya berlaku untuk penggunaan di masa mendatang.
 
-# Privacy notice section below the enterprise newsletter form
-newsletter-enterprise-privacy-statement = { -brand-name-mozilla } akan memproses informasi yang Anda berikan agar dapat mengirimkan komunikasi melalui email sesuai pilihan Anda dan mencatat persetujuan Anda. Untuk informasi lebih lanjut, lihat pemberitahuan privasi { -brand-name-mozilla }.
 newsletter-enterprise-privacy-link = Pemberitahuan Privasi
 newsletter-enterprise-legal-link = Pemberitahuan Hukum
