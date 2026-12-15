@@ -25,7 +25,5 @@ newsletter-enterprise-form-consent-v3 = यह फ़ॉर्म सबमि�
 
 newsletter-enterprise-form-consent-details-v3 = इन ईमेल में { -brand-name-firefox-enterprise }, { -brand-name-firefox-professional-support }, वेबिनार, इवेंट, प्रोडक्ट अपडेट के बारे में जानकारी और आईटी, सुरक्षा व कंप्लायंस विषयों संबंधी फ़ीचर अपडेट हो सकते हैं। मेरा पास यह विकल्प है कि मैं किसी भी समय भविष्य के लिए अपनी सहमति वापस ले लूं।
 
-# Privacy notice section below the enterprise newsletter form
-newsletter-enterprise-privacy-statement = { -brand-name-mozilla } आपके द्वारा दी गई जानकारी का इस्तेमाल आपको चुनिंदा ईमेल मैसेज भेजने और आपकी सहमति का रिकॉर्ड रखने के लिए करेगा। ज़्यादा जानकारी के लिए, { -brand-name-mozilla } के प्राइवेसी नोटिस (गोपनीयता सूचना) को देखें।
 newsletter-enterprise-privacy-link = निजता सूचना
 newsletter-enterprise-legal-link = कानूनी नोटिस
