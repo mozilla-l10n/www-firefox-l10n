@@ -5,5 +5,9 @@
 
 ## Links to social media
 
+# Section title
+footer-follow-us = Følg os
+footer-instagram = Instagram
 footer-facebook = Facebook
 footer-x = X
+footer-tiktok = TikTok
