@@ -8,7 +8,7 @@
 features-customize-customize-your-firefox = Pielāgojiet savu { -brand-name-firefox } pārlūku
 # HTML page description
 features-customize-choose-how-your-browser-looks = Izvēlieties sava pārlūka izskatu, izmantojot tūkstošiem bezmaksas motīvu.
-features-customize-firefox-themes-let-you-change = { -brand-name-firefox } motīvi ļauj pielāgot pārlūka izskatu. Tie nosaka pārlūka izvēļņu un { -brand-name-firefox } sistēmas lapu krāsu shēmu un var pat pievienot fona attēlu { -brand-name-firefox } rīkjoslai.
+features-customize-firefox-themes-let-you-change = { -brand-name-firefox } tēmas ļauj pielāgot pārlūka izskatu. Tie nosaka pārlūka izvēļņu un { -brand-name-firefox } sistēmas lapu krāsu paleti un var pat pievienot fona attēlu { -brand-name-firefox } rīkjoslai.
 features-customize-firefox-comes-with-a-default = { -brand-name-firefox } ir noklusējuma sistēmas motīvs, kā arī gaiši, tumši un krāsaini tā varianti.
 # Used as accessible alternative text for an image
 features-customize-image-of-the-default-themes = { -brand-name-firefox } komplektācijā iekļauto noklusējuma motīvu attēls ar gaišiem, tumšiem un krāsainiem variantiem.
