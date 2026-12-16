@@ -15,3 +15,7 @@ block-step-card-step = Étape { $number }
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Choisissez { -brand-name-firefox } comme navigateur par défaut.
 
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Coder
+
