@@ -6,3 +6,6 @@
 
 ## Result shown in a table cell, under an icon, when a browser does or does not support a feature
 
+browser-comparison-result-yes = Ya
+browser-comparison-result-no = Tidak
+browser-comparison-result-limited = Terbatas

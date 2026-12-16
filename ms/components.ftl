@@ -15,3 +15,7 @@ block-step-card-step = Langkah { $number }
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Tetapkan { -brand-name-firefox } sebagai pelayar lalai anda.
 
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Kod
+

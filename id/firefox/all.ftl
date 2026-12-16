@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = Peramban { -brand-name-firefox } standar — 
 firefox-all-get-a-sneak-peek-at = Lihat sekilas fitur peramban { -brand-name-firefox } terbaru sebelum dirilis.
 firefox-all-test-your-sites-against = Uji situs Anda dengan fitur peramban { -brand-name-firefox } yang akan segera dirilis dengan DevTools fleksibel dan andal yang telah aktif secara default.
 firefox-all-count-on-stability-and = Andalkan stabilitas dan kemudahan penggunaan peramban { -brand-name-firefox } yang dirancang khusus untuk perusahaan ini.
+firefox-all-the-familiar-firefox-browser = Peramban { -brand-name-firefox } yang sudah dikenal, kini dilengkapi kontrol keamanan tambahan dan konsol admin untuk membantu organisasi memenuhi persyaratan keamanan, tata kelola, dan kepatuhan yang ketat.
 firefox-all-windows-installers-for = Penginstal Windows untuk TI perusahaan yang menyederhanakan konfigurasi, penerapan, dan pengelolaan { -brand-name-firefox-browser }.
 firefox-all-arm64-installers = Penginstal ARM64/AArch64
 firefox-all-arm64-installers-optimized-v2 = Penginstal ARM64/AArch64 dioptimalkan untuk PC Windows dan Linux.

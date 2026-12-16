@@ -28,3 +28,5 @@ partner-download-link-visit = Kunjungi { $partner }
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = Pelajari selengkapnya
 
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = Membuka app store…

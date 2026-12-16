@@ -61,6 +61,7 @@ footer-follow-us = हमारा अनुसरण करें
 footer-instagram = Instagram
 footer-facebook = Facebook
 footer-youtube = YouTube
+footer-x = x
 footer-tiktok = TikTok
 
 ## Legal links
