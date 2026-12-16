@@ -61,6 +61,7 @@ footer-follow-us = Ikuti Kami
 footer-instagram = Instagram
 footer-facebook = Facebook
 footer-youtube = YouTube
+footer-x = X
 footer-tiktok = TikTok
 
 ## Legal links
