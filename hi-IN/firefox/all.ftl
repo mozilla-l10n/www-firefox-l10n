@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = स्टैंडर्ड { -brand-name-fir
 firefox-all-get-a-sneak-peek-at = रिलीज़ होने से पहले ही सबसे नए { -brand-name-firefox } ब्राउज़र के फ़ीचर्स की एक झलक देखें।
 firefox-all-test-your-sites-against = दमदार,लचीले DevTools की मदद से { -brand-name-firefox } ब्राउज़र के जल्द रिलीज़ होने वाले फ़ीचर्स को अपनी वेबसाइट पर टेस्ट करें।
 firefox-all-count-on-stability-and = एंटरप्राइज के लिए तैयार किए गए इस { -brand-name-firefox } ब्राउज़र के बारे में स्थिरता और उपयोग में आसानी को लेकर निश्चिंत रहें।
+firefox-all-the-familiar-firefox-browser = वही जाना-पहचाना { -brand-name-firefox } ब्राउज़र, जिसमें सुरक्षा के लिए एक्स्ट्रा कंट्रोल भी शामिल हैं। इसके साथ दिया गया एडमिन कंसोल कंपनियों को मज़बूत सिक्योरिटी, गवर्नेंस और कम्प्लायंस से जुड़े सख्त मानकों को पूरा करने में मदद करता है।
 firefox-all-windows-installers-for = कॉरपोरेट आईटी के लिए Windows इंस्टॉलर,जो कि { -brand-name-firefox-browser } के कॉन्फ़िगरेशऩ, उपयोग में लाने और प्रबंधन की प्रक्रिया आसान बनाते हैं।
 firefox-all-arm64-installers = ARM64/AArch64 इंस्टॉलर
 firefox-all-arm64-installers-optimized-v2 = ARM64/AArch64 इंस्टॉलर जिन्हें Windows और Linux पीसी के लिए ऑप्टिमाइज़ किया गया है।
