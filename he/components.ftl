@@ -24,3 +24,7 @@ block-code-output = פלט
 # Accessibility label for a sample with no programming language shown. Read by
 # screen readers; not shown visually.
 block-code = קוד
+# Browser Comparison Table: a table comparing Firefox with other browsers.
+# Accessibility label for the table's area, which scrolls sideways on small
+# screens. Read by screen readers; not shown visually.
+block-browser-comparison-table = השוואה בין דפדפנים
