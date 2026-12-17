@@ -29,4 +29,4 @@ block-code = კოდი
 # Browser Comparison Table: a table comparing Firefox with other browsers.
 # Accessibility label for the table's area, which scrolls sideways on small
 # screens. Read by screen readers; not shown visually.
-block-browser-comparison-table = ბრაუზერის შედარება
+block-browser-comparison-table = ბრაუზერების შედარება
