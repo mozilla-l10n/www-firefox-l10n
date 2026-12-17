@@ -7,6 +7,7 @@
 
 firefox-developer-page-title = { -brand-name-firefox-developer-edition }
 firefox-developer-firefox-developer-edition-desc = { -brand-name-firefox-developer-edition } er en lynhurtig browser, der indeholder de sidste nye teknologier og funktioner, som fx understøttelse af CSS-grid og debugging af frameworks
+firefox-developer-firefox-developer-edition = { -brand-name-firefox-developer-edition }
 firefox-developer-welcome-to-your-new-favorite = Velkommen til din nye browser. Få de nyeste funktioner, hurtig ydelse og de nødvendige udviklerværktøjer til at bygge det åbne internet.
 firefox-developer-speak-up = Sig noget
 firefox-developer-feedback-makes-us = Feedback gør os bedre. Fortæl os, hvordan vi kan forbedre browseren og udviklerværktøjerne.

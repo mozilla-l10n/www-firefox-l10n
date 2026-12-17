@@ -5,6 +5,7 @@
 sub-navigation-firefox = { -brand-name-firefox }
 sub-navigation-compare-browsers = Sammenlign browsere
 sub-navigation-release-notes = Udgivelsesnoter
+sub-navigation-release-channels = Udgivelseskanaler
 sub-navigation-desktop = Computer
 sub-navigation-mobile = Mobil
 sub-navigation-android = { -brand-name-android }

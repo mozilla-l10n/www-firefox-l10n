@@ -8,6 +8,7 @@ newsletter-form-your-email-address = Din mailadresse
 newsletter-form-we-are-sorry-but-there = Vi beklager, men der opstod et problem med vores system. Prøv igen senere!
 newsletter-form-please-select-country = Vælg et land eller en region
 newsletter-form-please-select-language = Vælg et sprog
+newsletter-form-button-cta = Tilmeld dig
 # Only localize "yourname". Do not change "@example.com".
 newsletter-form-yournameexamplecom = navn@eksempel.dk
 newsletter-form-select-country-or-region = Vælg land eller region
@@ -29,6 +30,8 @@ newsletter-form-sign-up-now = Tilmeld mig
 newsletter-form-thanks = Tak!
 newsletter-form-yes = Ja
 newsletter-form-no = Nej
+# Alt text for SVG animation indicating the form has submitted and is waiting for response
+newsletter-form-submit-sending = Sender
 multi-newsletter-form-checkboxes-legend = Jeg ønsker information om:
 multi-newsletter-form-checkboxes-label-mozilla = { -brand-name-mozilla-foundation }
 multi-newsletter-form-checkboxes-label-firefox = { -brand-name-firefox }

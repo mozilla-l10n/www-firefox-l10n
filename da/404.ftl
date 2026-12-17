@@ -19,3 +19,6 @@ not-found-page-download-the-firefox-browser = <a href={ $download }>Hent</a> { -
 # Variables:
 #   $donate (url) - link to https://foundation.mozilla.org/?form=donate-404
 not-found-page-donate-to-mozilla-reclaim-from = <a { $donate }>Donér</a> til { -brand-name-mozilla-foundation } og tag kontrollen over internettet tilbage fra de store tech-virksomheder.
+# Variables:
+#   $donate (url) - link to https://foundation.mozilla.org/?form=donate-404
+not-found-page-donate-to-mozilla-foundation = <a { $donate }>Donér</a> til { -brand-name-mozilla-foundation } og tag kontrollen over internettet tilbage fra de store tech-virksomheder.

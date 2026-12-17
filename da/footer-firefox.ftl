@@ -67,8 +67,10 @@ footer-tiktok = TikTok
 
 ## Legal links
 
+footer-websites-privacy-notice = Privatlivserklæring
 footer-terms-of-use = Betingelser for brug
 footer-websites-cookie-policy = Cookiepolitik
+footer-community-participation-guidelines = Retningslinjer for deltagelse i fællesskabet
 
 ## Language Switcher
 
