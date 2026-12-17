@@ -20,7 +20,7 @@ firefox-desktop-download-fast-reliable-private = වේගවත්, විශ�
 firefox-desktop-download-download-options = බාගැනීමේ විකල්ප සහ වෙනත් භාෂා
 firefox-desktop-download-browser-support = { -brand-name-firefox-browser } සහාය
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
-firefox-desktop-download-do-what-you-do-v2 = ඔබ මාර්ගගතව කරන දේ කරන්න.br> { -brand-name-firefox-browser } ඔබව <strong>ආවරණය</strong> කරයි.
+firefox-desktop-download-do-what-you-do-v2 = ඔබ මාර්ගගතව කරන දේ කරන්න.<br> { -brand-name-firefox-browser } ඔබව <strong>ආවරණය</strong> කරයි.
 firefox-desktop-download-we-block-the-ad = අපි ලුහුබඳින දැන්වීම් අවහිර කරන්නෙමු. ඔබ වේගයෙන් අන්තර්ජාලයේ සැරිසරන්න.
 firefox-desktop-download-ads-are-distracting = දැන්වීම් මගින් අවධානය වෙනතකට යොමු කරන අතර ඒවායේ ලුහුබැඳීම් ඔබ මාර්ගගතව තබන සෑම පියවරක්ම නරඹන බැවින් පිටු පූරණය මන්දගාමී වේ. { -brand-name-firefox-browser } ස්වයංක්‍රියව බොහෝ ලුහුබැඳීම් අවහිර කරයි, එබැවින් ඔබගේ ආරක්‍ෂණ සැකසුම් හාරා බැලීමට අවශ්‍ය නොවේ.
 firefox-desktop-download-see-your-report = ඔබගේ ආරක්‍ෂණ වාර්තාව බලන්න
@@ -129,6 +129,8 @@ firefox-desktop-download-now-else = දැන් { -brand-name-firefox } <strong
 firefox-desktop-download-now-windows = දැන් බාගත කළ ස්ථාපකය <strong>ධාවනය කරන්න</strong>.
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
 firefox-desktop-download-now-mac = දැන් බාගත කළ ගොනුව <strong>විවෘත කරන්න</strong>.
+# the strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
+firefox-desktop-download-select-linux = පහත <strong>බාගැනීමේ</strong> විකල්පයක් තෝරන්න
 # Variables:
 #   $attrs (attrs) - link to https://support.mozilla.org/products/firefox/download-and-install
 firefox-desktop-download-get-help = ප්‍රශ්නයක්ද? <a { $attrs }>ඔබගේ ස්ථාපනය සඳහා උදව් ලබා ගන්න</a>.
