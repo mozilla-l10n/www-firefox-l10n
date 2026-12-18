@@ -8,3 +8,4 @@
 
 browser-comparison-result-yes = Ya
 browser-comparison-result-no = Tidak
+browser-comparison-result-limited = Terhad

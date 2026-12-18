@@ -28,3 +28,5 @@ partner-download-link-visit = { $partner } にアクセス
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = もっと詳しく
 
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = アプリストアへ移動しています…

@@ -179,3 +179,4 @@ firefox-desktop-download-interrupted = Muat turun anda terganggu. Tapi jangan bi
 #   $url (url) - link to https://www.firefox.com/download/all/
 firefox-desktop-download-your-system-may-not = Sistem anda mungkin tidak memenuhi syarat untuk { -brand-name-firefox }, tetapi anda boleh cuba salah satu <a href="{ $url }">versi ini</a>.
 
+download-chromebook-x86-based-chromebook = *Chromebook berasaskan x86 yang menjalankan Chrome OS versi 80 atau lebih baharu

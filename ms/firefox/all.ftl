@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = Pelayar { -brand-name-firefox } yang standard
 firefox-all-get-a-sneak-peek-at = Dapatkan akses eksklusif untuk pelayar { -brand-name-firefox } terkini sebelum ia dikeluarkan.
 firefox-all-test-your-sites-against = Uji laman web anda menggunakan pelayar { -brand-name-firefox } yang belum dikeluarkan menggunakan DevTools yang berkuasa dan fleksibel yang sedia untuk digunakan.
 firefox-all-count-on-stability-and = Dapatkan kestabilan dan penggunaan yang mudah dengan pelayar { -brand-name-firefox } yang direka untuk perniagaan.
+firefox-all-the-familiar-firefox-browser = Pelayar { -brand-name-firefox } yang biasa digunakan, dilengkapi kawalan keselamatan tambahan serta konsol pentadbir untuk membantu organisasi memenuhi keperluan keselamatan, tadbir urus dan pematuhan yang ketat.
 firefox-all-windows-installers-for = Pemasang Windows untuk IT korporat yang memudahkan konfigurasi, penyebaran dan pengurusan { -brand-name-firefox-browser }.
 firefox-all-arm64-installers = Pemasang ARM64 / AArch64
 firefox-all-arm64-installers-optimized-v2 = Pemasang ARM64/AArch64 dioptimumkan untuk PC Windows dan Linux.

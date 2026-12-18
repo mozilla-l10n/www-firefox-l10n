@@ -179,3 +179,4 @@ firefox-desktop-download-interrupted = انقطعت عملية التنزيل. �
 #   $url (url) - link to https://www.firefox.com/download/all/
 firefox-desktop-download-your-system-may-not = قد لا يفي نظامك بمُتطلبات { -brand-name-firefox }، ولكن يُمكنك تجربة أحد <a href="{ $url }">هذه الإصدارات</a>.
 
+download-chromebook-x86-based-chromebook = *جهاز Chromebook بمعمارية x86 يعمل بنظام Chrome OS 80 أو إصدار أحدث.

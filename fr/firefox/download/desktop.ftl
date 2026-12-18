@@ -179,3 +179,4 @@ firefox-desktop-download-interrupted = Votre téléchargement a été interrompu
 #   $url (url) - link to https://www.firefox.com/download/all/
 firefox-desktop-download-your-system-may-not = Votre système ne dispose peut-être pas de la configuration requise pour { -brand-name-firefox }, mais vous pouvez essayer l’une de <a href="{ $url }">ces versions</a>.
 
+download-chromebook-x86-based-chromebook = * Chromebook x86 fonctionnant sous Chrome OS 80 ou version ultérieure

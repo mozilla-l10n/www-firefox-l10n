@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = { -brand-name-firefox } 標準ブラウザー
 firefox-all-get-a-sneak-peek-at = { -brand-name-firefox } ブラウザーの公開予定の最新機能を少しご覧ください。
 firefox-all-test-your-sites-against = 強力かつ柔軟な DevTools (既定でオン) を使って、まもなくリリースされる { -brand-name-firefox } ブラウザー機能であなたのサイトをテストしてください。
 firefox-all-count-on-stability-and = エンタープライズ用 { -brand-name-firefox } ブラウザーは、安定性と使いやすさを保証します。
+firefox-all-the-familiar-firefox-browser = おなじみの { -brand-name-firefox } ブラウザーにセキュリティ管理機能が追加されました。管理者コンソールと組み合わせ、組織が厳格なセキュリティ、ガバナンス、コンプライアンスの要件を満たせるよう支援します。
 firefox-all-windows-installers-for = { -brand-name-firefox-browser } の構成、展開、管理を簡略化する IT 部署向けの Windows インストーラーです。
 firefox-all-arm64-installers = ARM64/AArch64 インストーラー
 firefox-all-arm64-installers-optimized-v2 = Windows と Linux PC 向けに最適化された ARM64/AArch64 インストーラー。

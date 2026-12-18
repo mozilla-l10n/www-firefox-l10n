@@ -25,5 +25,7 @@ newsletter-enterprise-form-consent-v3 = بموجب إرسالك هذا النم�
 
 newsletter-enterprise-form-consent-details-v3 = قد تتضمّن هذه الرسائل معلومات عن { -brand-name-firefox-enterprise } و{ -brand-name-firefox-professional-support }، والندوات الإلكترونية والفعاليات وتحديثات المنتجات وتحديثات الميزات المتعلّقة بموضوعات تكنولوجيا المعلومات والأمن والامتثال. يُمكنني سحب موافقتي في أيّ وقت بأثرٍ مستقبلي.
 
+# Privacy notice section below the enterprise newsletter form
+newsletter-enterprise-privacy-statement = سَتعالج { -brand-name-mozilla } المعلومات التي تقدّمها لإرسال المراسلات التي اخترت تلقيها عبر البريد الإلكتروني وتوثيق موافقتك. لمزيد من المعلومات، يُرجى الاطّلاع على إشعار الخصوصية لدى { -brand-name-mozilla }.
 newsletter-enterprise-privacy-link = سياسة الخصوصيّة
 newsletter-enterprise-legal-link = الإشعار القانوني

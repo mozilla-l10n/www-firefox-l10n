@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = مُتصفح { -brand-name-firefox } القي
 firefox-all-get-a-sneak-peek-at = ألقِ نظرة سريعة على أحدث ميزات مُتصفح { -brand-name-firefox } قبل إصدارها.
 firefox-all-test-your-sites-against = اختبر المواقع الإلكترونية من خلال ميزات مُتصفح { -brand-name-firefox } التي سَيتم إصدارها قريبًا باستخدام أدوات DevTools القوية والمرنة التي تعمل افتراضيًا.
 firefox-all-count-on-stability-and = استمتع بالاستقرار وسهولة الاستخدام مع مُتصفح { -brand-name-firefox } المُصمم للشركات.
+firefox-all-the-familiar-firefox-browser = متصفح { -brand-name-firefox } الذي تعرفونه، مع إعدادات أمان إضافية ووحدة تحكم إدارية تساعد المؤسسات على استيفاء المتطلبات الصارمة للأمان والحوكمة والامتثال.
 firefox-all-windows-installers-for = مُثبِّتات Windows لتكنولوجيا معلومات الشركات التي تعمل على تبسيط عمليات تكوين { -brand-name-firefox-browser } ونشره وإدارته.
 firefox-all-arm64-installers = مُثبِّتات ARM64/AArch64
 firefox-all-arm64-installers-optimized-v2 = برمجيات تثبيت ARM64/AArch64 المُخصصة لأجهزة الكمبيوتر التي تعمل بنظام تشغيل Windows و Linux.

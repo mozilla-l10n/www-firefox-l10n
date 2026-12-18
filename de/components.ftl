@@ -15,6 +15,15 @@ block-step-card-step = Schritt { $number }
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Mach { -brand-name-firefox } zu deinem Standard-Browser.
 
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = Kopieren
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = Kopiert
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = Prompt
+# Label above a sample that shows the text an AI model returned.
+block-code-output = Output
 # Accessibility label for a sample with no programming language shown. Read by
 # screen readers; not shown visually.
 block-code = Programmieren

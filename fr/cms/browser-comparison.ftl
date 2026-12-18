@@ -8,3 +8,4 @@
 
 browser-comparison-result-yes = Oui
 browser-comparison-result-no = Non
+browser-comparison-result-limited = Limité
