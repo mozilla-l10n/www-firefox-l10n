@@ -164,3 +164,11 @@
         [gen] Επαγγελματικής υποστήριξης Firefox
        *[nom] Επαγγελματική υποστήριξη Firefox
     }
+
+## Huawei products
+
+-brand-name-huawei-appgallery = Huawei AppGallery
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Xiaomi GetApps
