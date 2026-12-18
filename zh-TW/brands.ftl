@@ -126,3 +126,11 @@
 -brand-name-youtube = YouTube
 # Enterprise program name
 -brand-name-firefox-professional-support = Firefox 專業支援
+
+## Huawei products
+
+-brand-name-huawei-appgallery = 華為應用市場
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = 米家GetApps

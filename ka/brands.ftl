@@ -150,3 +150,11 @@
 -brand-name-youtube = YouTube
 # Enterprise program name
 -brand-name-firefox-professional-support = Firefox-ის საფუძვლიანი მხარდაჭერა
+
+## Huawei products
+
+-brand-name-huawei-appgallery = ჰუავეის აპ გალერეა
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Xiaomi GetApps

@@ -663,3 +663,11 @@
 -brand-name-youtube = YouTube
 # Enterprise program name
 -brand-name-firefox-professional-support = Profesionální podpora Firefoxu
+
+## Huawei products
+
+-brand-name-huawei-appgallery = Galerie aplikací Huawei
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Služba Xiaomi GetApps
