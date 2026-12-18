@@ -9,6 +9,7 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = 시스템 &amp; 언어선택
 download-button-google-play = { -brand-name-google-play }에서 받기
+download-button-download-apk = APK 다운로드
 download-button-download-app-store = { -brand-name-app-store }에서 다운로드
 download-button-download-firefox = { -brand-name-firefox } 다운로드
 download-button-your-system-may = { -brand-name-firefox } 시스템 요구 사항에 맞지 않을 수도 있으나, 아래 버전을 다운로드해 보시기 바랍니다:
