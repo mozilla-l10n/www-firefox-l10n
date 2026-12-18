@@ -8,3 +8,4 @@
 
 browser-comparison-result-yes = نعم
 browser-comparison-result-no = لا
+browser-comparison-result-limited = دعم محدود
