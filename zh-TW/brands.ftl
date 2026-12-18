@@ -129,8 +129,8 @@
 
 ## Huawei products
 
--brand-name-huawei-appgallery = 華為應用市場
+-brand-name-huawei-appgallery = Huawei AppGallery
 
 ## Xiaomi products
 
--brand-name-xiaomi-getapps = 米家GetApps
+-brand-name-xiaomi-getapps = Xiaomi GetApps
