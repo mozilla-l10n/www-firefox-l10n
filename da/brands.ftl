@@ -124,3 +124,11 @@
 -brand-name-chromium = Chromium
 -brand-name-google-play = Google Play
 -brand-name-youtube = YouTube
+
+## Huawei products
+
+-brand-name-huawei-appgallery = Huawei AppGallery
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Xiaomi GetApps
