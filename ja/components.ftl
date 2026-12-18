@@ -15,6 +15,15 @@ block-step-card-step = ステップ { $number }
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = { -brand-name-firefox } を既定のブラウザーにする
 
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = コピー
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = コピーしました
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = プロンプト
+# Label above a sample that shows the text an AI model returned.
+block-code-output = 出力
 # Accessibility label for a sample with no programming language shown. Read by
 # screen readers; not shown visually.
 block-code = コーディング

@@ -8,3 +8,4 @@
 
 browser-comparison-result-yes = あり
 browser-comparison-result-no = なし
+browser-comparison-result-limited = 限定的

@@ -25,5 +25,7 @@ newsletter-enterprise-form-consent-v3 = このフォームを送信すると、{
 
 newsletter-enterprise-form-consent-details-v3 = これらのメールには、{ -brand-name-firefox-enterprise }、{ -brand-name-firefox-professional-support }、ウェビナー、イベント、製品アップデートのほか、IT やセキュリティ、コンプライアンスに関する機能アップデートなどの情報が含まれます。私は、今後いつでも同意を取り消すことができます。
 
+# Privacy notice section below the enterprise newsletter form
+newsletter-enterprise-privacy-statement = { -brand-name-mozilla } は、あなたが選択したメール通信をお送りするため、ならびにあなたの同意を記録するために、提供された情報を処理します。詳しくは、{ -brand-name-mozilla } のプライバシーに関する通知をご覧ください。
 newsletter-enterprise-privacy-link = プライバシーに関する通知
 newsletter-enterprise-legal-link = 法的通知
