@@ -129,8 +129,8 @@
 
 ## Huawei products
 
--brand-name-huawei-appgallery = Android AppGallery
+-brand-name-huawei-appgallery = Huawei AppGallery
 
 ## Xiaomi products
 
--brand-name-xiaomi-getapps = XML ObterApps
+-brand-name-xiaomi-getapps = Xiaomi GetApps
