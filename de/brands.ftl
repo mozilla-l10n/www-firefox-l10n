@@ -126,3 +126,9 @@
 
 # Enterprise program name
 -brand-name-firefox-professional-support = Firefox Professional Support
+
+## Huawei products
+
+
+## Xiaomi products
+

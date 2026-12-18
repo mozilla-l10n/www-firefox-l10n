@@ -73,6 +73,7 @@ firefox-all-the-standard-firefox = Der Standard-{ -brand-name-firefox }-Browser 
 firefox-all-get-a-sneak-peek-at = Erhalte schon vor der Veröffentlichung Infos über die neuesten Funktionen des { -brand-name-firefox } Browsers.
 firefox-all-test-your-sites-against = Teste deine Websites mit leistungsstarken, flexiblen Entwicklerwerkzeugen, die standardmäßig aktiviert sind, auf die bald veröffentlichten { -brand-name-firefox }-Browserfunktionen.
 firefox-all-count-on-stability-and = Erhalte Stabilität und Benutzerfreundlichkeit mit diesem { -brand-name-firefox }-Browser für Unternehmen.
+firefox-all-the-familiar-firefox-browser = Der bekannte { -brand-name-firefox }-Browser mit zusätzlichen Sicherheitskontrollen in Kombination mit einer Admin-Konsole, um Organisationen zu helfen, strenge Anforderungen an Sicherheit, Governance und Compliance zu erfüllen.
 firefox-all-windows-installers-for = Windows-Installationsprogramme für die Unternehmens-IT, die die Konfiguration, Bereitstellung und Verwaltung des { -brand-name-firefox-browser }-Browsers vereinfachen.
 firefox-all-arm64-installers = ARM64/AArch64-Installationsprogramme
 firefox-all-arm64-installers-optimized-v2 = ARM64/AArch64 Installer, optimiert für Windows und Linux PCs.
