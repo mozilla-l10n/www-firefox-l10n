@@ -129,7 +129,7 @@
 
 ## Huawei products
 
--brand-name-huawei-appgallery = Gallery App Huawei
+-brand-name-huawei-appgallery = Huawei AppGallery
 
 ## Xiaomi products
 
