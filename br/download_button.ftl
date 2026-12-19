@@ -9,6 +9,10 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = Reizhiadoù ha yezhoù
 download-button-google-play = Kavit eñ war { -brand-name-google-play }
+download-button-download-on-google-play = Pellgargañ war <span>{ -brand-name-google-play }</span>
+download-button-download-on-xiaomi-getapps = Pellgargañ war <span>{ -brand-name-xiaomi-getapps }</span>
+download-button-download-on-huawei-appgallery = Pellgargañ war <span>{ -brand-name-huawei-appgallery }</span>
+download-button-download-apk = Pellgargañ an APK
 download-button-download-app-store = Pellgargañ war { -brand-name-app-store }
 download-button-download-firefox = Pellgargañ { -brand-name-firefox }
 download-button-your-system-may = Ne glot ket ho reizhiad gant ezhommoù { -brand-name-firefox }, gallout a rit klask unan eus an handelvoù da heul:
@@ -28,3 +32,4 @@ download-firefox-esr-64 = Pellgargañ { -brand-name-firefox-esr } 64-bit
 
 download-button-linux-32-v2 = Pellgargañ evit Linux 32-bit
 download-button-linux-64-v2 = Pellgargañ evit Linux 64-bit
+download-button-linux-arm64 = Pellgargañ evit Linux ARM64
