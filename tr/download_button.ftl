@@ -9,6 +9,7 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = Sistemler ve Diller
 download-button-google-play = { -brand-name-google-play }’den indir
+download-button-download-apk = APK dosyasını indir
 download-button-download-app-store = { -brand-name-app-store }’dan indir
 download-button-download-firefox = { -brand-name-firefox }’u indir
 download-button-your-system-may = Sisteminiz { -brand-name-firefox }’un gereksinimlerini karşılamıyor olabilir ama şu sürümlerden birini deneyebilirsiniz:
