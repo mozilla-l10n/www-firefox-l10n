@@ -5,3 +5,4 @@
 
 ### URL: https://www-dev.springfield.moz.works/features/translate/
 
+features-translate-firefox-speaks-your-language = { -brand-name-firefox } a gomz ho yezh
