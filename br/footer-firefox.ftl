@@ -31,3 +31,38 @@ footer-firefox-enterprise = { -brand-name-firefox-enterprise }
 footer-community = Kumuniezh
 footer-contribute = Kemer perzh
 footer-developer = Diorroer
+footer-connect = Kennaskañ
+
+## Links to resources
+
+footer-compare = Keñveriañ
+# Link to learn more, discover info about Firefox. Link points to
+# https://www-dev.springfield.moz.works/more/
+footer-learn = Deskiñ
+footer-support = Skor
+footer-addons = Askouezhioù
+footer-blog = Blog
+
+## Links to social media
+
+# Section title
+footer-follow-us = Heuilhit ac’hanomp
+footer-instagram = Instagram
+footer-facebook = Facebook
+footer-youtube = YouTube
+footer-x = X
+footer-tiktok = TikTok
+
+## Legal links
+
+footer-terms-of-use = Termenoù implij
+
+## Language Switcher
+
+footer-language = Yezh
+footer-go = Mont
+footer-firefox = { -brand-name-firefox }
+
+## Mozilla branding
+
+footer-powdered-by = Lusket gant { -brand-name-mozilla }

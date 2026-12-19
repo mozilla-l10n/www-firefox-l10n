@@ -4,8 +4,13 @@
 
 newsletter-form-please-enter-a-valid = Roit ur chomlec'h postel talvoudek mar plij
 newsletter-form-your-email-address = Ho chomlec'h postel
+newsletter-form-please-select-country = Diuzit ur vro pe ur rannvro mar plij
+newsletter-form-please-select-language = Diuzit ur yezh mar plij
+newsletter-form-button-cta = Krouiñ ur gont
 # Only localize "yourname". Do not change "@example.com".
 newsletter-form-yournameexamplecom = postel@skouer.com
+newsletter-form-select-country-or-region = Diuzañ ur vro pe ur rannvro
+newsletter-form-select-language = Diuzañ ur yezh
 newsletter-form-your-email-here = HO POSTEL AMAÑ
 newsletter-form-get-firefox-news = Kaout keleier a-zivout { -brand-name-firefox }
 # Variables:
@@ -20,3 +25,8 @@ newsletter-form-sign-me-up = Koumanantiñ a ran
 newsletter-form-sign-up-now = Koumanantit bremañ
 newsletter-form-thanks = Trugarez deoc'h!
 newsletter-form-yes = Ya
+newsletter-form-no = Ket
+# Alt text for SVG animation indicating the form has submitted and is waiting for response
+newsletter-form-submit-sending = O kas
+multi-newsletter-form-checkboxes-label-mozilla = { -brand-name-mozilla-foundation }
+multi-newsletter-form-checkboxes-label-firefox = { -brand-name-firefox }

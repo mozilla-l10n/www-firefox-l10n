@@ -21,3 +21,4 @@ ui-show-all = Diskouez pep tra
 ui-hide-all = Kuzhat pep-tra
 ui-learn-more = Gouzout muioc'h
 ui-view = Gwelet
+ui-view-all = Gwelout pep tra
