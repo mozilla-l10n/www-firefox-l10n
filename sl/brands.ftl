@@ -318,3 +318,11 @@
     }
 # Enterprise program name
 -brand-name-firefox-professional-support = Profesionalna podpora za Firefox
+
+## Huawei products
+
+-brand-name-huawei-appgallery = Huawei AppGallery
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Xiaomi GetApps
