@@ -6,6 +6,7 @@
 ### URL: https://www-dev.springfield.moz.works/channel/desktop/developer/
 
 firefox-developer-page-title = { -brand-name-firefox-developer-edition }
+firefox-developer-firefox-developer-edition = { -brand-name-firefox-developer-edition }
 firefox-developer-speak-up = Embannit ho soñjoù
 firefox-developer-get-involved = Kemer perzh
 firefox-developer-start-now = Stagañ ganti bremañ

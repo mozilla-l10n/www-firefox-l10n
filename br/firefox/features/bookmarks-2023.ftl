@@ -5,3 +5,6 @@
 
 ### URL: https://www-dev.springfield.moz.works/features/bookmarks/
 
+# page title
+bookmark-manager-bookmark-manager = Merer sinedoù
+bookmark-manager-bookmarks-toolbar = Barrenn ostilhoù ar sinedoù
