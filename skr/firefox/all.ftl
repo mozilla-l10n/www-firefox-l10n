@@ -66,6 +66,7 @@ firefox-all-the-standard-firefox = معیاری{ -brand-name-firefox } براؤ�
 firefox-all-get-a-sneak-peek-at = تازہ ترین { -brand-name-firefox } براؤزر دیاں خصوصیات دے جاری تھیوݨ کنوں پہلے انہاں دی ہک جھلک ݙیکھو۔
 firefox-all-test-your-sites-against = اپݨی سائٹس کوں ستت ریلیز تھیوݨ  والی { -brand-name-firefox } براؤزر دیاں خصوصیات دے خلاف طاقتور، لچکدار DevTools دے نال ازماؤ جیڑھے پہلے کنوں طے شدہ ہن۔
 firefox-all-count-on-stability-and = انٹرپرائز کیتے بݨائے ئئے ایں { -brand-name-firefox } براؤزر دے نال استحکام تے استعمال وِچ آسانی تے بھروسہ کرو۔
+firefox-all-the-familiar-firefox-browser = جانا پچھانا { -brand-name-firefox } براؤزر اضافی حفاظتی کنٹرولاں نال، منتظم کنسول نال جُڑیا تنظیماں کوں سخت حفاظت، حکمرانی تے تعمیل ضرورتاں پوریاں کرݨ وچ مدد کیتے۔
 firefox-all-windows-installers-for = کارپوریٹ آئی ٹی کیتے ونڈوز انسٹالرز جیڑھے { -brand-name-firefox-browser } دی ترتیب، تعیناتی تے انتظام کوں آسان بݨیندے ہن۔
 firefox-all-arm64-installers = ARM 64/AArch64  انسٹالر
 firefox-all-arm64-installers-optimized-v2 = ARM64/AArch64 انسٹالرز ونڈو تے لائنکس کمپیوٹراں کیتے بہتر بݨائے ڳئے۔

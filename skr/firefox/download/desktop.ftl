@@ -159,3 +159,4 @@ firefox-desktop-download-interrupted = تہاݙے ڈاؤن لوڈ وچ خلل پ
 # Variables:
 #   $url (url) - link to https://www.firefox.com/download/all/
 firefox-desktop-download-your-system-may-not = تہاݙا نظام { -brand-name-firefox } چلاوݨ دیاں ضروریات پوریاں کائنی کرین٘دا، پر تساں <a href="{ $url }">انہاں ورشناں</a> وچوں ہک ورتݨ دی کوشش کر سڳدے ہو۔
+download-chromebook-x86-based-chromebook = *Chrome OS 80 یاں بعد چلاوݨ آلا x86 بنیاد Chromebook

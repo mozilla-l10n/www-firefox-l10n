@@ -23,3 +23,5 @@ partner-download-continue = firefox.com تے ونڄو
 partner-download-link-visit = { $partner } ݙیکھو
 # Button text for a link to a company’s page.
 partner-download-link-learn-more = ٻیا سِکھو
+# Shown on phones while the page redirects to the app store. ‘app store’ is generic and means the App Store or Google Play.
+partner-download-taking-you-to-store = تہاکوں ایپ اسٹور گھن ویندے پئے…

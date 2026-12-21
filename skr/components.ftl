@@ -21,3 +21,12 @@ block-code-copy = نقل کرو
 block-code-copied = کاپی تھی ڳیا
 # Label above a sample that shows the exact text (the prompt) given to an AI model.
 block-code-prompt = فوری طور تے
+# Label above a sample that shows the text an AI model returned.
+block-code-output = آؤٹ پٹ
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = کوڈ
+# Browser Comparison Table: a table comparing Firefox with other browsers.
+# Accessibility label for the table's area, which scrolls sideways on small
+# screens. Read by screen readers; not shown visually.
+block-browser-comparison-table = براؤزر موازنہ
