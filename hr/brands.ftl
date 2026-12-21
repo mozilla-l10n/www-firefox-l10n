@@ -126,3 +126,7 @@
 -brand-name-youtube = YouTube
 # Enterprise program name
 -brand-name-firefox-professional-support = Profesionalna podrška za Firefox
+
+## Huawei products
+
+-brand-name-huawei-appgallery = Huawei galerija aplikacija
