@@ -130,3 +130,7 @@
 ## Huawei products
 
 -brand-name-huawei-appgallery = Huawei galerija aplikacija
+
+## Xiaomi products
+
+-brand-name-xiaomi-getapps = Xiaomi GetApps
