@@ -9,6 +9,7 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = Systemen &amp; talen
 download-button-google-play = Download via { -brand-name-google-play }
+download-button-download-apk = De APK downloaden
 download-button-download-app-store = Download in de { -brand-name-app-store }
 download-button-download-firefox = { -brand-name-firefox } downloaden
 download-button-your-system-may = Uw systeem voldoet mogelijk niet aan de vereisten voor { -brand-name-firefox }, maar u kunt een van deze versies proberen:
