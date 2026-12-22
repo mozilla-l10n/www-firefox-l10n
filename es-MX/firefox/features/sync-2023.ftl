@@ -16,3 +16,6 @@ features-sync-sign-up-for-a-free-mozilla-account-v3 = <a { $fxa }>Crea tu { -bra
 #   $privacy (url) = link to https://www.mozilla.org/privacy/
 features-sync-all-your-data-is-encrypted-on-our = Todos tus datos están cifrados en nuestros servidores: nosotros no podemos leerlos, solo tu puedes acceder a ellos. No vendemos tu información a anunciantes porque eso iría en contra de nuestra <a href="{ $privacy }">promesa de privacidad de datos</a>.
 features-sync-send-tabs-from-one-device-to-another = Enviar pestañas de un dispositivo a otro
+features-sync-the-send-tab-feature-in-firefox = La función Enviar pestaña en { -brand-name-firefox } te permite enviar páginas de { -brand-name-firefox } a otros dispositivos (como un iPhone, iPad o Android). ¿Encontraste un artículo mientras navegabas en tu teléfono que quieres leer al volver a tu escritorio? ¿O un documento importante del trabajo que quieres guardar al llegar a casa? Quizás encontraste una receta en tu portátil que quieres enviar a tu tableta en la cocina. ¡Envía esa pestaña!
+# Used as accessible alternative text for an image
+features-sync-an-image-of-a-firefox-application = Una imagen del menú de la aplicación { -brand-name-firefox } que resalta la opción "Enviar pestaña al dispositivo".
