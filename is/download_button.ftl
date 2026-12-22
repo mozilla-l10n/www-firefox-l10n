@@ -9,6 +9,7 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = Stýrikerfi og tungumál
 download-button-google-play = Ná í á { -brand-name-google-play }
+download-button-download-apk = Sækja APK-skrána
 download-button-download-app-store = Sækja á { -brand-name-app-store }
 download-button-download-firefox = Sækja { -brand-name-firefox }
 download-button-your-system-may = Tækið þitt uppfyllir ekki þær kröfur sem þarf fyrir { -brand-name-firefox }, en þú getur prófað einhverja aðra útgáfu:

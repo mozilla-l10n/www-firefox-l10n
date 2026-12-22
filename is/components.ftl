@@ -14,3 +14,19 @@ block-step-card-step = Skref { $number }
 # Download Firefox button
 # Download Firefox button has optional "set as default" checkmark label
 block-set-as-default = Stilltu { -brand-name-firefox } sem sjálfgefna vafrann þinn.
+# Code block: a code sample, an AI prompt, or the text an AI model returned
+# Button above the sample that copies it.
+block-code-copy = Afrita
+# Replaces block-code-copy for a moment after the sample has been copied.
+block-code-copied = Afritað
+# Label above a sample that shows the exact text (the prompt) given to an AI model.
+block-code-prompt = Kvaðning
+# Label above a sample that shows the text an AI model returned.
+block-code-output = Úttak
+# Accessibility label for a sample with no programming language shown. Read by
+# screen readers; not shown visually.
+block-code = Kóði
+# Browser Comparison Table: a table comparing Firefox with other browsers.
+# Accessibility label for the table's area, which scrolls sideways on small
+# screens. Read by screen readers; not shown visually.
+block-browser-comparison-table = Samanburður vafra
