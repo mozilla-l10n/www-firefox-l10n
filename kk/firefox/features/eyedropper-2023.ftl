@@ -5,11 +5,11 @@
 
 ### URL: https://www-dev.springfield.moz.works/features/eyedropper/
 
-features-eyedropper-eyedropper-tool = Түс таңдағыш құралы
-features-eyedropper-select-colors-in-firefox = { -brand-name-firefox } ішінде түс таңдағыш құралымен түстерді таңдаңыз
+features-eyedropper-eyedropper-tool = Пипетка
+features-eyedropper-select-colors-in-firefox = { -brand-name-firefox } браузерінде пипеткамен түс таңдаңыз
 # HTML page description
-features-eyedropper-identify-the-exact-color-on-a = Беттегі нақты түсті анықтап, оның hex-кодын көшіріп алыңыз.
-features-eyedropper-there-are-a-lot-of-reasons = Веб-беттегі белгілі бір түстің нақты hex-кодын білгіңіз келетін көптеген себептер болуы мүмкін — мүмкін сіз веб-беттерді жасайсыз немесе графикалық дизайнер шығарсыз. { -brand-name-firefox } браузерінің компьютерлік нұсқасындағы түс таңдағыш құралы веб-беттегі кез келген түстің үстіне курсорды апару арқылы нақты hex-кодын табуға мүмкіндік береді. Шерту арқылы ол түс мәні алмасу буферіне көшіріледі.
+features-eyedropper-identify-the-exact-color-on-a = Беттегі түсті дәл анықтап, оның он алтылық кодын көшіріңіз.
+features-eyedropper-there-are-a-lot-of-reasons = Веб-бет жасап жүрсеңіз не графикалық дизайнмен айналыссаңыз, беттегі түстің дәл он алтылық коды қажет болуы мүмкін. Компьютерге арналған { -brand-name-firefox } браузеріндегі пипетка құралымен кез келген түстің үстіне курсорды апарып, оның нақты кодын көре аласыз. Бір рет шертсеңіз, түс мәні алмасу буферіне көшіріледі.
 # Used as an accessible text alternative for an image
-features-eyedropper-screenshot-of-the-eyedropper-tool = Веб-беттегі бір пиксельдің он алтылық түс мәнін көрсететін { -brand-name-firefox } браузеріндегі түс таңдағыш құралының скриншоты.
-features-eyedropper-you-can-find-the-eyedropper = Түс таңдағышты Құралдар мәзіріндегі «Браузер құралдары» бөлімінен немесе { -brand-name-firefox } құралдар панелі мәзіріндегі «Басқа құралдар» бөлімінен ({ -brand-name-firefox } құралдар панелінің соңында) таба аласыз.
+features-eyedropper-screenshot-of-the-eyedropper-tool = Веб-беттегі бір пиксельдің он алтылық түс мәнін көрсетіп тұрған { -brand-name-firefox } браузеріндегі пипетканың скриншоты.
+features-eyedropper-you-can-find-the-eyedropper = Пипетканы «Саймандар» мәзіріндегі «Браузер саймандары» тармағынан немесе { -brand-name-firefox } мәзірінің «Қосымша саймандар» тармағынан таба аласыз. Бұл мәзір { -brand-name-firefox } құралдар панелінің соңында орналасқан.

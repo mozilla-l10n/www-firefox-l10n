@@ -6,16 +6,16 @@
 ### URL: https://www-dev.springfield.moz.works/features/sync/
 
 # page title
-features-sync-firefox-browser-sync = { -brand-name-firefox } браузерінің синхрондауы
+features-sync-firefox-browser-sync = { -brand-name-firefox } браузерін синхрондау
 # HTML page description
 features-sync-access-your-firefox-bookmarks = Кез келген құрылғыдан { -brand-name-firefox } бетбелгілеріне, парольдеріне, ашық беттеріне және т.б. қол жеткізіңіз.
-features-sync-with-firefox-you-can-pick-up-where = { -brand-name-firefox } браузерінің көмегімен жұмыс үстелі компьютерінен мобильді телефонға немесе планшетке ауысқанда, тоқтаған жеріңізден кедергісіз жалғастыра аласыз. { -brand-name-firefox } қай құрылғыны пайдалансаңыз да, бетбелгілеріңізді, шолу тарихын, сақталған парольдерді және т.б. көруге мүмкіндік береді.
+features-sync-with-firefox-you-can-pick-up-where = { -brand-name-firefox } көмегімен компьютерден телефонға не планшетке ауысып, тоқтаған жеріңізден жалғастыра аласыз. Қай құрылғыны пайдалансаңыз да, { -brand-name-firefox } браузеріндегі бетбелгілер, шолу тарихы, сақталған парольдер және басқа деректер қолыңызда болады.
 #   $fxa (url) = link to https://www.mozilla.org/accounts/
-features-sync-sign-up-for-a-free-mozilla-account-v3 = <a { $fxa }>Тегін { -brand-name-mozilla-account } тіркелгісін жасаңых</a> және сіз { -brand-name-firefox } пен басқа да { -brand-name-mozilla } өнімдерін пайдаланатын кез келген жерде деректеріңізді синхрондай аласыз.
+features-sync-sign-up-for-a-free-mozilla-account-v3 = <a { $fxa }>Тегін { -brand-name-mozilla-account } жасаңыз</a>. Сонда { -brand-name-firefox } браузері мен басқа { -brand-name-mozilla } өнімдерін пайдаланатын кез келген жерде деректеріңізді синхрондай аласыз.
 # Variables:
 #   $privacy (url) = link to https://www.mozilla.org/privacy/
-features-sync-all-your-data-is-encrypted-on-our = Барлық деректеріңіз біздің серверлерімізде шифрленген, сондықтан біз оларды оқи алмаймыз – оларға тек сіз ғана қол жеткізе аласыз. Біз сіздің ақпаратыңызды жарнама берушілерге сатпаймыз, себебі бұл біздің <a href="{ $privacy }">деректер жекелігі уәдемізге</a> қайшы келеді.
+features-sync-all-your-data-is-encrypted-on-our = Барлық деректеріңіз серверлерімізде шифрланған, сондықтан біз оларды оқи алмаймыз. Оларға тек өзіңіз қол жеткізе аласыз. Деректеріңізді жарнама берушілерге сатпаймыз, өйткені бұл <a href="{ $privacy }">деректер жекелігін сақтау туралы уәдемізге</a> қайшы.
 features-sync-send-tabs-from-one-device-to-another = Бір құрылғыдан екіншісіне беттерді жіберу
-features-sync-the-send-tab-feature-in-firefox = { -brand-name-firefox } ішіндегі "Бетті жіберу" функциясы бір құрылғыдағы { -brand-name-firefox } беттерін басқа құрылғыларға (мысалы, iPhone, iPad немесе Android құрылғысына) жіберуге мүмкіндік береді. Телефонмен шолу кезінде жұмыс орнына оралғанда оқығыңыз келетін мақаланы таптыңыз ба? Немесе үйге келгенде сақтағыңыз келетін жұмыстағы маңызды құжат па? Мүмкін, ноутбугыңыздан ас үйдегі планшетке жібергіңіз келетін рецепт тапқан боларсыз. Сол бетті жіберіңіз!
+features-sync-the-send-tab-feature-in-firefox = { -brand-name-firefox } браузеріндегі «Бетті жіберу» мүмкіндігі бір құрылғыдағы { -brand-name-firefox } бетін iPhone, iPad немесе Android сияқты басқа құрылғыға жіберуге мүмкіндік береді. Телефоннан тауып алған мақаланы компьютерге отырғанда оқығыңыз келе ме? Немесе жұмыстағы маңызды құжатты үйге барғанда сақтағыңыз келе ме? Бәлкім, ноутбуктан тапқан рецепті ас үйдегі планшетке жібергіңіз келетін шығар. Сол бетті жіберіңіз!
 # Used as accessible alternative text for an image
-features-sync-an-image-of-a-firefox-application = “Бетті құрылғыға жіберу” опциясы ерекшеленген { -brand-name-firefox } қолданбасы мәзірінің суреті.
+features-sync-an-image-of-a-firefox-application = { -brand-name-firefox } мәзірінде «Бетті құрылғыға жіберу» тармағы ерекшеленіп тұр.

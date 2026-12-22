@@ -5,15 +5,15 @@
 
 ### URL: https://www-dev.springfield.moz.works/whatsnew/60.0/
 
-whatsnew-page-title = Android және iOS үшін { -brand-name-firefox } жүктеп алу
-whatsnew-page-description = Деректеріңізді үшінші тараптарға сатып жатқан индустрияға қарсы тұрыңыз. Сіз үшін күресетін технологияның көмегімен желіде ақылды әрі қауіпсіз болыңыз.
+whatsnew-page-title = Android және iOS жүйелеріне арналған { -brand-name-firefox } браузерін жүктеп алу
+whatsnew-page-description = Деректеріңізді үшінші тараптарға сататын салаға қарсы тұрыңыз. Мүддеңізді қорғайтын технологиямен желіде қауіпсіз жүріп, саналы таңдау жасаңыз.
 whatsnew-firefox = { -brand-name-firefox }
-whatsnew-update-notification = Сіздің { -brand-name-firefox } жаңартылды.
-whatsnew-download-firefox-for-your = Смартфоныңыз бен планшетіңізге { -brand-name-firefox } жүктеп алыңыз.
+whatsnew-update-notification = { -brand-name-firefox } браузері жаңартылды.
+whatsnew-download-firefox-for-your = Смартфоныңыз бен планшетіңізге арналған { -brand-name-firefox } браузерін жүктеп алыңыз.
 # An accessible label for a QR code image
-whatsnew-qr-code-alt = Бұл QR кодын сканерлеңіз
+whatsnew-qr-code-alt = Осы QR кодын сканерлеңіз
 # Variables:
 #   $url (url) - link to https://www.firefox.com/firefox/notes/
-whatsnew-release-notes = { -brand-name-firefox } браузеріндегі жаңалықтар туралы көбірек білу үшін <a { $url }>Шығарылым ескертпесін</a> оқыңыз.
-whatsnew-signoff = <strong>{ -brand-name-mozilla } жасаған.</strong> 1998 жылдан бері пайданы емес, адамдардың мүддесін бірінші орынға қойып келеді.
-whatsnew-donate-to-mofo = { -brand-name-mozilla-foundation } атына демеушілік жасау
+whatsnew-release-notes = { -brand-name-firefox } браузеріндегі жаңалықтармен танысу үшін <a { $url }>шығарылым ескертпелерін</a> оқыңыз.
+whatsnew-signoff = <strong>Браузерді { -brand-name-mozilla } әзірлейді.</strong> 1998 жылдан бері адам мүддесін пайдадан жоғары қоямыз.
+whatsnew-donate-to-mofo = { -brand-name-mozilla-foundation } қорына қайырымдылық жасау

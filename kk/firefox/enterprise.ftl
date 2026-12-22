@@ -8,19 +8,19 @@
 firefox-enterprise-windows = { -brand-name-windows }
 firefox-enterprise-macos = { -brand-name-mac }
 firefox-enterprise-linux = { -brand-name-linux }
-firefox-enterprise-select-your-download = Жүктеп алуды таңдаңыз
+firefox-enterprise-select-your-download = Жүктеп алатын нұсқаны таңдаңыз
 # Standard release, updated with the latest features roughly every four weeks.
-firefox-enterprise-firefox-latest = { -brand-name-firefox } (соңғы)
-firefox-enterprise-firefox-latest-msi = { -brand-name-firefox } (соңғы) — MSI
-firefox-enterprise-firefox-latest-pkg = { -brand-name-firefox } (соңғы) — PKG
-firefox-enterprise-firefox-latest-64-bit = { -brand-name-firefox } (соңғы) — 64-бит
-firefox-enterprise-firefox-latest-arm64 = { -brand-name-firefox } (соңғы) — ARM64
+firefox-enterprise-firefox-latest = { -brand-name-firefox } (соңғы нұсқа)
+firefox-enterprise-firefox-latest-msi = { -brand-name-firefox } (соңғы нұсқа) — MSI
+firefox-enterprise-firefox-latest-pkg = { -brand-name-firefox } (соңғы нұсқа) — PKG
+firefox-enterprise-firefox-latest-64-bit = { -brand-name-firefox } (соңғы нұсқа) — 64 биттік
+firefox-enterprise-firefox-latest-arm64 = { -brand-name-firefox } (соңғы нұсқа) — ARM64
 # Extended Support Release. Spelled out on the first ESR entry in each platform's
 # list, abbreviated on the rest.
 firefox-enterprise-firefox-extended-support-release = { -brand-name-firefox-extended-support-release } ({ -brand-name-esr })
 firefox-enterprise-firefox-esr-msi = { -brand-name-firefox-esr } — MSI
 firefox-enterprise-firefox-esr-pkg = { -brand-name-firefox-esr } — PKG
-firefox-enterprise-firefox-esr-64-bit = { -brand-name-firefox-extended-support-release } ({ -brand-name-esr }) — 64-бит
+firefox-enterprise-firefox-esr-64-bit = { -brand-name-firefox-extended-support-release } ({ -brand-name-esr }) — 64 биттік
 firefox-enterprise-firefox-esr-arm64 = { -brand-name-firefox-esr } — ARM64
 # Shown on the enterprise release-notes page.
 firefox-enterprise-request-early-access = Алдын ала қол жеткізуді сұрау

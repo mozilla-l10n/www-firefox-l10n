@@ -7,9 +7,9 @@
 
 features-customize-customize-your-firefox = { -brand-name-firefox } браузерін баптаңыз
 # HTML page description
-features-customize-choose-how-your-browser-looks = Мыңдаған тегін темалар арқылы браузеріңіздің сыртқы түрін таңдаңыз.
+features-customize-choose-how-your-browser-looks = Мыңдаған тегін теманың ішінен браузеріңіздің сыртқы түрін таңдаңыз.
 features-customize-firefox-themes-let-you-change = { -brand-name-firefox } темалары браузеріңіздің сыртқы түрін өзгертуге мүмкіндік береді. Олар браузер мәзірлері мен { -brand-name-firefox } жүйелік беттерінің түс схемасын орнатады, тіпті { -brand-name-firefox } құралдар панеліне фондық сурет қоса алады.
-features-customize-firefox-comes-with-a-default = { -brand-name-firefox } құрамында әдепкі жүйелік тема бар және ол ашық, күңгірт және түрлі-түсті нұсқалармен алдын ала жүктелген.
+features-customize-firefox-comes-with-a-default = { -brand-name-firefox } браузерінде әдепкі жүйелік тема және алдын ала орнатылған ашық, қараңғы және түрлі түсті нұсқалар бар.
 # Used as accessible alternative text for an image
 features-customize-image-of-the-default-themes = Ашық, күңгірт және түрлі-түсті нұсқалары бар { -brand-name-firefox } құрамындағы әдепкі темалардың суреті.
 # Variables:

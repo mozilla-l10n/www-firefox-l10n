@@ -4,5 +4,5 @@
 
 # Variables:
 # $link (url) - link to https://www.firefox.com
-m24-pencil-banner-firefox-has-moved = { -brand-name-firefox } көшті – Миссиямыз бен құндылықтарымыз сол қалпында. <a { $link }>firefox.com</a> сайтына қош келдіңіз.
-m24-pencil-banner-firefox-has-moved-v2 = { -brand-name-firefox } көшті – Миссиямыз бен құндылықтарымыз сол қалпында. firefox.com сайтына қош келдіңіз.
+m24-pencil-banner-firefox-has-moved = { -brand-name-firefox } көшті – миссиямыз бен құндылықтарымыз сол қалпында. <a { $link }>firefox.com</a> сайтына қош келдіңіз.
+m24-pencil-banner-firefox-has-moved-v2 = { -brand-name-firefox } көшті – миссиямыз бен құндылықтарымыз сол қалпында. firefox.com сайтына қош келдіңіз.

@@ -10,13 +10,13 @@
 # Step Cards: Cards used to give instructions. Each card gets a heading with "Step 01", "Step 02", etc.
 # Variables:
 #   $number (number) - the number of the step
-block-step-card-step = Қадам { $number }
+block-step-card-step = { $number }-қадам
 # Download Firefox button
 # Download Firefox button has optional "set as default" checkmark label
-block-set-as-default = { -brand-name-firefox } әдепкі браузер ретінде орнату.
+block-set-as-default = { -brand-name-firefox } браузерін негізгі браузер ету.
 # Code block: a code sample, an AI prompt, or the text an AI model returned
 # Button above the sample that copies it.
-block-code-copy = Көшіріп алу
+block-code-copy = Көшіру
 # Replaces block-code-copy for a moment after the sample has been copied.
 block-code-copied = Көшірілді
 # Label above a sample that shows the exact text (the prompt) given to an AI model.
@@ -26,3 +26,7 @@ block-code-output = Шығыс
 # Accessibility label for a sample with no programming language shown. Read by
 # screen readers; not shown visually.
 block-code = Код
+# Browser Comparison Table: a table comparing Firefox with other browsers.
+# Accessibility label for the table's area, which scrolls sideways on small
+# screens. Read by screen readers; not shown visually.
+block-browser-comparison-table = Браузерлерді салыстыру

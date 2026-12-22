@@ -7,11 +7,11 @@
 
 features-add-ons-firefox-add-ons = { -brand-name-firefox } қосымшалары
 features-add-ons-firefox-add-ons-and-browser-extensions = { -brand-name-firefox } қосымшалары және браузер кеңейтулері
-features-add-ons-extensions-also-known-as-add-ons = Кеңейтулер — { -brand-name-firefox } қосымшалары ретінде де белгілі — бұл браузерге көбірек функциялар мен құралдар қосу үшін жүктеп алып, орнатуға болатын қосымша мүмкіндіктер. Қосымшалар { -brand-name-firefox } браузерін баптауға және интернетті пайдалану мүмкіндіктерін жақсартуға мүмкіндік береді.
+features-add-ons-extensions-also-known-as-add-ons = { -brand-name-firefox } қосымшалары деп те аталатын кеңейтулерді жүктеп алып, браузерге жаңа мүмкіндіктер мен құралдар қоса аласыз. Қосымшалар { -brand-name-firefox } браузерін өзіңізге бейімдеп, Интернетті ыңғайлы пайдалануға көмектеседі.
 # Variables:
 #   $fbcontainer (url) - link to https://www.mozilla.org/firefox/facebookcontainer/
 #   $translate (url) - link to https://addons.mozilla.org/firefox/addon/firefox-translations/
 #   $language (url) - link to https://addons.mozilla.org/firefox/addon/languagetool/
 #   $customize (url) - link to https://www.firefox.com/features/customize/
 #   $amo (url) - link to https://addons.mozilla.org
-features-add-ons-there-are-firefox-add-ons-that = { -brand-name-firefox } қосымшаларының арасында <a { $fbcontainer }>Facebook-тің интернетте сізді бақылауын тоқтататын</a>, <a { $translate }>мәтінді басқа тілдерге аударатын</a>, <a { $language }>емле мен грамматиканы тексеретін</a> немесе <a { $customize }>браузеріңіздің түрін әрлейтін</a> түрлері бар. Осы және мыңдаған басқа тегін кеңейтулерді <a { $amo }>addons.mozilla.org</a> сайтынан таба аласыз.
+features-add-ons-there-are-firefox-add-ons-that = { -brand-name-firefox } қосымшаларының арасында <a { $fbcontainer }>Facebook-тің Интернетте сізді бақылауына жол бермейтін</a>, <a { $translate }>мәтінді басқа тілдерге аударатын</a>, <a { $language }>емле не грамматиканы тексеретін</a> немесе <a { $customize }>браузеріңіздің сыртқы түрін әрлейтін</a> түрлері бар. Бұларды және мыңдаған басқа тегін кеңейтуді <a { $amo }>addons.mozilla.org</a> сайтынан таба аласыз.

@@ -5,26 +5,26 @@
 
 ## Common user interface (ui) strings used in global templates and shared widgets.
 
-ui-back-to-home-page = Үй парағына қайту
+ui-back-to-home-page = Басты бетке оралу
 ui-return-to-top = Басына оралу
 ui-close = Жабу
 ui-previous = Алдыңғы
 ui-next = Келесі
-ui-watch-the-video = Видеоны қараңыз
+ui-watch-the-video = Видеоны көру
 ui-replay = Қайта ойнату
 ui-share = Бөлісу
 ui-menu = Мәзір
-ui-please-turn-on-javascript = Бұл бетті дұрыс көрсету үшін JavaScript-ті іске қосыңыз.
+ui-please-turn-on-javascript = Бұл бетті дұрыс көрсету үшін JavaScript-ті қосыңыз.
 ui-show-more = Көбірек көрсету
 ui-show-less = Азырақ көрсету
 ui-show-all = Барлығын көрсету
 ui-hide-all = Барлығын жасыру
 ui-learn-more = Көбірек білу
 ui-view = Қарап шығу
-ui-pause-animation = Анимацияны аялдату
+ui-pause-animation = Анимацияны кідірту
 ui-play-animation = Анимацияны ойнату
 ui-edit = Түзету
 ui-view-all = Барлығын қарау
-ui-more-features = Көбірек мүмкіндіктер
+ui-more-features = Қосымша мүмкіндіктер
 # An accessible label used to describe the purpose of a cross-promotional page element.
-ui-promo-label = Ілгерілету
+ui-promo-label = Өнім туралы ұсыныс

@@ -7,19 +7,19 @@
 
 # HTML page title
 features-translate-translate-a-webpage-with-firefox = { -brand-name-firefox } көмегімен веб-бетті аудару
-features-translate-translate-the-web = Интернетті аудару
+features-translate-translate-the-web = Веб-беттерді аудару
 # HTML page description
-features-translate-firefox-translations-is-a-built-in-v2 = { -brand-name-firefox-translations } — бұл интернетті өзіңіз қалаған тілде еш қиындықсыз шолуға мүмкіндік беретін кіріктірілген аударма функциясы. { -brand-name-firefox } браузеріндегі бұл функцияның қалай жұмыс істейтіні және аудармаларыңыздың жекелігін сақтауға { -brand-name-mozilla } қалай көмектесетіні туралы толығырақ біліңіз.
-features-translate-one-of-the-best-things-about = Интернеттің ең жақсы тұстарының бірі — біз бүкіл әлемдегі мазмұнға қол жеткізе аламыз. Жаңалықтар мақалалары, блогтар немесе тіпті соңғы техникалық гаджетке шолу болсын, мұның бәрін шексіз көрінетін вебтен таба аласыз. { -brand-name-firefox } браузерінің соңғы аударма функциясының арқасында бұл құрал веб-бетті нақты уақыт режимінде үздіксіз аударады.
+features-translate-firefox-translations-is-a-built-in-v2 = { -brand-name-firefox-translations } — Интернетті қалаған тіліңізде оңай шолуға мүмкіндік беретін кірістірілген аударма құралы. Оның { -brand-name-firefox } браузерінде қалай жұмыс істейтінін және { -brand-name-mozilla } аудармаларыңыздың құпиялығын қалай сақтайтынын біліңіз.
+features-translate-one-of-the-best-things-about = Интернеттің басты артықшылықтарының бірі — әлемнің кез келген жеріндегі мазмұнға қол жеткізу. Жаңалық мақалалары, блогтар, тіпті жаңа құрылғыңыз туралы шолу да осы шеті жоқтай көрінетін Интернеттен табылады. { -brand-name-firefox } браузерінің ең жаңа аударма құралы веб-бетті нақты уақыт режимінде үздіксіз аударады.
 features-translate-while-other-browsers-rely-on-v2 = Басқа браузерлер бұлттық қызметтерге сүйенгенімен, { -brand-name-firefox-translations } тілдік модельдері пайдаланушының браузеріне жүктеледі және аудармалар жергілікті түрде орындалады, сондықтан { -brand-name-mozilla } сіздің қандай веб-беттерді аударғаныңызды жазып алмайды.
-features-translate-when-you-translate-a-webpage = Веб-бетті аударған кезде, ол жеке болып қалады
-features-translate-when-your-translations-are = Аудармаларыңыз жергілікті түрде өңделгенде, таңдалған құрылғыңыздан ешқандай дерек сыртқа шықпайды және аударма үшін бұлттық қызметтерге сүйенбейді. Бұл дегеніміз, { -brand-name-mozilla } сіздің қандай веб-бетті аударғаныңызды білмейді және бұл біздің аударма функциямызды басқа аударма құралдарымен салыстырғанда ерекшелендіреді.
+features-translate-when-you-translate-a-webpage = Веб-бетті аударғанда, оның мазмұны құрылғыңызда қалады
+features-translate-when-your-translations-are = Аударма құрылғыда орындалғанда, деректер құрылғыдан шықпайды және бұлттық қызмет қажет болмайды. Сондықтан { -brand-name-mozilla } қай веб-бетті аударғаныңызды білмейді. Аударма құралымыздың басқа құралдардан ерекшелігі де осында.
 features-translate-what-languages-are-currently = Қазіргі уақытта қандай тілдерге қолдау көрсетіледі?
 # This is followed by a localized list of supported languages
-features-translate-the-languages-below-are-what-v2 = Төмендегі тілдерге қазіргі уақытта { -brand-name-firefox-translations } функциясы қолдау көрсетеді:
-features-translate-and-more-languages-are-in = Және тағы басқа тілдер әзірлену үстінде!
+features-translate-the-languages-below-are-what-v2 = Қазір { -brand-name-firefox-translations } мүмкіндігі мына тілдерді қолдайды:
+features-translate-and-more-languages-are-in = Басқа тілдерге де қолдау қосылуда!
 features-translate-firefox-speaks-your-language = { -brand-name-firefox } сіздің тіліңізде сөйлейді
 # Variables:
 #   $download (url) = link to https://www.firefox.com/thanks/
-features-translate-the-firefox-translations-feature-v2 = { -brand-name-firefox-translations } мүмкіндігі — бұл { -brand-name-mozilla } компаниясының интернетті сіз үшін жеке әрі жекелік сақтаудың тағы бір жолы. { -brand-name-mozilla } сіздің қай веб-беттерді аударып жатқаныңызды бақыламайды. Дүниежүзі бойынша миллиондаған пайдаланушысы бар { -brand-name-mozilla } компаниясы { -brand-name-firefox } қолданушыларының ақпаратты өздеріне ыңғайлы шарттармен білуін, қарым-қатынас жасауын, бөлісуін және хабардар болып отыруын қамтамасыз еткісі келеді. <a { $download }>{ -brand-name-firefox } браузерін жүктеп алып, өзіңіз қалаған тілде жұмыс істеуді бастаңыз.</a>
-features-translate-get-started-in-your-preferred = { -brand-name-firefox } браузерін жүктеп алып, қалаған тіліңізде жұмысты бастаңыз
+features-translate-the-firefox-translations-feature-v2 = { -brand-name-firefox-translations } арқылы { -brand-name-mozilla } Интернетті қалаған тіліңізде шолуға және жекелігіңізді сақтауға көмектеседі. { -brand-name-mozilla } қай веб-беттерді аударғаныңызды бақыламайды. { -brand-name-mozilla } әлемдегі миллиондаған { -brand-name-firefox } пайдаланушысының өзіне ыңғайлы жолмен үйренуіне, сөйлесуіне, ақпарат бөлісуіне және жаңалықтан хабардар болуына жағдай жасағысы келеді. <a { $download }>{ -brand-name-firefox } браузерін жүктеп алып, Интернетті қалаған тіліңізде шолуды бастаңыз.</a>
+features-translate-get-started-in-your-preferred = { -brand-name-firefox } браузерін жүктеп алып, Интернетті қалаған тіліңізде шолуды бастаңыз

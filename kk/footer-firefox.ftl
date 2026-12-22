@@ -7,7 +7,7 @@
 
 # Section title
 footer-download = Жүктеп алу
-footer-download-auto = { -brand-name-firefox } жүктеп алу
+footer-download-auto = { -brand-name-firefox } браузерін жүктеп алу
 footer-windows = Windows
 footer-macos = macOS
 footer-ios = iOS
@@ -27,7 +27,7 @@ footer-nightly = { -brand-name-nightly }
 # Obsolete string (expires: 2026-12-19)
 footer-business = Бизнес үшін { -brand-name-firefox }
 # Section title
-footer-for-business = Бизнес үшін
+footer-for-business = Бизнеске арналған
 # Obsolete string (expires: 2026-12-19)
 footer-enterprise = { -brand-name-enterprise }
 footer-firefox-enterprise = { -brand-name-firefox-enterprise }
@@ -45,15 +45,15 @@ footer-connect = Байланысу
 # Section title
 footer-resources = Ресурстар
 footer-compare = Салыстыру
-footer-release-notes = Шығарылым ескертпесі
+footer-release-notes = Шығарылым ескертпелері
 # Link to learn more, discover info about Firefox. Link points to
 # https://www-dev.springfield.moz.works/more/
-footer-learn = Үйрену
+footer-learn = Толығырақ
 footer-support = Қолдау
 footer-addons = Қосымшалар
 footer-blog = Блог
 # Link to Mozilla's merch store. Link points to https://shop.mozilla.com/
-footer-merch-store = Мерч дүкені
+footer-merch-store = Брендтік тауарлар дүкені
 
 ## Links to social media
 
@@ -67,11 +67,11 @@ footer-tiktok = TikTok
 
 ## Legal links
 
-footer-websites-privacy-notice = Веб-сайттың жекелігі туралы ескерту
+footer-websites-privacy-notice = Веб-сайттың жекелік ескертуі
 footer-terms-of-use = Қолдану шарттары
-footer-websites-cookie-policy = Cookie саясаты
-footer-community-participation-guidelines = Қауымдастыққа қатысу нұсқаулықтары
-footer-logo-trademark-licensing = Логотип сауда белгісін лицензиялау
+footer-websites-cookie-policy = Cookie файлдарын пайдалану саясаты
+footer-community-participation-guidelines = Қоғамдастыққа қатысу нұсқаулықтары
+footer-logo-trademark-licensing = Логотипті сауда белгісі ретінде лицензиялау
 
 ## Language Switcher
 
@@ -83,4 +83,4 @@ footer-firefox = { -brand-name-firefox }
 ## Mozilla branding
 
 footer-powdered-by = { -brand-name-mozilla } жасаған
-footer-putting-people = 1998 жылдан бері адамдарды табыстан жоғары қоюда
+footer-putting-people = 1998 жылдан бері адам мүддесі пайдадан жоғары
