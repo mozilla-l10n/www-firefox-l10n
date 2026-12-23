@@ -16,4 +16,4 @@ whatsnew-qr-code-alt = Осы QR кодын сканерлеңіз
 #   $url (url) - link to https://www.firefox.com/firefox/notes/
 whatsnew-release-notes = { -brand-name-firefox } браузеріндегі жаңалықтармен танысу үшін <a { $url }>шығарылым ескертпелерін</a> оқыңыз.
 whatsnew-signoff = <strong>Браузерді { -brand-name-mozilla } әзірлейді.</strong> 1998 жылдан бері адам мүддесін пайдадан жоғары қоямыз.
-whatsnew-donate-to-mofo = { -brand-name-mozilla-foundation } қорына қайырымдылық жасау
+whatsnew-donate-to-mofo = { -brand-name-mozilla-foundation } қорына демеушілік жасау
