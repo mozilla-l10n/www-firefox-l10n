@@ -6,6 +6,9 @@
 ### Strings for the CMS DownloadPage template (cms/download_page.html).
 ### These support template-rendered UI that is not authored as CMS content.
 
+# Button shown to desktop visitors on the iOS download page; opens a modal
+# containing a QR code they can scan with their phone.
+download-get-it-for-mobile = Pobierz na telefon
 # Heading inside the QR code modal shown to desktop visitors
 download-scan-to-get = Zeskanuj, aby pobrać { -brand-name-firefox(case: "gen") } na urządzenie mobilne
 # Alt text for the QR code image inside the modal
