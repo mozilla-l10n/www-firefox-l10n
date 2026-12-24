@@ -666,8 +666,8 @@
 
 ## Huawei products
 
--brand-name-huawei-appgallery = Galerie aplikací Huawei
+-brand-name-huawei-appgallery = Huawei AppGallery
 
 ## Xiaomi products
 
--brand-name-xiaomi-getapps = Služba Xiaomi GetApps
+-brand-name-xiaomi-getapps = Xiaomi GetApps
