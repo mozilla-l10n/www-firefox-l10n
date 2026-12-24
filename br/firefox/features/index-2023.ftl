@@ -6,4 +6,5 @@
 ### URL: https://www-dev.springfield.moz.works/features/
 
 features-index-customize-your-firefox-browser = Personelait ho merdeer { -brand-name-firefox }
+features-index-organize-your-bookmarks-with = Aozit ho sinedoù gant teuliadoù ha tikedennoù.
 features-index-private-browsing-mode = Mod merdeiñ prevez

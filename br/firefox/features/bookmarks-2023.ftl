@@ -7,4 +7,6 @@
 
 # page title
 bookmark-manager-bookmark-manager = Merer sinedoù
+# HTML page description
+bookmark-manager-organize-your-bookmarks-with = Aozit ho sinedoù gant teuliadoù ha tikedennoù.
 bookmark-manager-bookmarks-toolbar = Barrenn ostilhoù ar sinedoù
