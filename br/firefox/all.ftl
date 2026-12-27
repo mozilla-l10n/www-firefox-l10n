@@ -5,6 +5,8 @@
 
 ### URL: https://www-dev.springfield.moz.works/download/all/
 
+# HTML page title. Replace "English (US)" with your local language.
+firefox-all-download-the-firefox-v2 = Pellgargit { -brand-name-firefox } e brezhoneg hag ouzhpenn 90 yezh all
 firefox-all-choose-browser = Dibabit ur merdeer evit kenderc’hel
 firefox-all-choose-language = Dibabit ur yezh evit kenderc’hel
 firefox-all-change-browser = Dibab ur produ all
