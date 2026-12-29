@@ -18,7 +18,7 @@ bookmark-manager-easily-import-bookmarks = Jednoduchý import záložiek
 bookmark-manager-you-can-import-your-bookmarks = Svoje záložky môžete importovať z prehliadača Chrome, Safari alebo Edge pomocou sprievodcu importom vo { -brand-name-firefox(case: "loc") }. Stačí kliknúť na Záložky > Spravovať záložky a potom vybrať “Import a zálohovanie”.
 # Used as an accessible text alternative for an image
 bookmark-manager-image-of-the-firefox-import-wizard = Obrázok dialógového okna sprievodcu importom vo { -brand-name-firefox(case: "loc") }, ktorý zobrazuje možnosti importovania nastavení a údajov z iných prehliadačov.
-bookmark-manager-bookmarks-toolbar = Panel nástrojov Záložky
+bookmark-manager-bookmarks-toolbar = Panel záložiek
 bookmark-manager-get-quick-access-to-your = Získajte rýchly prístup k svojim obľúbeným záložkám v hornej časti { -brand-name-firefox(case: "gen") } alebo si ich pripnite na panel s nástrojmi.
 # Used as an accessible text alternative for an image
 bookmark-manager-image-of-firefox-showing-a-collection = Obrázok { -brand-name-firefox(case: "gen") } zobrazujúci kolekciu záložiek na paneli s nástrojmi v hornej časti okna prehliadača.
