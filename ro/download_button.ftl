@@ -9,6 +9,7 @@ download-button-firefox-developer-edition = <span>{ -brand-name-firefox }</span>
 download-button-firefox-nightly = { -brand-name-firefox-nightly }
 download-button-systems-languages = Sisteme și limbi
 download-button-google-play = Acum pe { -brand-name-google-play }
+download-button-download-apk = Descarcă fișierul APK
 download-button-download-app-store = Descarcă din { -brand-name-app-store }
 download-button-download-firefox = Descarcă { -brand-name-firefox }
 download-button-your-system-may = S-ar putea ca sistemul să nu îndeplinească cerințele pentru { -brand-name-firefox }, dar poți încerca una dintre aceste versiuni:
